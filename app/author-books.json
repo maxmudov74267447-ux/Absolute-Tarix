@@ -1,0 +1,3033 @@
+{
+ "7": [
+  {
+   "name": "Turon allomalari va mutafakkirlari",
+   "world": false,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 1,
+     "label": "Muhammad ibn Muso al-Xorazmiy (783–850) – matematik, astronom, geograf; algebra fanining asoschisi",
+     "info": "«Al-jabr val-muqobala hisobi haqida qisqacha kitob» («Al-jabr val-muqobala»)\n«Hind hisobi haqida kitob»\n«Qo‘shish va ayirish haqida kitob»\n«Kitob surat al-arz»\n«Zij»\n«Usturlob bilan ishlash haqida kitob»\n«Usturlob yasash haqida kitob»\n«Usturlob yordamida azimutni aniqlash haqida»\n«Kitob ar-ruhoma»\n«Kitob at-tarix»\n(20 dan ortiq asarining 10 tasi bizgacha yetib kelgan)"
+    },
+    {
+     "page": 1,
+     "label": "Ahmad al-Farg‘oniy (797–865) – astronom (Alfraganus)",
+     "info": "«Astronomiya asoslari haqidagi kitob» (asl nomi «Samoviy harakatlar va umumiy ilmi nujum»)\n«Samoviy harakatlar va yulduzlar fanining majmuasi haqida kitob»\n«Usturlob yasash haqida kitob»\n«Al-Farg‘oniy jadvallari»\n«Yetti iqlimni hisoblash haqida»\n«Oyning Yer ostida va ustida bo‘lish vaqtlarini aniqlash haqida risola»\n«Zij»"
+    },
+    {
+     "page": 1,
+     "label": "Abu Nasr Forobiy (873–950) – faylasuf, qomusiy olim; «Al-muallim as-Soniy» («Ikkinchi muallim»), «Sharq Arastusi»",
+     "info": "«Fozil odamlar shahri»\n«Baxt-saodatga erishuv yo‘llari» («Risola fi-t tanbeh ola asbob as-saodat»)\n«Shaharni boshqarish» («As-siyosat an-madaniya»)\n«Urush va tinch turmush haqida kitob» («Kitob fitoyii val xurub»)\n«Fazilatli xulqlar» («Asashrat al-Fazila»)\n«Musiqa haqida katta kitob»\n«Aristotel «Metafizika» kitobining maqsadi to‘g‘risida» («Arastu Metafizikasiga sharhlar»)\n(160 dan ortiq asar yozgan)"
+    },
+    {
+     "page": 1,
+     "label": "Abu Rayhon Beruniy (973–1048) – qomusiy olim",
+     "info": "«Qadimgi xalqlardan qolgan yodgorliklar» («O‘tmish avlodlaridan qolgan yodgorliklar»)\n«Hindiston»\n«Mineralogiya»\n«Geodeziya»\n«Saydana»\n«Qonuni Mas’udiy»\n«Kitob al-tafhim»\n«Mashohiri Xorazm»\n(150 dan ortiq asar yaratgan; boshqa ma’lumotda – 154 ta)"
+    },
+    {
+     "page": 1,
+     "label": "Abu Ali ibn Sino (980–1037) – qomusiy olim, tabib; «Shayx ar-rais», «Sharaf al-mulk», «Hakim al-vazir», G‘arbda – Avitsenna",
+     "info": "«Tib qonunlari» («Al-qonun fit-tib»)\n«Risolatun fi taqsim al-mavjudot»\n«Kitob ush-shifo»\n«Donishnoma»\n«Tayr qissasi», «Salomon va Ibsol», «Hayy ibn Yaqzon» (qissalar)\n«Urjuza» (nazmdagi tibbiy asar) Beruniyning Aristotel «Osmon haqida» kitobiga doir savollariga javob risolasi\n(450 dan ortiq asaridan 160 ga yaqini yetib kelgan)"
+    },
+    {
+     "page": 2,
+     "label": "Abu Abdulloh al-Xorazmiy (vafoti 997) – tilshunos va fan tarixchisi",
+     "info": "«Mafotih al-ulum» («Ilmlar kaliti») – bilimlarning barcha sohalarini o‘z ichiga oluvchi izohli terminologik lug‘at"
+    },
+    {
+     "page": 2,
+     "label": "Ismoil Jurjoniy (1042–1136) – tabib",
+     "info": "«Al-Xuffayl al-a’loiy», «At-Tibb al-mulukiy», «Zahirayi Xorazmshohiy»,\n«Kitob al-ahrod», «Kitob yodgor», «Faylasuflarga qarshi raddiya kitobi»"
+    },
+    {
+     "page": 2,
+     "label": "Mahmud Chag‘miniy (XII–XIII asr) – astronom, faylasuf",
+     "info": "«Mulaxxas fi-l-hay’a» (astronomiyaga oid qisqa to‘plam)"
+    },
+    {
+     "page": 2,
+     "label": "Imom Buxoriy (810–870) – muhaddis; «Hadis ilmining sultoni»",
+     "info": "«Al-Jome’ as-sahih» («Sahih, ishonchli to‘plam»)\n«Al-adab al-mufrad»\n«At-ta’rix as-sag‘ir»\n(20 dan ortiq asar muallifi)"
+    },
+    {
+     "page": 2,
+     "label": "Imom Termiziy (Abu Iso Muhammad, 824–892) – muhaddis",
+     "info": "«Al-Jome’ as-sahih» («Ishonarli to‘plam»)\n«Ash-Shamoil an-nabaviya» («Payg‘ambar alayhissalomning shakl va sifatlari»)\n«Al-Ilal fil-hadis» («Hadislardagi illatlar»)\n«At-Ta’rix» («Tarix»)"
+    },
+    {
+     "page": 2,
+     "label": "Hakim Termiziy (taxm. 750/760 – taxm. 869) – mutasavvuf, muhaddis",
+     "info": "«Navodir al-usul fi ma’rifat axbor Rasul» («Rasululloh xabarlarini bilishga oid usullar»)\n«Xatm ul-avliyo» («Xatm ul-valoyat»)\n«Kitob haqiqat al-odamiya» («Insoniyat haqiqati to‘g‘risida kitob»)\n«Adab al-nafs» («Nafs odobi»)\n«Bad’u sha’ni Abu Abdulloh» («Abu Abdulloh ishining boshlanishi») – avtobiografik risola"
+    },
+    {
+     "page": 2,
+     "label": "Mahmud Zamaxshariy (1075– 1144) – tilshunos, shoir, faqih; «Jorulloh», «Arab va g‘ayri arablar ustozi», «Xorazm faxri»",
+     "info": "«Al-Kashshof an haqoiq it-tanziyl va uyun-il-aqoviyl fi vujuh it-ta’viyl»\n(«Kashshof»)\n«Al-Mufassal»\n«Turli masalalarning muhimi»\n«Vorislik huquqi ilmi bo‘yicha mashq»\n«Usuldagi tartibotlar»\n«G‘arib hadislar haqida ajoyib asar»\n(50 dan ortiq asar yaratgan)"
+    },
+    {
+     "page": 2,
+     "label": "Burhoniddin Marg‘inoniy (vafoti 1197) – faqih; «Shayx ul-islom»",
+     "info": "«Hidoya» (yuzga yaqin asar yozgan, oltmishga yaqini yetib kelgan)"
+    },
+    {
+     "page": 2,
+     "label": "Abu Bakr Narshaxiy (899–959) – tarixchi",
+     "info": "«Tahqiqi viloyati Buxoro» («Buxoro tarixi»)"
+    },
+    {
+     "page": 2,
+     "label": "Mahmud Qoshg‘ariy – tilshunos (XI asr)",
+     "info": "«Devonu lug‘otit-turk»"
+    },
+    {
+     "page": 2,
+     "label": "Yusuf Xos Hojib – shoir, mutafakkir (XI asr)",
+     "info": "«Qutadg‘u bilig»"
+    },
+    {
+     "page": 2,
+     "label": "Nizomiy Aruziy Samarqandiy",
+     "info": "«Chahor maqola» («Nodir hikoyatlar yohud chahor maqola»)"
+    },
+    {
+     "page": 2,
+     "label": "Abu Tohirxoja Samarqandiy",
+     "info": "«Samariya»"
+    },
+    {
+     "page": 2,
+     "label": "To‘nyuquq – turk xoqonligi arbobi (VIII asr)",
+     "info": "«To‘nyuquq bitigi» (bitiktosh)"
+    }
+   ]
+  },
+  {
+   "name": "Xorijiy mualliflar",
+   "world": false,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 2,
+     "label": "Abulqosim Firdavsiy – shoir",
+     "info": "«Shohnoma»"
+    },
+    {
+     "page": 2,
+     "label": "Johiz – arab adibi",
+     "info": "«Manoqib al-atrok»"
+    },
+    {
+     "page": 2,
+     "label": "Istaxriy (850–934) – sayyoh",
+     "info": "«Kitob masolik va-l-mamolik» (930–933-yillarda yozilgan)"
+    },
+    {
+     "page": 2,
+     "label": "Ibn Havqal – geograf, sayyoh",
+     "info": "«Kitob surat al-arz»"
+    },
+    {
+     "page": 2,
+     "label": "Kaykovus",
+     "info": "«Qobusnoma»"
+    },
+    {
+     "page": 2,
+     "label": "Abu Homid G‘azzoliy (1058– 1111) – ilohiyotchi, faylasuf; «Hujjatul islom»",
+     "info": "«Ihyou ulumid-din» (uning «Ilm kitobi» qismi)"
+    },
+    {
+     "page": 3,
+     "label": "Nizomulmulk (Abu Ali Hasan ibn Ali Tusiy) – saljuqiylar bosh vaziri",
+     "info": "«Siyosatnoma» («Siyar ul-muluk» – «Podshohlarning turmush tarzi»)"
+    },
+    {
+     "page": 3,
+     "label": "Muhammad ibn Jarir at-Tabariy – tarixchi",
+     "info": "«Tarixi umam val-muluk» («Xalqlar va maliklar – podshohlar tarixi»),\n«Tarixi Tabariy» (Muhammad Bal’amiy uni forschaga tarjima qilgan)"
+    },
+    {
+     "page": 3,
+     "label": "Ibn Asir – tarixchi",
+     "info": "«Tarixi umumiya»"
+    },
+    {
+     "page": 3,
+     "label": "Otamalik (Alouddin Atomalik) Juvayniy – tarixchi",
+     "info": "«Tarixi Jahongusho»"
+    },
+    {
+     "page": 3,
+     "label": "Shihobiddin Muhammad an-Nasaviy – tarixchi",
+     "info": "«Siyrat as-Sulton Jalol ad-Din Mangburni»"
+    },
+    {
+     "page": 3,
+     "label": "Rashiduddin – tarixchi",
+     "info": "«Jome at-tavorix»"
+    },
+    {
+     "page": 3,
+     "label": "Abul Hasan Nishopuriy",
+     "info": "«Xazoin ul-ulum» (bizgacha yetib kelgan-kelmagani ma’lum emas)"
+    },
+    {
+     "page": 3,
+     "label": "Ibrohim",
+     "info": "«Axbori Muqanna»"
+    },
+    {
+     "page": 3,
+     "label": "Imom Muslim (819–874) – muhaddis",
+     "info": "«Al-Jome’ as-sahih»"
+    },
+    {
+     "page": 3,
+     "label": "Imom Abu Dovud (817–880) – muhaddis",
+     "info": "«Sunan» (4 800 hadis)"
+    },
+    {
+     "page": 3,
+     "label": "Imom Ahmad an-Nasoiy (830– 915) – muhaddis",
+     "info": "«Sunan al-kubro», «Al-Mujtabo»"
+    },
+    {
+     "page": 3,
+     "label": "Shamsuddin az-Zahabiy",
+     "info": "«Hofizlar haqida tazkira»"
+    },
+    {
+     "page": 3,
+     "label": "Feofilakt Simokatta (VII asr) – Vizantiya tarixchisi",
+     "info": "«Tarix»"
+    },
+    {
+     "page": 3,
+     "label": "Feofan Tavbakor – Vizantiya tarixchisi",
+     "info": "«Xronografiya»"
+    },
+    {
+     "page": 3,
+     "label": "Aristotel (Arastu) – yunon faylasufi",
+     "info": "«Metafizika» («Mo ba’da at-tabia» – tabiatdan tashqari narsalar), «Etika»,\n«Ritorika», «Sofistika», «Osmon va olam» («Osmon haqida»), «Sam al-kiyon»"
+    },
+    {
+     "page": 3,
+     "label": "Ptolemey – yunon astronomi",
+     "info": "«Yulduzlar jadvali»"
+    },
+    {
+     "page": 3,
+     "label": "Yan Geveliy – astronom",
+     "info": "«Selenografiya» (1647)"
+    }
+   ]
+  },
+  {
+   "name": "Zamonaviy tadqiqotchilar",
+   "world": false,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 3,
+     "label": "Ahmadali Asqarov",
+     "info": "«O‘zbek xalqining etnogenezi va etnik tarixi»\n«O‘zbek xalqining kelib chiqish tarixi»"
+    },
+    {
+     "page": 3,
+     "label": "A. Sagdullayev, akademik",
+     "info": "«Qadimgi O‘zbekiston ilk yozma manbalarda»"
+    },
+    {
+     "page": 3,
+     "label": "S. P. Tolstov",
+     "info": "«Qadimiy Xorazm sivilizatsiyasini izlab»"
+    },
+    {
+     "page": 3,
+     "label": "Usmon Turon, turkiyalik olim",
+     "info": "«Turkiy xalqlar mafkurasi»"
+    },
+    {
+     "page": 3,
+     "label": "Y. F. Buryakov",
+     "info": "«Ilk o‘rta asrlardagi Choch tarixidan»"
+    },
+    {
+     "page": 3,
+     "label": "Azamat Ziyo",
+     "info": "«O‘zbek davlatchiligi tarixi»"
+    },
+    {
+     "page": 3,
+     "label": "Akbar Zamonov",
+     "info": "«O‘rta asr tarixiy shaxslari hayotining ayrim noma’lum sahifalari»"
+    },
+    {
+     "page": 3,
+     "label": "Mirsodiq Is’hoqov",
+     "info": "«Unutilgan podsholikdan xatlar»"
+    },
+    {
+     "page": 3,
+     "label": "Azimxo‘ja Otaxo‘jayev",
+     "info": "«Ilk o‘rta asrlar Markaziy Osiyo sivilizatsiyasida turk-sug‘d munosabatlari»"
+    },
+    {
+     "page": 3,
+     "label": "Ulug‘bek Xolmo‘minov",
+     "info": "«Ilk o‘rta asrlardagi xitoy va sug‘diy manbalarda Farg‘ona vodiysiga oid ma’lumotlar» (maqola)"
+    },
+    {
+     "page": 3,
+     "label": "Faxriddin Hasanov",
+     "info": "«Turon xalqlari harbiy san’ati»"
+    },
+    {
+     "page": 3,
+     "label": "Hasan Ato Abushiy",
+     "info": "«Turkiy qavmlar tarixi»"
+    },
+    {
+     "page": 3,
+     "label": "G‘. G‘oibov",
+     "info": "«Arablarning O‘rta Osiyoga qilgan ilk yurishlari»"
+    },
+    {
+     "page": 3,
+     "label": "Halim To‘rayev",
+     "info": "«Buxoro tarixi»"
+    },
+    {
+     "page": 3,
+     "label": "Mahkam Mahmudov",
+     "info": "«Sulton Mahmud va Firdavsiy» (maqola)"
+    },
+    {
+     "page": 3,
+     "label": "Erdo‘g‘on Merchil, turk olimi",
+     "info": "«G‘aznali Mahmud»"
+    },
+    {
+     "page": 3,
+     "label": "Abror Xidirov",
+     "info": "«Beruniy va Mahmud G‘aznaviy haqida yangi qarashlar» (maqola)"
+    },
+    {
+     "page": 4,
+     "label": "Ablat Xo‘jayev, Dilrabo Turdiyeva",
+     "info": "«Qoraxoniylar xoqonligi tarixi Xitoy Xalq Respublikasi olimlari tadqiqotlarida»"
+    },
+    {
+     "page": 4,
+     "label": "Bahrom Abduhalimov",
+     "info": "«Bayt al-hikma va Markaziy Osiyo olimlarining Bag‘doddagi ilmiy faoliyati\n(IX–XI asrlarda aniq va tabiiy fanlar)»"
+    },
+    {
+     "page": 4,
+     "label": "B. Ahmedov",
+     "info": "«Amir Temur»"
+    }
+   ]
+  },
+  {
+   "name": "Muallifi ko‘rsatilmagan manbalar",
+   "world": false,
+   "columns": [
+    "Manba",
+    "Izoh"
+   ],
+   "rows": [
+    {
+     "page": 4,
+     "label": "«Avesto»",
+     "info": "Zardushtiylarning muqaddas kitobi; tariximizdan darak beruvchi eng qadimgi yozma manba"
+    },
+    {
+     "page": 4,
+     "label": "«Turk qonunnomasi»",
+     "info": "Turk xoqonligi davrida Samarqandda amalda bo‘lgan, ibodatxonada saqlangan yozma qonunlar to‘plami"
+    },
+    {
+     "page": 4,
+     "label": "«Hudud ul-olam»",
+     "info": "Geografik asar"
+    },
+    {
+     "page": 4,
+     "label": "«Temur tuzuklari»",
+     "info": "Nizomulmulkni namuna qilib ko‘rsatgan asar"
+    },
+    {
+     "page": 4,
+     "label": "«Burhoni qote’», «Masolik ul-mamolik», «Haft iqlim»",
+     "info": "«Samariya»da Samarqand nomining kelib chiqishi haqida keltirilgan kitoblar"
+    }
+   ]
+  },
+  {
+   "name": "Asarlar va ularning izohlari",
+   "world": false,
+   "columns": [
+    "Asar – muallif",
+    "Izoh va parcha"
+   ],
+   "rows": [
+    {
+     "page": 4,
+     "label": "«Al-jabr val-muqobala» – Muhammad ibn Muso al-Xorazmiy",
+     "info": "«Algebra» so‘zining o‘zi shu risola nomidan olingan. Algebra asoslari hamda algebrani amalda tatbiq etishga bag‘ishlangan mukammal darslik bo‘lgan. Algebrada uch xil son bilan ish ko‘riladi: ildiz (jizr) yoki narsa (shay), kvadrat (mol) va oddiy son yoki dirham. Parcha: «Men arifmetikaning oddiy va murakkab masalalarini o‘z ichiga oluvchi «Al-jabr val-muqobala hisob haqida qisqacha kitob»ni ta’lif qildim, chunki meros taqsim qilishda, vasiyatnoma yozishda, mol taqsimlashda va adliya ishlarida, savdoda va har qanday bitimlarda va shuningdek, yer o‘lchashda, ariqlar o‘tkazishda, muhandislikda va boshqa shunga o‘xshash turlicha ishlarda kishilar uchun bu zarurdir»."
+    },
+    {
+     "page": 4,
+     "label": "«Hind hisobi haqida kitob» – al-Xorazmiy",
+     "info": "Arifmetik asar; hind raqamlariga asoslangan. O‘nlik hisoblash sistemasi va undagi amallarning Yevropada tarqalishiga sabab bo‘ldi. Asar 1145-yilda Sevilyada (Ispaniya) Robert Chester tomonidan lotin tiliga tarjima qilingan."
+    },
+    {
+     "page": 4,
+     "label": "«Kitob surat al-arz» – al-Xorazmiy",
+     "info": "Geografiyaga oid asar."
+    },
+    {
+     "page": 4,
+     "label": "«Zij» – al-Xorazmiy",
+     "info": "Astronomik va geografik asar."
+    },
+    {
+     "page": 4,
+     "label": "«Astronomiya asoslari haqidagi kitob» – Ahmad al-Farg‘oniy",
+     "info": "Asl nomi «Samoviy harakatlar va umumiy ilmi nujum». O‘rta asr musulmon Sharqi mamlakatlarida, so‘ng Ispaniya orqali Yevropa mamlakatlarida astronomiya ilmining rivojini boshlab berdi. XII asrda ikki marta lotin tiliga tarjima qilingan; XIII asrda boshqa Yevropa tillariga tarjima qilinganidan so‘ng al-Farg‘oniyning nomi «Alfraganus» tarzida dunyoga tanildi."
+    },
+    {
+     "page": 4,
+     "label": "«Samoviy harakatlar va yulduzlar fanining majmuasi haqida kitob» – Ahmad al-Farg‘oniy",
+     "info": "Astronomiyaga bag‘ishlangan arab tilidagi birinchi kitob; Yevropada tarqalgan asarlarning eng mashhuri."
+    },
+    {
+     "page": 4,
+     "label": "«Zij» – Ahmad al-Farg‘oniy",
+     "info": "Astronomiyaga oid asar; lotin tiliga 1126-yilda Ispaniyada Adelard Bat tarjima qilgan."
+    },
+    {
+     "page": 5,
+     "label": "«Fozil odamlar shahri» – Abu Nasr Forobiy",
+     "info": "Risolada jamiyatning kelib chiqishi, maqsad va vazifalari izchil yoritilgan; davlatni boshqarish, ta’lim-tarbiya, axloq, ma’rifat, diniy e’tiqod masalalariga oid fikrlar bayon etilgan. Asarda rahbar uchun zarur bo‘lgan 12 ta xislat-fazilat sanab o‘tiladi. Parcha: «Har qanday odam shahar-davlatga rahbarlik qilolmaydi. Rahbar bo‘lishning ikki sharti: 1. Inson tabiatida rahbarlik qilish qobiliyati (ma’naviy va aqliy yetuklik) bo‘lishi zarur. 2. Bunday odam yuqori mavqeyi, insoniy fazilatlari, qobiliyatlari bilan xalq orasida hurmat qozongan bo‘lishi zarur. Rahbarlik sohasida tajriba orttirish ham muhim». Forobiy hikmati: «Haqiqiy baxtga erishish maqsadida o‘zaro yordam qiluvchi kishilarni birlashtirgan shahar – fazilatli shahardir, baxtga erishish maqsadida birlashgan kishi lar jamoasi – fazilatli jamoadir. Baxtga erishish maqsadida o‘zaro yordam bergan xalq – fazilatli xalqdir. Shu tartibda barcha xalqlar baxtga erishish uchun bir-birlariga yordam bersalar, butun yer yuzi fazilatli bo‘ladi»."
+    },
+    {
+     "page": 5,
+     "label": "«Musiqa haqida katta kitob» – Abu Nasr Forobiy",
+     "info": "Ko‘p jildli asar; musiqa nazariyasi va tarixi, turli musiqa asboblari, kuylar va ularning ichki tuzilishi, tovushlar, ritmlar, ohanglar haqida ma’lumot berilgan."
+    },
+    {
+     "page": 5,
+     "label": "«Aristotel «Metafizika» kitobining maqsadi to‘g‘risida» – Abu Nasr Forobiy",
+     "info": "Ayniqsa mashhur risola. Ibn Sino shunday hikoya qiladi: «Aristotelning «Mo ba’da at-tabia» («Metafizika» – tabiatdan tashqari narsalar) asarini tushunish o‘ta qiyin bo‘ldi… Hatto uni qirq bor qayta o‘qidim, men uni va uning maqsadlarini tushuna olmadim… Bir kuni kitob bozoridan arzimagan pulga Abu Nasr Forobiyning «Aristotel «Metafizika» kitobining maqsadi to‘g‘risida» degan risolasini sotib oldim…» Bu risola «Arastu Metafizikasiga sharhlar» deb ham ataladi."
+    },
+    {
+     "page": 5,
+     "label": "«Qadimgi xalqlardan qolgan yodgorliklar» – Abu Rayhon Beruniy",
+     "info": "Beruniyning ko‘p qirrali olim ekanini namoyish etgan asar; o‘z zamonasidayoq unga shuhrat keltirgan. Parcha: «Garchi biz bu kitobning ba’zi joylarida turli fanlarga o‘tib, bayonimizga aloqasi yo‘q masalalarga kirishib ketsak ham, bu gapni cho‘zish yoki ko‘paytirish maqsadida emas, balki o‘quvchini zeriktirmaslik uchundir. Chunki doim bir xil narsaga qarash malollik va sabrsizlikni olib keladi. O‘quvchi fandan fanga o‘tib tursa, turli bog‘larda yurganga o‘xshaydi...» Boshqa parchalar: «Afrig‘iylar davrida Xorazm» (Afrig‘ podshohligining boshlanishi, al-Fir qal’asi) va «Xorazmshoh – afrig‘iylar» (Qutayba ibn Muslim Xorazm xatini biladigan kishilarni halok etgani)."
+    },
+    {
+     "page": 5,
+     "label": "«Hindiston» – Abu Rayhon Beruniy",
+     "info": "Sulton Mahmudning Hindistonga yurishlari davrida to‘plangan ma’lumotlar asosida yozilgan. Hind olimi Hamid Rizo: «O‘rta asr va yangi zamon mualliflaridan hech biri hind madaniyatining chigal masalalarini chuqur ilmiy ruhda tushunishda Abu Rayhon Muhammad ibn Ahmad Beruniy erishgan yutuqlarga erisha olmadi. Beruniyning «Hindiston» asari klassik namuna bo‘lib qolishi bilan birga, o‘z muallifining qadimgi hind madaniyati va faniga qilgan tortig‘idan iboratdir»."
+    },
+    {
+     "page": 5,
+     "label": "«Mineralogiya» – Abu Rayhon Beruniy",
+     "info": "Minerallar va ma’danlarning o‘z davridagi narx-navosi, ba’zilarining shifobaxshlik xususiyatlari, nodir tosh va metallar bilan bog‘liq etnografik ma’lumotlar bayon etilgan. Parcha: «Mehnatsiz shon-shavkatga, martabaga erishgan kishi hurmatga loyiqmi? Yuqori martabaga mehnatsiz erishgan kishi farog‘at va rohat soyasida yashaydi, yaxshi kiyinadi, ammo ulug‘lik libosidan mahrum, yalong‘ochdir»."
+    },
+    {
+     "page": 5,
+     "label": "«Saydana» – Abu Rayhon Beruniy",
+     "info": "Tibbiyotga bag‘ishlangan; mingdan ortiq dorivor moddalar nomi 30 tilda yozib chiqilgan."
+    },
+    {
+     "page": 5,
+     "label": "«Qonuni Mas’udiy» – Abu Rayhon Beruniy",
+     "info": "Sulton Mas’ud G‘aznaviyning homiyligidan minnatdor bo‘lgan Beruniy unga bag‘ishlab yaratgan."
+    },
+    {
+     "page": 5,
+     "label": "«Kitob al-tafhim» – Abu Rayhon Beruniy",
+     "info": "X–XI asrlarda yozilgan astronomiya, fizika, matematika, geometriya va geografiya fanlari bo‘yicha yirik ilmiy asar; XIII asrda ko‘chirilgan nusxasi bor."
+    },
+    {
+     "page": 5,
+     "label": "«Mashohiri Xorazm» – Abu Rayhon Beruniy",
+     "info": "Bag‘dod xalifasining xorazmshohni faqat xalifaga bo‘ysunuvchi mustaqil davlat boshi sifatida tan olib, unvon, bayroq, nog‘ora, zarchoponlarni Sulton Mahmuddan yashirin yuborgani bayon qilingan."
+    },
+    {
+     "page": 6,
+     "label": "«Tib qonunlari» («Al-qonun fit-tib») – Abu Ali ibn Sino",
+     "info": "Tabobatga bag‘ishlangan mashhur asar. XII asrdayoq lotinchaga tarjima qilinib, XVII asrgacha Yevropa tabobatida asosiy qo‘llanma sifatida foydalanilgan; lotincha tarjimasi to‘liq holda 40 marta nashr qilingan. Ibn Sinoni G‘arbda «Avitsenna» sifatida mashhur qilgan asar. 1601-yilda ko‘chirilgan nodir nusxasining hoshiyalarida ko‘plab sharhlar bor."
+    },
+    {
+     "page": 6,
+     "label": "«Risolatun fi taqsim al-mavjudot» – Abu Ali ibn Sino",
+     "info": "Parcha: «Aql tarozisida o‘lchanmagan har qanday bilim, chin bo‘lolmaydi, demak, u haqiqiy bilim emas»."
+    },
+    {
+     "page": 6,
+     "label": "«Kitob ush-shifo», «Donishnoma» – Abu Ali ibn Sino",
+     "info": "Falsafa, mantiq, matematika, astronomiya haqida so‘z yuritilgan."
+    },
+    {
+     "page": 6,
+     "label": "«Urjuza» – Abu Ali ibn Sino",
+     "info": "Tabobat masalalarini ommabop holda nazm bilan izohlovchi tibbiy asar."
+    },
+    {
+     "page": 6,
+     "label": "«Mafotih al-ulum» («Ilmlar kaliti») – Abu Abdulloh al-Xorazmiy",
+     "info": "Bilimlarning barcha sohalarini o‘z ichiga oluvchi izohli terminologik lug‘at."
+    },
+    {
+     "page": 6,
+     "label": "«Mulaxxas fi-l-hay’a» – Mahmud Chag‘miniy",
+     "info": "Doiraviy trigonometriya asoslari va birinchi marta koordinatalar tizimining asosiy qoidalari o‘z ifodasini topgan astronomiyaga oid qisqa to‘plam."
+    },
+    {
+     "page": 6,
+     "label": "«Al-Jome’ as-sahih» – Imom Buxoriy",
+     "info": "Qur’oni karimdan keyingi o‘rinda turadigan ikkinchi muhim manba sifatida islom olamida yuqori bahoga sazovor. 16 yil mobaynida yozib tugatilgan; 600 000 ta hadisdan faqat sahihlari jamlangan, asarga 7 275 hadis kiritilgan. Asarni yozishga Is’hoq Rohuvaihning so‘zlari turtki bergan: «Koshki sizlar Nabiy sollallohu alayhi vasallamning sunnatlarini jamlagan muxtasar, sahih kitob jam qilsangiz edi!»"
+    },
+    {
+     "page": 6,
+     "label": "«Al-Jome’ as-sahih» («Ishonarli to‘plam») – Imom Termiziy",
+     "info": "Uning asarlari ichida eng mashhuri; 6 ta ishonchli hadislar to‘plamidan biri."
+    },
+    {
+     "page": 6,
+     "label": "«Navodir al-usul fi ma’rifat axbor Rasul» – Hakim Termiziy",
+     "info": "Hadislarga bag‘ishlangan mashhur asar; bir qo‘lyozma nusxasi O‘zbekiston musulmonlar idorasi kutubxonasida saqlanmoqda."
+    },
+    {
+     "page": 6,
+     "label": "«Xatm ul-avliyo» («Xatm ul-valoyat») – Hakim Termiziy",
+     "info": "Allomaning valiylik haqidagi qarashlari keng bayon etilgan."
+    },
+    {
+     "page": 6,
+     "label": "«Bad’u sha’ni Abu Abdulloh» – Hakim Termiziy",
+     "info": "Avtobiografik risola; Hakim Termiziyning tarjimayi holiga oid ma’lumotlar keltirilgan."
+    },
+    {
+     "page": 6,
+     "label": "«Al-Kashshof» – Mahmud Zamaxshariy",
+     "info": "To‘liq nomi «Qur’on haqiqatlari va uni sharhlash orqali so‘zlar ko‘zlarini ochish» («Al-Kashshof an haqoiq it-tanziyl va uyun-il-aqoviyl fi vujuh it-ta’viyl»). Qur’on tafsiriga bag‘ishlangan, Makkada yozilgan; qisqacha «Kashshof» deb ataladi."
+    },
+    {
+     "page": 6,
+     "label": "«Al-Mufassal» – Mahmud Zamaxshariy",
+     "info": "Arab tili grammatikasiga oid asar; Makkada yashagan paytida bir yarim yil davomida yozgan."
+    },
+    {
+     "page": 6,
+     "label": "«Turli masalalarning muhimi», «Vorislik huquqi ilmi bo‘yicha mashq», «Usuldagi tartibotlar», «G‘arib hadislar haqida ajoyib asar» – Mahmud Zamaxshariy",
+     "info": "Fiqhga oid («Turli masalalarning muhimi», «Vorislik huquqi ilmi bo‘yicha mashq»), din asoslari haqidagi («Usuldagi tartibotlar») va hadislarga bag‘ishlangan («G‘arib hadislar haqida ajoyib asar») asarlar."
+    },
+    {
+     "page": 6,
+     "label": "«Hidoya» – Burhoniddin Marg‘inoniy",
+     "info": "Shoh asari; 1178-yili Samarqandda yozilgan. 57 bobdan iborat, islom huquqshunosligining barcha sohalarini o‘zida ifoda etgan noyob manba. Yaratilgan davridan hozirgacha Sharq va G‘arb o‘quv yurtlarida islom shariatini o‘rganishda asosiy manbalardan biri."
+    },
+    {
+     "page": 7,
+     "label": "«Buxoro tarixi» («Tahqiqi viloyati Buxoro») – Abu Bakr Narshaxiy",
+     "info": "943–944-yillarda somoniylar amiri Nuh ibn Nasrga bag‘ishlab arab tilida yozilgan. Bir necha bobi Buxoroning barpo etilishi, qadimiy nomlari, qadimgi podshohlariga; maxsus bir bobi Buxoro atrofidagi Karmana, Nur, Tavois, Iskajkat, Sharg‘, Zandana, Vardona, Afshona, Barkat, Romitan, Varaxsha, Baykand (Poykend), Forob va boshqalarga bag‘ishlangan. Arab xalifaligi hukmronligining o‘rnatilishi, islomning yoyilishi, xalifalikka qarshi kurashlar, IX asrda Turonning xalifalikdan ajralib chiqishi, somoniylar hukmronligining o‘rnatilishi, Buxoroning iqtisodiy va madaniy hayoti, shahar darvozalari, devorlari, ark va shahristonning qurilishi tasvirlangan. Arabcha asl nusxasi yetib kelmagan; fors tiliga tarjimasining tahrir qilingan nusxasi saqlangan. Parijda fransuz, Buxoro va Tehronda fors, Kembrijda ingliz, Toshkentda rus va o‘zbek, Dushanbeda tojik tilida nashr etilgan. Parchalar: Muqanna so‘zlari – «Men xalqqa o‘zimni Odam (Ato) suratida, keyin Nuh suratida, keyin Ibrohim suratida, keyin Muso suratida, so‘ng Iso suratida, keyin Muhammad mustafo (s.a.v.) suratida, keyin Abu Muslim suratida ko‘rsatgan zotman, endi esa mana o‘zingiz ko‘rib turgan suratdaman»; Somoniylar devonlari; Asad o‘g‘illariga viloyatlar berilishi. Mavzulari bo‘yicha parchalar: Buxoro arkining bino etilishi; Muqannaning xuruji va «oq kiyimlilar»; somoniylar hukmronligining boshlanishi; Amir Ismoilning Buxoroga kirishi va vafoti («Amiri moziy»); «Bayt ut-tiroz» to‘qimachilik korxonasi; Buxoro va unga tobe joylarning xiroji."
+    },
+    {
+     "page": 7,
+     "label": "«Devonu lug‘otit-turk» – Mahmud Qoshg‘ariy",
+     "info": "XI asrda yozilgan. Qoraxoniylar davri tili morfologiyasi, fonetikasi, leksikasi, etimologiyasini o‘rganishda muhim manba. Shaharlarda sug‘d-turk ikki tilliligi rasmiy odat bo‘lgani ham shu asarda qayd etilgan. «Xoqoniya sulolasi» va «Xoqoniya» nomlari shu asardan va Ibn Asirning «Tarixi umumiya»sidan olingan."
+    },
+    {
+     "page": 7,
+     "label": "«Qutadg‘u bilig» – Yusuf Xos Hojib",
+     "info": "Elchilarga qo‘yilgan talablar: ular «bilimli, o‘quvli, yetuk, sheryurak, ko‘zi to‘q, uyat-andishali» bo‘lishlari, «Astronomiya, matematika, geodeziya ilmlarini mukammal bilish, shaxmat va nardni raqiblaridan ustun darajada o‘ynash, harbiy san’atda benazir bo‘lish va hech qachon may ichmaslik, so‘z, iboralarning to‘g‘ri va ko‘chma ma’nolarini puxta bilish» lozim."
+    },
+    {
+     "page": 7,
+     "label": "«Chahor maqola» – Nizomiy Aruziy Samarqandiy",
+     "info": "Xorazmshoh Abul-Abbos Ma’mun saroyidagi hakimlar – Abu Ali ibn Sino, Abu Sahl Masihiy, Abul-Xayr ibn Xammor, Abu Rayhon Beruniy va boshqalar hamda Sulton Mahmudning ularni talab qilgani haqida hikoya qilinadi."
+    },
+    {
+     "page": 7,
+     "label": "«Samariya» – Abu Tohirxoja Samarqandiy",
+     "info": "Samarqand nomining kelib chiqishi to‘g‘risida bir necha sabab keltiriladi («Burhoni qote’», «Masolik ul-mamolik», «Tarixi Tabariy», «Haft iqlim» kitoblariga tayanib): Samar ismli kishi joylashib «Samarkent» atalgani; Samar boqir shahar devorlarini qazib buzgani – «Samar qazdi»; «qand» degan turk aymog‘i o‘rnashgani; Samar qazigan buloq."
+    },
+    {
+     "page": 7,
+     "label": "«To‘nyuquq bitigi» – To‘nyuquq",
+     "info": "Parcha: «Men xoqon To‘nyuquq Chinda dunyoga keldim. Chunki u paytda turk millati Chinga tobe edi… Tangrining yordami bilan yog‘iyni daf etdik. Xoqon va turk millati O‘tukanga joylashishi bilan Janub va Shimol, Sharq va G‘arbdagi barcha urug‘lar kelib, bizga qo‘shildi». Bitiktoshning 45–47-qatorlari: «Inal xoqonga arab, tuxor hujum qildi. O‘shanda ajraladigan choki bor dubulg‘a kiygan so‘g‘doq xalqi hammasi keldi. O‘sha kuni hujum qildi. Turk xalqi Temir darvozagacha, Tinsi o‘g‘li yotadigan toqqa yetdi»."
+    },
+    {
+     "page": 7,
+     "label": "«Shohnoma» – Abulqosim Firdavsiy",
+     "info": "Vaxshunvor va Peruz davri voqealari aks etgan; eftaliylar podshosi Katulf «Shohnoma»dagi Gatfar ismli podshohga o‘xshatilgan. Doston boshida Sulton Mahmud adolatli va dono podshoh deb maqtalgan («Sulton Mahmud tavsifi»). «Afrosiyob sulolasi» nomi shu asardagi Turon turklari qahramoni nomidan olingan."
+    },
+    {
+     "page": 7,
+     "label": "«Manoqib al-atrok» – Johiz",
+     "info": "Turkiy xalqlarning xislatlari haqida bitilgan asar. Parcha: «Sosoniy-forslar barcha xalqlardan davlatni boshqarish sohasida, xitoyliklar — hunarmandchilikda, yunonlar — ilm-fanda, turklar — harbiy ishda ustundirlar»."
+    },
+    {
+     "page": 8,
+     "label": "«Kitob masolik va-l-mamolik» – Istaxriy",
+     "info": "930–933-yillarda yozilgan. Xorazmliklarning ilmga o‘chligi haqida: «Hozir Bag‘dodda biror olim yo‘qki, uning xorazmlik shogirdi bo‘lmasin». Istaxriy: «Xorazm Jayhunning butun foydasini ola bilgan mamlakatdir»."
+    },
+    {
+     "page": 8,
+     "label": "«Kitob surat al-arz» – Ibn Havqal",
+     "info": "Parchalar: Jayxun (Amudaryo) daryosi va uning irmoqlari; Xorazm shaharlari («Xorazmda poytaxtdan boshqa Darg‘on, Hazorasp, Xiva, Ardaxushmitan, Sofardiz, Nuzvor, Kardaron-xosh, Kardar, Qariya Qarotakin, Madminiya, Mizdohqon va Jurjoniya shaharlari bor»); Samarqand («Samarqand Movarounnahr qullarining to‘planish yeridir… Butun shahar – uning deyarli hamma yo‘llari, ko‘chalari va bozorlariga toshlar yotqizilgan»)."
+    },
+    {
+     "page": 8,
+     "label": "«Qobusnoma» – Kaykovus",
+     "info": "Parcha: «Ilmning sifati uch vajhdandir: yo bir pesha bila bog‘lang‘on ilm; ilm bilan bog‘liq pesha (hunar, kasb); xayr va dalolatga taalluqli odat. Biror pesha bila bog‘liq ishlar tabiblik, munajjimlik, muhandislik, massohlik (yer o‘lchovchi, tanobchi), shoirlik va bularga o‘xshash ishlardir. Ilmga taalluqli bor pesha xunyogarlik (musiqa asboblari ustasi), baytorlik (otlarni davolovchi), binokorlik, korizkunlik va bulardan tashqari ishlar ham bordur. Bularning har birisida shundoq qoida bordurki, agar sen uning rasmin va tartibin bilmasang, har qancha usta bo‘lsang ham, ul bobda serrayg‘on kishidek bo‘lursan, ya’ni taajjublanib turg‘aysan»."
+    },
+    {
+     "page": 8,
+     "label": "«Ihyou ulumid-din» – Imom G‘azzoliy",
+     "info": "«Ilm kitobi» qismida ta’lim oluvchi va ta’lim beruvchi odoblari haqida fikrlar bayon qilingan: «Ilmning avvali sukut qilish, keyin tinglash, keyin uni yod olish, keyin unga amal qilish, keyin esa tarqatish – boshqalarga o‘rgatishdir». «Dunyoviy va diniy ilmlarni faqat qalbi ezgulikka limmo-lim insonlarga o‘rgatish lozim. Ilm faqat ezgulikka xizmat qilishi kerak»."
+    },
+    {
+     "page": 8,
+     "label": "«Siyosatnoma» («Siyar ul-muluk») – Nizomulmulk",
+     "info": "Davlat boshqaruviga aloqador qoida va qonunlar, usul va vositalar, turli darajadagi davlat idoralari haqida so‘z yuritiladi; «qissadan hissa» tarzida tuzilgan. Asosiy g‘oyasi – davlat masalasi. Sultonlar va mansabdorlar ko‘chirtirib, o‘z faoliyatlarida foydalanganlar. Eng qadimgi nusxasi Erondagi Tebriz Milliy kutubxonasida saqlanadi. «Temur tuzuklari»da Nizomulmulk namuna qilib ko‘rsatiladi. Parcha: «Podshohning bir haftada ikki kun zulm ko‘rganlarni qabul qilmasdan iloji yo‘q. U zulmkorni jazolamog‘i, insofga chaqirmog‘i, raiyat so‘zlarini o‘z qulog‘i bilan vositachisiz eshitmog‘i kerak. Arzchilar eng muhim so‘zlarini aytmoqlari, (hukmdor esa) ular bo‘yicha hukm chiqarmog‘i lozim. Shunda mamlakatda podshoh ezilgan va adl istovchilarni haftada ikki kun qabul qilib, ularning so‘zini tinglar ekan, ovozasi tarqaydi. Zolimlar bundan cho‘chiydilar, qullarini kaltaklamaydilar». Mavzulari bo‘yicha parchalar: vazirlik boshqaruvi; G‘aznaviylar davlatida unvonlar; elchilar va ularning ish tartibi («Elchining siyrati va fikri-zikri podshohning aqli-zakovatidan dalildir»)."
+    },
+    {
+     "page": 8,
+     "label": "«Tarixi umam val-muluk» – Muhammad ibn Jarir at-Tabariy",
+     "info": "«Xalqlar va maliklar – podshohlar tarixi»; somoniylar vaziri Muhammad Bal’amiy uni arabchadan ancha o‘zgartirib forschaga tarjima qilgan."
+    },
+    {
+     "page": 8,
+     "label": "«Tarixi Jahongusho» – Otamalik Juvayniy",
+     "info": "Otsiz va Sulton Sanjar haqida ma’lumot beradi. Parcha: Sulton Muhammad bilan xalifa Nosiriddinilloh orasidagi sovuqlik sabablari."
+    },
+    {
+     "page": 8,
+     "label": "«Siyrat as-Sulton Jalol ad-Din Mangburni» – Shihobiddin an-Nasaviy",
+     "info": "Sulton Muhammadning onasi Turkon xotunga bo‘ysunishi sabablari, Turkon xotunning hayoti va fe’l-atvori bayon qilingan. Turkon xotun tug‘rosi: «Ulug‘ Turkon, mo‘minlarning va tinchlikning himoyachisi, ikki olam ayollarining malikasi»; shiori: «Faqat Ollohdan himoya istayman»."
+    },
+    {
+     "page": 8,
+     "label": "«Jome at-tavorix» – Rashiduddin",
+     "info": "Saljuqiy hukmdor Ahmad Sanjarning toj kiyish marosimi tasviri shu kitobdan (1307-yil)."
+    },
+    {
+     "page": 8,
+     "label": "«Tarix» – Feofilakt Simokatta",
+     "info": "Turk xoqonligining Vizantiya imperatori Mavrikiyga elchi yuborgani, turklarning Tangriga sig‘inishi haqida."
+    },
+    {
+     "page": 8,
+     "label": "«Xronografiya» – Feofan Tavbakor",
+     "info": "Turklarning peshonasidagi salib belgisi sababi (vabodan qutulish, nestorianlik) haqida."
+    },
+    {
+     "page": 9,
+     "label": "«Hudud ul-olam»",
+     "info": "Movarounnahr nohiyati va undagi shaharlar (Isbijob, Sutkand, Borob, Sahron va boshqalar) haqida."
+    },
+    {
+     "page": 9,
+     "label": "«Selenografiya» – Yan Geveliy",
+     "info": "1647-yili nashr qilingan; oydagi kraterlardan biri Ahmad Farg‘oniy nomi bilan atalgan."
+    },
+    {
+     "page": 9,
+     "label": "«Yulduzlar jadvali» – Ptolemey",
+     "info": "Farg‘oniy bu asardagi ma’lumotlarni ko‘rib chiqish ishlarida faol ishtirok etgan."
+    },
+    {
+     "page": 9,
+     "label": "«O‘zbek xalqining etnogenezi va etnik tarixi» – Ahmadali Asqarov",
+     "info": "IV–VII asrlarda dehqonchilik viloyatlarida (Sug‘diyona, Marg‘iyona, Toxariston, Xorazm, Choch, Farg‘ona) o‘nlab mahalliy hokimliklar tashkil topgani va ularning yiriklashish jarayoni haqida."
+    },
+    {
+     "page": 9,
+     "label": "«O‘zbek xalqining kelib chiqish tarixi» – Ahmadali Asqarov",
+     "info": "Qadimiy turkiylarning ajdodlar ruhiga sig‘inishi, «yetti ota-bobosi» faoliyatini bilish an’anasi haqida."
+    },
+    {
+     "page": 9,
+     "label": "«Qadimgi O‘zbekiston ilk yozma manbalarda» – A. Sagdullayev",
+     "info": "Sug‘d yozuvi ish yuritishda, savdo va madaniy aloqalarda katta ahamiyatga ega bo‘lib, qadimgi uyg‘ur, mo‘g‘ul va manjur yozuvlari paydo bo‘lishiga asos bo‘lgani ta’kidlanadi."
+    },
+    {
+     "page": 9,
+     "label": "«Qadimiy Xorazm sivilizatsiyasini izlab» – S. P. Tolstov",
+     "info": "Jonbosqal’a va Tuproqqal’adan topilgan zardushtiylar ibodatxonalari haqida: «… Xonalardan 140 ta teriga va yog‘ochga yozilgan turli mazmundagi hujjatlar hamda 138 ta katta-kichik haykalchalar topilgan»."
+    },
+    {
+     "page": 9,
+     "label": "«Turkiy xalqlar mafkurasi» – Usmon Turon",
+     "info": "Turkiylar birinchi bo‘lib otdan jang vositasi sifatida foydalangani, egar-jabduq, uzangi, tizgin kabi anjomlarni kashf etgani, chodir-hammom va kasalxonalarni qo‘shin bilan birga olib yurgani haqida."
+    },
+    {
+     "page": 9,
+     "label": "«Ilk o‘rta asrlardagi Choch tarixidan» – Y. F. Buryakov",
+     "info": "Eftaliylar davrida Chochning Ipak yo‘lidagi strategik ahamiyati kamaymagani, Choch mustaqil ichki va tashqi siyosat yuritgani haqida."
+    },
+    {
+     "page": 9,
+     "label": "«O‘zbek davlatchiligi tarixi» – Azamat Ziyo",
+     "info": "Ismoil Somoniy markazlashgan davlatchilik asoslarini qayta tiklashga muvaffaq bo‘lgani haqida."
+    },
+    {
+     "page": 9,
+     "label": "«O‘rta asr tarixiy shaxslari hayotining ayrim noma’lum sahifalari» – Akbar Zamonov",
+     "info": "Sayida Xotunning Mahmud G‘aznaviyga javobi va Sulton Mahmudning Rayga hujumdan qaytgani haqida."
+    },
+    {
+     "page": 9,
+     "label": "«Unutilgan podsholikdan xatlar» – Mirsodiq Is’hoqov",
+     "info": "Sug‘dcha hujjatlar: nikoh bitimi (kuyovning kelin tomon oldidagi majburiyatlari, «Qonunlar uyi»da tuzilgan) va Sug‘d elchisi Fatufarnning Chochdan Devashtichga yozgan maktubi."
+    },
+    {
+     "page": 9,
+     "label": "«Ilk o‘rta asrlar Markaziy Osiyo sivilizatsiyasida turk-sug‘d munosabatlari» – A. Otaxo‘jayev",
+     "info": "Eftaliylar diplomatiyasi: sosoniylar bilan urushlar, Pero‘zning asir olinishi, 567- yilda Buxoro yaqinida turklardan mag‘lub bo‘lishi."
+    },
+    {
+     "page": 9,
+     "label": "«Turon xalqlari harbiy san’ati» – Faxriddin Hasanov",
+     "info": "Turklarning harbiy mahorati va Dandanakon jangi (1040) haqida; Bayhaqiy guvohligi: «To‘g‘rul taxtga o‘tirdi, barcha amaldorlar uning huzuriga kelib uni Xuroson amiri sifatida qutlashdi»."
+    },
+    {
+     "page": 9,
+     "label": "«Turkiy qavmlar tarixi» – Hasan Ato Abushiy",
+     "info": "«Turklar otga otlanmoqqa va ot ustinda har turli muomalada juda ustodirlar… Askarlik xizmatini o‘tarlik yigitlar turklarda eng hurmatlidirlar»."
+    },
+    {
+     "page": 9,
+     "label": "«Arablarning O‘rta Osiyoga qilgan ilk yurishlari» – G‘. G‘oibov",
+     "info": "Buxorxudotlar tartibi: Bidun, Xo‘tak Xotun, Tug‘shoda I, Tug‘shoda II, Qutayba ibn Tug‘shoda, Tug‘shoda III, Sukon, Bunyod (775–782)."
+    },
+    {
+     "page": 9,
+     "label": "«G‘aznali Mahmud» – Erdo‘g‘on Merchil",
+     "info": "Sof tarixiy voqealar bayon qilingan; Sulton Mahmud haqida yangicha qarashlar."
+    },
+    {
+     "page": 9,
+     "label": "«Qoraxoniylar xoqonligi tarixi Xitoy Xalq Respublikasi olimlari tadqiqotlarida» – A. Xo‘jayev, D. Turdiyeva",
+     "info": "Qoraxoniylar poytaxtining Bolasog‘undan Qashqarga ko‘chirilishi, Muso Bug‘roxon haqida."
+    },
+    {
+     "page": 10,
+     "label": "«Bayt al-hikma va Markaziy Osiyo olimlarining Bag‘doddagi ilmiy faoliyati» – B. Abduhalimov",
+     "info": "«Bayt al-hikma» («Hikmatlar uyi»)ning tashkil topishi va rivojlanishi haqida."
+    }
+   ]
+  },
+  {
+   "name": "Yevropa mualliflari",
+   "world": true,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 11,
+     "label": "Yuliy Sezar – Rim imperatori",
+     "info": "«Galliya urushi haqida xotiralar»"
+    },
+    {
+     "page": 11,
+     "label": "Korneliy Tatsit – Rim tarixchisi",
+     "info": "«Germaniya»"
+    },
+    {
+     "page": 11,
+     "label": "Alkuin – anglosaks olimi, rohib",
+     "info": "Ilk darsliklar (Buyuk Karl xalq maktablarini unga topshirgan)"
+    },
+    {
+     "page": 11,
+     "label": "Eyngard – tarixchi; zamondoshlari «mehnatsevar chumoli» deb atagan",
+     "info": "Buyuk Karl hayoti va faoliyatiga oid asar"
+    },
+    {
+     "page": 11,
+     "label": "Kesariyalik Prokopiy (VI asr) – Vizantiya tarixchisi",
+     "info": "Tarixiy asarlar"
+    },
+    {
+     "page": 11,
+     "label": "Lev Diakon (X asr) – Vizantiya tarixchisi",
+     "info": "Tarixiy asarlar"
+    },
+    {
+     "page": 11,
+     "label": "Marko Polo – venetsiyalik savdogar, sayyoh (XIII asr)",
+     "info": "Sharq mamlakatlarini tavsiflagan kitob"
+    }
+   ]
+  },
+  {
+   "name": "Sharq mualliflari va allomalari",
+   "world": true,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 11,
+     "label": "Nizomulmulk – saljuqiylarning bosh vaziri",
+     "info": "«Siyosatnoma»"
+    },
+    {
+     "page": 11,
+     "label": "Abu Ali ibn Sino (980–1037) – tabib; Yevropada Avitsenna",
+     "info": "«Al-qonun fit-tib»"
+    },
+    {
+     "page": 11,
+     "label": "Ptolemey – yunon astronomi",
+     "info": "«Yulduzlar jadvali»"
+    },
+    {
+     "page": 11,
+     "label": "Abul-Ala Axvala – tarixchi",
+     "info": "«Tarix»"
+    },
+    {
+     "page": 11,
+     "label": "Hamdulloh Qazviniy – tarixchi va geograf",
+     "info": "Abul-Ala Axvalaning «Tarix» asariga tayanib, saljuqiylarning IX asrda Buxoro va Samarqandga kelib joylashganini yozgan"
+    },
+    {
+     "page": 11,
+     "label": "Ibn Fadlan – sayyoh",
+     "info": "«Sayohatnoma» (921–922-yillarda Bag‘doddan Eron, O‘rta Osiyo orqali Bulg‘orga qilgan sayohati)"
+    },
+    {
+     "page": 11,
+     "label": "Al-Ma’sudiy, ibn Dasta, ibn Battuta – sayyohlar",
+     "info": "Dunyoni Atlantikadan Tinch okeanigacha, Afrikadan Rusgacha kezib, aholisi, tabiati, o‘simlik va hayvonot dunyosi haqida ma’lumotlar qoldirgan"
+    },
+    {
+     "page": 11,
+     "label": "Konfutsiy – xitoy donishmandi",
+     "info": "Hikmatli so‘zlari va asarlari (amaldorlikka imtihonda ulardan parchalar yoddan aytilgan)"
+    },
+    {
+     "page": 11,
+     "label": "Kalidasa – hind dramaturgi",
+     "info": "Pyesa va asarlari (ko‘plab zamonaviy tillarga o‘girilgan)"
+    },
+    {
+     "page": 11,
+     "label": "Abulqosim Firdavsiy, Umar Xayyom – Sharq mutafakkirlari",
+     "info": "Ilmiy-adabiy merosi"
+    },
+    {
+     "page": 11,
+     "label": "Muhammad al-Xorazmiy, Ahmad al-Farg‘oniy, Abu Rayhon Beruniy",
+     "info": "Ilmiy merosi (algebra, zij, Yer o‘lchami va boshqalar)"
+    }
+   ]
+  },
+  {
+   "name": "Tadqiqotchilar",
+   "world": true,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 11,
+     "label": "Shayx Ismoil Maxdum Sotti Oxund Namangoniy",
+     "info": "«Toshkentdagi «Usmon mus’hafi»ning tarixi»"
+    },
+    {
+     "page": 11,
+     "label": "Hamid Ziyoyev – tarixchi",
+     "info": "«Usmon mus’hafi» tarixi bo‘yicha tadqiqot"
+    },
+    {
+     "page": 11,
+     "label": "Shayx Muhammad Sodiq Muhammad Yusuf",
+     "info": "«Islom tarixi»"
+    }
+   ]
+  },
+  {
+   "name": "Qonunlar, solnomalar va muqaddas kitoblar",
+   "world": true,
+   "columns": [
+    "Manba",
+    "Izoh"
+   ],
+   "rows": [
+    {
+     "page": 11,
+     "label": "«Sali haqiqati»",
+     "info": "Xlodvig buyrug‘i bilan Sali franklarining eski odat-qonunlari to‘planib, lotin tilida bitilgan"
+    },
+    {
+     "page": 12,
+     "label": "«Alfred haqiqati»",
+     "info": "Qirol Alfred buyrug‘i bilan anglosaks qirolliklarining qadimgi qonunlari to‘plami"
+    },
+    {
+     "page": 12,
+     "label": "«Anglosakson solnomasi»",
+     "info": "Alfred davrida tuzilgan; muhim voqealar yilma-yil qayd etilgan"
+    },
+    {
+     "page": 12,
+     "label": "«Rus haqiqati»",
+     "info": "Yaroslav Donishmand davrida tuzilgan qonunlar"
+    },
+    {
+     "page": 12,
+     "label": "Qur’on",
+     "info": "Islom dinining muqaddas kitobi"
+    },
+    {
+     "page": 12,
+     "label": "«Usmon mus’hafi» («Toshkent Qur’oni»)",
+     "info": "Xalifa Usmon davrida ko‘chirilgan Qur’on nusxasi"
+    },
+    {
+     "page": 12,
+     "label": "«Ming bir kecha»",
+     "info": "Arab adabiyoti durdonasi; ko‘plab xalqlar og‘zaki ijodi asosida yaratilgan"
+    }
+   ]
+  },
+  {
+   "name": "Asarlar va ularning izohlari",
+   "world": true,
+   "columns": [
+    "Asar – muallif",
+    "Izoh"
+   ],
+   "rows": [
+    {
+     "page": 12,
+     "label": "«Galliya urushi haqida xotiralar» – Yuliy Sezar",
+     "info": "German qabilalari haqidagi ilk yozma ma’lumotlar keltirilgan asarlardan biri."
+    },
+    {
+     "page": 12,
+     "label": "«Germaniya» – Korneliy Tatsit",
+     "info": "German qabilalari haqidagi ilk yozma ma’lumotlar keltirilgan. Germanlar Yevropaning shimolida, Reyndan Elba daryosigacha bo‘lgan hududlarda yashagan; baland bo‘ylari, ko‘k ko‘zlari, qizg‘ish sochlari, jangovarlik va uddaburonliklari bilan janubiy xalqlardan ajralib turgan."
+    },
+    {
+     "page": 12,
+     "label": "Eyngard asari",
+     "info": "Bu asardan Buyuk Karl hayoti va faoliyatiga oid ma’lumotlarni olamiz."
+    },
+    {
+     "page": 12,
+     "label": "Marko Polo kitobi",
+     "info": "Marko Polo 25 yillik sayohatining 17 yilini Xubilay saroyida o‘tkazib, yevropaliklardan birinchi bo‘lib Sharq o‘lkalarini o‘z kitobida tavsiflagan. Kitobdagi Sharqning afsonaviy boyliklari 200 yildan so‘ng Xristofor Kolumbda katta taassurot qoldirgan."
+    },
+    {
+     "page": 12,
+     "label": "«Sali haqiqati»",
+     "info": "Yer-mulk faqat erkaklar tomonidan meros sifatida avloddan-avlodga o‘tgan; jinoyatlarning turiga qarab turli jarima va jazolar qo‘llanilgan. Qonunlarda ijtimoiy tengsizlik aks etgan: zodagonlar, erkin franklar, qaram kishilar yoki qullar jinoyatlariga qarab turlicha jarimaga tortilgan."
+    },
+    {
+     "page": 12,
+     "label": "«Anglosakson solnomasi»",
+     "info": "250 yil davomida bitilgan; bu solnoma bo‘lmaganida tarixchilar Angliyaning o‘rta asrlar tarixi haqida cheklangan ma’lumotga ega bo‘lishardi."
+    },
+    {
+     "page": 12,
+     "label": "«Alfred haqiqati»",
+     "info": "Anglosaks qirolliklarining qadimgi qonunlari, haqiqatlari bitta to‘plamga yig‘ilgan. Alfred lotin mualliflarining asarlarini anglosaks tiliga tarjima qildirgan."
+    },
+    {
+     "page": 12,
+     "label": "«Rus haqiqati»",
+     "info": "Yaroslav davrida tuzilgan qonunlar; uning vorislari davrida yangi moddalar kiritilgan."
+    },
+    {
+     "page": 12,
+     "label": "«Siyosatnoma» – Nizomulmulk",
+     "info": "Davlat boshqaruv asoslariga oid asar."
+    },
+    {
+     "page": 12,
+     "label": "«Al-qonun fit-tib» – Abu Ali ibn Sino",
+     "info": "Shoh asar; antik dunyo, hind va o‘rta osiyolik tabiblar tajribalari umumlashtirilgan."
+    },
+    {
+     "page": 12,
+     "label": "«Yulduzlar jadvali» – Ptolemey",
+     "info": "Al-Farg‘oniy bu asarda berilgan ma’lumotlarni ko‘rib chiqish va barcha asosiy joylarning geografik koordinatalarini yangidan aniqlash tadqiqotlarida faol ishtirok etgan."
+    },
+    {
+     "page": 12,
+     "label": "«Tarix» – Abul-Ala Axvala",
+     "info": "Hamdulloh Qazviniy shu asarga tayanib saljuqiylarning IX asrda Buxoro va Samarqand shaharlariga kelib joylashganini aytib o‘tadi."
+    },
+    {
+     "page": 12,
+     "label": "«Sayohatnoma» – Ibn Fadlan",
+     "info": "921–922-yillarda Bag‘doddan boshlangan, Eron va O‘rta Osiyo orqali Bulg‘or mamlakatiga qilingan sayohat tasviri."
+    },
+    {
+     "page": 12,
+     "label": "«Ming bir kecha»",
+     "info": "Arab savdogarlari va sayyohlari olib kelgan ertak, rivoyat va afsonalar asosida yaratilgan butun dunyoga mashhur arab adabiyoti durdonasi; ko‘plab xalqlarning og‘zaki ijodini qamrab olgan."
+    },
+    {
+     "page": 12,
+     "label": "Qur’on",
+     "info": "Arabcha «qiroat», «o‘qish»; Alloh taolo tomonidan Muhammad (s.a.v.)ga vahiy orqali nozil qilingan islom dinining muqaddas kitobi. Xalifa Usmon buyrug‘i bilan matni to‘planib, bir butun kitob shakliga keltirilgan va turli o‘lkalarga tarqatilgan."
+    },
+    {
+     "page": 13,
+     "label": "«Usmon mus’hafi» («Toshkent Qur’oni»)",
+     "info": "Xalifa Usmon aynan shu Qur’onni o‘qib o‘tirganida o‘ldirilgan. Hajmi 68x53 sm, 353 varaqdan iborat bo‘lgan. 1997-yilda YUNESKOning «Dunyo xotirasi» ro‘yxatiga kiritilgan; Toshkentdagi «Hazrati Imom» majmuasidagi «Mo‘yi Muborak» madrasasi muzeyida saqlanmoqda. Misr podshohi Baybars uni Berkaxonga sovg‘a qilgan, Amir Temur Oltin O‘rdani egallagach Samarqandga olib kelgan."
+    },
+    {
+     "page": 13,
+     "label": "«Islom tarixi» – Shayx Muhammad Sodiq Muhammad Yusuf",
+     "info": "Islomiy fath shartlari: islomni qabul qilish; qabul qilmasa – jizya to‘lash va xalqni islom da’vatidan to‘smaslik; ikkala shart bajarilmasa – jang."
+    }
+   ]
+  }
+ ],
+ "8": [
+  {
+   "name": "Turon mualliflari",
+   "world": false,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 1,
+     "label": "Amir Temur",
+     "info": "«Temur tuzuklari» («Tuzuklar»)"
+    },
+    {
+     "page": 1,
+     "label": "Mirzo Ulug‘bek – astronom, hukmdor",
+     "info": "«Ziji jadidi Ko‘ragoniy» («Ziji Ulug‘bek», «Zij»)\n«Bir daraja sinusini aniqlash haqida risola»\n«Risolayi Ulug‘bek»\n«Tarixi arba’ ulus» («To‘rt ulus tarixi»)"
+    },
+    {
+     "page": 1,
+     "label": "Alisher Navoiy",
+     "info": "«Xamsa»\n«Hiloliya» (qasida)\n«Badoye ul-bidoya» («Badiiylik ibtidosi») – birinchi devoni\n«Devon»\n«Majolis un-nafois»\n«Mahbub ul-qulub»\n«Tarixi muluki Ajam» («Ajam shohlari tarixi», 1488)\n«Tarixi anbiyo va hukamo» («Payg‘ambarlar va hakimlar tarixi», 1485– 1498)\n«Vaqfiya» (1481)"
+    },
+    {
+     "page": 1,
+     "label": "Sulton Husayn Mirzo (taxallusi – Husayniy)",
+     "info": "«Majolis ul-ushshoq» She’rlar devoni\n«Risola» (Navoiyga bag‘ishlangan; 1945-yilda turk olimi Ismoil Hikmat topgan)"
+    },
+    {
+     "page": 1,
+     "label": "Zahiriddin Muhammad Bobur",
+     "info": "«Boburnoma»"
+    },
+    {
+     "page": 1,
+     "label": "Sharafuddin Ali Yazdiy",
+     "info": "«Zafarnoma» (1425)"
+    },
+    {
+     "page": 1,
+     "label": "Nizomiddin Shomiy",
+     "info": "«Zafarnoma»"
+    },
+    {
+     "page": 1,
+     "label": "Hofizi Abru",
+     "info": "«Tarixlar sarasi»"
+    },
+    {
+     "page": 1,
+     "label": "Abdurazzoq Samarqandiy",
+     "info": "«Matlayi sa’dayn va majmayi bahrayn»"
+    },
+    {
+     "page": 1,
+     "label": "G‘iyosiddin Ali",
+     "info": "«Temurning Hindistonga yurishi»"
+    },
+    {
+     "page": 1,
+     "label": "Mirxond",
+     "info": "«Soflik bog‘i»"
+    },
+    {
+     "page": 1,
+     "label": "Zayniddin Vosifiy – tarixchi, shoir",
+     "info": "«Badoye ul-vaqoye»"
+    },
+    {
+     "page": 1,
+     "label": "Abulg‘oziy Bahodirxon",
+     "info": "«Shajarayi turk»"
+    },
+    {
+     "page": 1,
+     "label": "Pahlavon Mahmud (1247–1326) – faylasuf, ruboiynavis; «Puryovaliy»",
+     "info": "«Haqiqatlar xazinasi» (masnaviy); ruboiylari"
+    },
+    {
+     "page": 1,
+     "label": "Nosiriddin Rabg‘uziy (XIII asr oxiri – XIV asr boshi)",
+     "info": "«Qisasi Rabg‘uziy» («Qisasul anbiyo»)"
+    },
+    {
+     "page": 1,
+     "label": "Amir Xusrav Dehlaviy (1253– 1325)",
+     "info": "«Xamsa»\n«Xizrxon va Duvalra»\n«G‘oliblik kaliti»\n«Falakning to‘qqiz gumbazi»"
+    },
+    {
+     "page": 1,
+     "label": "Burhoniddin Nafis ibn Avaz Hakim al-Kirmoniy – tabib",
+     "info": "«Dori tayyorlash san’ati»"
+    },
+    {
+     "page": 1,
+     "label": "Kamoliddin Behzod – musavvir",
+     "info": "«Yusuf va Zulayxo» miniatyurasi (Sa’diyning «Bo‘ston»i uchun, 1488)"
+    },
+    {
+     "page": 1,
+     "label": "Maqsud Shayxzoda",
+     "info": "«Jaloliddin Manguberdi» (drama, 1944)"
+    },
+    {
+     "page": 1,
+     "label": "Mirkarim Osim",
+     "info": "«Temur Malik» (hikoya)"
+    },
+    {
+     "page": 1,
+     "label": "O. Bo‘riyev",
+     "info": "«Amir Temur – Turon sultoni»"
+    }
+   ]
+  },
+  {
+   "name": "Xorijiy mualliflar va tadqiqotchilar",
+   "world": false,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 2,
+     "label": "Abu Usmon Minhojiddin ibn Sirojiddin (Abu Umar Juzjoniy)",
+     "info": "«Tabaqoti Nosiriy»"
+    },
+    {
+     "page": 2,
+     "label": "Rashiduddin Fazlulloh",
+     "info": "«Jome at-tavorix»"
+    },
+    {
+     "page": 2,
+     "label": "Alouddin (Otamalik) Juvayniy",
+     "info": "«Tarixi jahongusho»"
+    },
+    {
+     "page": 2,
+     "label": "Shihobiddin an-Nasaviy",
+     "info": "«Siyrat as-sulton Jaloliddin Mangburni»"
+    },
+    {
+     "page": 2,
+     "label": "Ibn Battuta – sayyoh",
+     "info": "«Sayohatnoma»"
+    },
+    {
+     "page": 2,
+     "label": "Muiniddin Natanziy",
+     "info": "«Muntaxab ut-tavorixi Muiniy»"
+    },
+    {
+     "page": 2,
+     "label": "Ahmad Fasih Havofiy",
+     "info": "«Mujmali Fasihiy»"
+    },
+    {
+     "page": 2,
+     "label": "Ibn Arabshoh",
+     "info": "«Amir Temur tarixi»"
+    },
+    {
+     "page": 2,
+     "label": "Jaloliddin Rumiy (1207–1272)",
+     "info": "«Masnaviyi ma’naviy»"
+    },
+    {
+     "page": 2,
+     "label": "Sa’diy Sheroziy (1219–1293)",
+     "info": "«Guliston», «Bo‘ston»"
+    },
+    {
+     "page": 2,
+     "label": "Nizomiy Ganjaviy",
+     "info": "«Maxzan ul-asror»"
+    },
+    {
+     "page": 2,
+     "label": "Abulqosim Firdavsiy",
+     "info": "«Shohnoma»"
+    },
+    {
+     "page": 2,
+     "label": "Ptolemey (Batlimus)",
+     "info": "«Al-Majistiy»"
+    },
+    {
+     "page": 2,
+     "label": "Yan Geveliy",
+     "info": "«Astronomiya darakchisi»"
+    },
+    {
+     "page": 2,
+     "label": "Rui Gonsales de Klavixo – ispan elchisi",
+     "info": "«Samarqandga – Temur saroyiga sayohat kundaligi» («Esdaliklar», 1403– 1406)"
+    },
+    {
+     "page": 2,
+     "label": "Ioann Grinlo – Rim papasi va Karl VI elchisi",
+     "info": "«Temur va uning saroyiga oid xotiralar»"
+    },
+    {
+     "page": 2,
+     "label": "Perondino – italiyalik olim",
+     "info": "«Skifiyalik Tamerlanning ulug‘vorligi» (1553, Florensiya)"
+    },
+    {
+     "page": 2,
+     "label": "Pero Meksika – ispan tarixchisi",
+     "info": "«Buyuk Temur tarixi»"
+    },
+    {
+     "page": 2,
+     "label": "Xristofor Marlo – ingliz dramaturgi",
+     "info": "«Buyuk Temur» (sahna asari)"
+    },
+    {
+     "page": 2,
+     "label": "Georg Fridrix Hendel – nemis kompozitori",
+     "info": "«Temur» operasi (1724; librettosi Nikolo Franchesko Haymniki)"
+    },
+    {
+     "page": 2,
+     "label": "Jerar Valter va Marsel Brion",
+     "info": "«Asrlar yodgorligi»"
+    },
+    {
+     "page": 2,
+     "label": "Marsel Brion",
+     "info": "«Menkim, Sohibqiron – Jahongir Temur»"
+    },
+    {
+     "page": 2,
+     "label": "Lyusen Keren – fransuz olimi",
+     "info": "«Tamerlan yoxud Sohibqiron saltanati»"
+    },
+    {
+     "page": 2,
+     "label": "J. P. Ru",
+     "info": "«Tamerlan»"
+    },
+    {
+     "page": 2,
+     "label": "F. Shlosser",
+     "info": "«Umumjahon tarixi»"
+    },
+    {
+     "page": 2,
+     "label": "Abulhay Habibiy",
+     "info": "«Temur davri san’atlari» (1974, Tehron, 1018 bet)"
+    }
+   ]
+  },
+  {
+   "name": "Asarlar va ularning izohlari",
+   "world": false,
+   "columns": [
+    "Asar – muallif",
+    "Izoh va parcha"
+   ],
+   "rows": [
+    {
+     "page": 2,
+     "label": "«Tabaqoti Nosiriy» – Minhojiddin ibn Sirojiddin",
+     "info": "Xorazmshoh elchiligining maqsadi – Chingizxonning tarixi, mo‘g‘ullarning Tamg‘och, Tibet, Chin va Uzoq Sharqdagi istilosi, mo‘g‘ul lashkarlarining ahvoli, soni va quroli haqida ma’lumot to‘plash bo‘lgani bayon qilingan."
+    },
+    {
+     "page": 2,
+     "label": "«Jome at-tavorix» – Rashiduddin Fazlulloh",
+     "info": "Parcha: Xorazmshohning dag‘dag‘asi Chingizxonga qattiq ta’sir qilgani: «…bir o‘zi tepalikka ko‘tarildi, bo‘yniga belbog‘ini tashlab, boshyalang yerga yotib ibodat qildi. Uch kungacha yig‘lab, xudoga nola qilib yordam so‘radi…»"
+    },
+    {
+     "page": 2,
+     "label": "«Shajarayi turk» – Abulg‘oziy Bahodirxon",
+     "info": "O‘tror voqeasi (Inolchiq – G‘oyirxon) va Chingizxonning Sulton Muhammadga xabari: «Yana Sulton Muhammadga kishi yubordikim, sening sari yurmoqqa qaror qildik. Senga ma’lum bo‘lsun, dedi»."
+    },
+    {
+     "page": 2,
+     "label": "«Tarixi jahongusho» – Alouddin Juvayniy",
+     "info": "O‘tror mudofaasi va G‘oyirxonning so‘nggi jangi tasvirlangan."
+    },
+    {
+     "page": 2,
+     "label": "«Siyrat as-sulton Jaloliddin Mangburni» – Shihobiddin Nasaviy",
+     "info": "Jaloliddin Manguberdi tavsifi: «…adolatni ulug‘lardi, ammo yashagan davridagi g‘alayonlar fe’l-atvorini o‘zgartirdi… Bachkana ta’riflarni yoqtirmagan, faqat «sulton» deya murojaat qilishlarini so‘ragan»."
+    },
+    {
+     "page": 3,
+     "label": "«Zafarnoma» – Sharafuddin Ali Yazdiy",
+     "info": "1425-yili yozilgan; Amir Temur ko‘klarga ko‘tarilgan. Muqaddimasida Temur Malikning so‘zlari: «Ikkingiz uchun ikki o‘q qoldi. O‘qlarimga achinaman. Yaxshisi, orqalaringga qaytib, hayotingizni saqlab qoling!». Obodonchilik haqida: «olam ravnaqi va ro‘shnoligi yo‘lida hafsalasi nihoyatda baland bo‘lgan (Amir Temur) obodonchilikka yaraydigan biron parcha yer ning zoye bo‘lishini ravo ko‘rmasdi»."
+    },
+    {
+     "page": 3,
+     "label": "«Zafarnoma» – Nizomiddin Shomiy",
+     "info": "Amir Temur siyosati haqida: «Bu cheksiz ne’mat va poyonsiz marhamatlar Amir Sohibqironning siyosati va adolati natijasidandir». Oqsaroy haqida: «Uning toq va ravoqlari ayiq yulduziga yetadi, binobarin, dunyoda unga teng keladigan narsani hech kim hech qachon ko‘rmagan va eshitmagan»."
+    },
+    {
+     "page": 3,
+     "label": "«Amir Temur tarixi» – Ibn Arabshoh",
+     "info": "Amir Temur salbiy inson sifatida tasvirlangan."
+    },
+    {
+     "page": 3,
+     "label": "«Sayohatnoma» – Ibn Battuta",
+     "info": "Tarmashirinxon haqida: «...Bir kuni men peshin namozini o‘qish uchun masjidga bordim. Ammo xon hali yo‘q edi. Uning mahramlaridan biri joynamoz keltirib, mehrob yaqiniga, odatda sulton namoz o‘qiydigan joyga yozdi va Hisomiddin Yog‘iy (imom)ga: «Sultonimiz tahoratlarini tugallamagunicha namozni boshlamay, kutib turar ekansiz», – dedi. Imom o‘rnidan tu…»"
+    },
+    {
+     "page": 3,
+     "label": "«Muntaxab ut-tavorixi Muiniy» – Muiniddin Natanziy",
+     "info": "Amir Qazag‘onning Donishmandchani o‘ldirib, Bayonqulini taxtga o‘tqazgani hikoya qilinadi."
+    },
+    {
+     "page": 3,
+     "label": "«Mujmali Fasihiy» – Ahmad Fasih Havofiy",
+     "info": "Sarbadorlar haqida: «Biz bunga yo‘l qo‘ymaymiz, bunday nomusga chiday olmaymiz. Agar shunday bo‘lsa, boshlarimiz dorga osilsa osilsin»; «Bizlar sarbadormiz (sarbador forschada «boshi dorda» degani), ya’ni boshimiz dorga osilishiga tayyormiz!»."
+    },
+    {
+     "page": 3,
+     "label": "«Temur tuzuklari» – Amir Temur",
+     "info": "Davlat boshqaruvi, harbiy tartiblar, qo‘shinga maosh berish tartibi bayon qilingan. «Tadbirlar va kengashlar»: «O‘zga mamlakatlarni zabt etish, ularni idora qilish, g‘anim lashkarlarini sindirish, dushmanni tuzoqqa tushirish, muxoliflarning ko‘nglini ovlab, do‘stga aylanti rish, do‘st-dushman orasida muomala, murosa-madora qilish xususida ushbu tadbir va kengashlarni qo‘lladim». Obodonchilik haqida: «...Har bir shaharda masjidlar, madrasalar, xonaqolar, hammomlar qurishni, musofir yo‘lovchilar uchun yo‘l ustida rabotlar bino qilishni, daryolar ustida ko‘priklar qurishni buyurdim. Kim biron sahroni obod qilsa yoki biron bog‘ ko‘kartirsa, yoxud biron xa rob bo‘lib yotgan yerni obod qilsa, birinchi yili undan hech narsa olmasinlar, uchinchi yili qonun-qoidaga muvofiq xiroj yig‘ilsin»."
+    },
+    {
+     "page": 3,
+     "label": "«Masnaviyi ma’naviy» – Jaloliddin Rumiy",
+     "info": "Tasavvufiy hikoyatlar."
+    },
+    {
+     "page": 3,
+     "label": "«Guliston», «Bo‘ston» – Sa’diy Sheroziy",
+     "info": "Insonlarni totuvlikka, hukmdorlarni adolat va insofga chaqiradi, salbiy xususiyatlarni qoralaydi."
+    },
+    {
+     "page": 3,
+     "label": "«Qisasi Rabg‘uziy» – Nosiriddin Rabg‘uziy",
+     "info": "Mo‘g‘ul beklaridan Nosiriddin To‘qbug‘aning iltimosiga ko‘ra 1309-yilda yozilgan. 72 qismdan iborat; payg‘ambarlar haqidagi qissalar, diniy rivoyat va hikoyatlar, xalq og‘zaki ijodi asosida bayon etilgan diniy-falsafiy, tarixiy, axloqiy asar. Bizgacha uning faqat shu asari yetib kelgan."
+    },
+    {
+     "page": 3,
+     "label": "«Haqiqatlar xazinasi» – Pahlavon Mahmud",
+     "info": "Masnaviy (yaratgani haqida ma’lumotlar bor)."
+    },
+    {
+     "page": 3,
+     "label": "«Ziji jadidi Ko‘ragoniy» – Mirzo Ulug‘bek",
+     "info": "Ulug‘bek ilmiy merosining eng asosiysi. 1437-yilda 1018 yulduz to‘plami tartiblab chiqilgan; yulduzlar bilimi sohasida dunyoning eng buyuk asarlaridan biri. 1648- yili Grivs «Zij»dagi 98 yulduz jadvalini va geografik jadvalni, 1650-yili birinchi maqolasini lotincha nashr etgan."
+    },
+    {
+     "page": 3,
+     "label": "«Risolayi Ulug‘bek» – Mirzo Ulug‘bek",
+     "info": "Astronomiyaga oid; yagona nusxasi Hindistonda, Aligarx universiteti kutubxonasida saqlanadi."
+    },
+    {
+     "page": 4,
+     "label": "«Tarixi arba’ ulus» («To‘rt ulus tarixi») – Mirzo Ulug‘bek",
+     "info": "Tarixga oid asar (Chig‘atoy ulusi tarixi)."
+    },
+    {
+     "page": 4,
+     "label": "«Al-Majistiy» – Ptolemey (Batlimus)",
+     "info": "1420-yil 21-sentyabrda Ulug‘bek madrasasida 90 olim va talaba huzurida shu asar bo‘yicha imtihon darsi o‘tilgan."
+    },
+    {
+     "page": 4,
+     "label": "«Badoye ul-vaqoye» – Zayniddin Vosifiy",
+     "info": "Ulug‘bek madrasasiga mudarris tayinlash lavhasi (Mavlono Havofiy) va Sulton Husayn bilan Navoiy munosabati tasvirlangan."
+    },
+    {
+     "page": 4,
+     "label": "«Astronomiya darakchisi» – Yan Geveliy",
+     "info": "Gravyurada Uraniya yonida Mirzo Ulug‘bek, Vilgelm IV, Yan Geveliy, Ptolemey, Tixo Brage, Richchi Ole tasvirlangan (XVII asr)."
+    },
+    {
+     "page": 4,
+     "label": "«Majolis un-nafois» – Alisher Navoiy",
+     "info": "Ulug‘bekning she’rlaridan namunalar va xattot Sultonali Mashhadiy faoliyati haqida ma’lumot berilgan."
+    },
+    {
+     "page": 4,
+     "label": "«Mahbub ul-qulub» – Alisher Navoiy",
+     "info": "Navoiyning tabiblar va tibbiyot haqidagi fikrlari bayon etilgan; tibbiyot va tabiblarga maxsus bob bag‘ishlangan."
+    },
+    {
+     "page": 4,
+     "label": "«Badoye ul-bidoya» – Alisher Navoiy",
+     "info": "Birinchi devoni; 1472–1476-yillarda shohning amri va istagiga ko‘ra o‘zi kitob qilgan."
+    },
+    {
+     "page": 4,
+     "label": "«Hiloliya» – Alisher Navoiy",
+     "info": "Sulton Husayn Mirzo taxtga chiqqanida (1469) unga taqdim etgan qasida."
+    },
+    {
+     "page": 4,
+     "label": "«Tarixi muluki Ajam» – Alisher Navoiy",
+     "info": "1488; qisqa tarix. «Tarixi Tabariy», «Shohnoma» asarlarini to‘ldiradi; afsonaviy shoh Qayumarsdan sosoniylarning so‘nggi vakili Yazdi Shahriyorgacha bo‘lgan shohlar tarixi."
+    },
+    {
+     "page": 4,
+     "label": "«Tarixi anbiyo va hukamo» – Alisher Navoiy",
+     "info": "1485–1498. Birinchi bo‘limida payg‘ambarlar (Odam, Nuh, Iso, Muso, Ya’qub, Sulaymon, Yusuf, Dovud) tarixi; «Hukamo zikrida» bo‘limida Fishog‘urs, Jomosp, Buqrot, Suqrot, Aflotun, Arastu, Bolinos, Jolinus, Batlimus, Buzurgmehr haqida hikoyalar."
+    },
+    {
+     "page": 4,
+     "label": "«Vaqfiya» – Alisher Navoiy",
+     "info": "1481. Vaqf yerlari va mulklari, ulardan foydalanish, Navoiy mablag‘lari hisobiga qurilgan xayriya muassasalari, ilmiy-madaniy binolar va bog‘lar haqida."
+    },
+    {
+     "page": 4,
+     "label": "«Boburnoma» – Zahiriddin Muhammad Bobur",
+     "info": "Samarqand haqida: «Temurbekdin burun Temurbekdek ulug‘ podshoh Samarqandni poytaxt qilg‘on emasdur... Chun Keshning qobiliyati shahar bo‘lmoqqa Samarqandcha emas edi, oxir poytaxt uchun Temurbek Samarqandni ixtiyor qildi»."
+    },
+    {
+     "page": 4,
+     "label": "«Dori tayyorlash san’ati» – Burhoniddin Kirmoniy",
+     "info": "Oddiy va murakkab dorilar retseptini tuzish, tayyorlash va ishlatish usullari bayon etilgan."
+    },
+    {
+     "page": 4,
+     "label": "«Samarqandga – Temur saroyiga sayohat kundaligi» («Esdaliklar») – Klavixo",
+     "info": "1403–1406. Yevropada Amir Temur haqidagi eng muhim manbalardan. 1582-yili Sevilyada nashr etilgan; keyinchalik «Buyuk Temur tarixi», «Temur qarorgohi», «Samarqandga sayohat kundaligi» nomlari bilan ispan tilida bir necha bor nashr qilingan."
+    },
+    {
+     "page": 4,
+     "label": "«Temur va uning saroyiga oid xotiralar» – Ioann Grinlo",
+     "info": "23 bobdan iborat; Amir Temur taxtga chiqqanidan 1402-yil avgustigacha bo‘lgan voqealar. Grinlo – Amir Temur haqida asar yozgan yevropalik birinchi muallif."
+    },
+    {
+     "page": 4,
+     "label": "«Skifiyalik Tamerlanning ulug‘vorligi» – Perondino",
+     "info": "1553-yili Florensiyada bosilgan; Yevropa olimlarining Amir Temur haqidagi birinchi ilmiy tadqiqoti."
+    },
+    {
+     "page": 4,
+     "label": "«Asrlar yodgorligi» – J. Valter va M. Brion",
+     "info": "Lyusen Keren keltirishicha: «Yaqinda Jerar Valter va Marsel Brion Amir Temurni o‘zlarining «Asrlar yodgorligi» asarlariga qahramon qilib tanlashdi va Sohibqironni «XV asr taqdirini hal qilgan inson» deb atashdi»."
+    },
+    {
+     "page": 4,
+     "label": "«Tamerlan yoxud Sohibqiron saltanati» (Keren), «Tamerlan» (J. P. Ru)",
+     "info": "Amir Temur haqidagi 100 dan ortiq asar ro‘yxati keltirilgan."
+    },
+    {
+     "page": 4,
+     "label": "«Umumjahon tarixi» – F. Shlosser",
+     "info": "Amir Temur haqida: «Omadli jangchi, dunyoning yagona hukmdori, taktik va strategik bilimlarni uyg‘unlashtirgan zot»."
+    }
+   ]
+  },
+  {
+   "name": "Mualliflar va asarlar",
+   "world": true,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 5,
+     "label": "Marko Polo – venetsiyalik savdogar, sayyoh",
+     "info": "«Marko Polo kitobi»"
+    },
+    {
+     "page": 5,
+     "label": "Rui Gonsales de Klavixo – ispan diplomati",
+     "info": "«Esdaliklar» («Buyuk Temur tarixi», «Temur qarorgohi», «Samarqandga sayohat kundaligi»; 1582-yil – «Buyuk Temurning hayoti va faoliyati»)"
+    },
+    {
+     "page": 5,
+     "label": "Fridrix II – Germaniya imperatori",
+     "info": "«Qushlar bilan ov qilish san’ati»"
+    },
+    {
+     "page": 5,
+     "label": "Alfonso X – Kastiliya qiroli",
+     "info": "«Huquqning yetti bo‘limi» (qonunlar to‘plami)"
+    },
+    {
+     "page": 5,
+     "label": "Stefan Dushan – Serbiya imperatori",
+     "info": "«Qonunlar to‘plami»"
+    },
+    {
+     "page": 5,
+     "label": "Luka Pacholi – matematik",
+     "info": "«Ilohiy nisbat to‘g‘risida»"
+    },
+    {
+     "page": 5,
+     "label": "Foma Akvinskiy",
+     "info": "Arastu falsafasi va xristianlik ta’limoti tadqiqi (ilohiyot asoslari)"
+    },
+    {
+     "page": 5,
+     "label": "Rojer Bekon, Buyuk Albert",
+     "info": "Yevropada kimyo sohasiga oid birinchi asarlar"
+    },
+    {
+     "page": 5,
+     "label": "Jon Viklif",
+     "info": "Injilni ingliz tiliga tarjima qilgan"
+    },
+    {
+     "page": 5,
+     "label": "Dante Aligyeri",
+     "info": "Asarlarini lotin tilida emas, italyan tilida yozgan"
+    },
+    {
+     "page": 5,
+     "label": "Franchesko Petrarka, Jovanni Bokkachcho",
+     "info": "Yuksak obraz va fikrlarni umumiy tilda ifodalay boshlagan ilk ijodkorlar"
+    },
+    {
+     "page": 5,
+     "label": "Tommazo Mazachcho (1401– 1428) – rassom",
+     "info": "«Statir mo‘jizasi»"
+    },
+    {
+     "page": 5,
+     "label": "Andrea del Verrokkio (1435– 1488) – haykaltarosh",
+     "info": "«David», «Iso Masih va avliyo Foma», «Qo‘mondon Bartolomeo Kolleoni» haykallari"
+    },
+    {
+     "page": 5,
+     "label": "Ibn Battuta – arab sayyohi",
+     "info": "«Sayohatnoma»"
+    },
+    {
+     "page": 5,
+     "label": "Lyusyen Keren va Akmal Saidov",
+     "info": "«Amir Temur va Fransiya»"
+    }
+   ]
+  },
+  {
+   "name": "Qonunlar, eposlar va boshqa asarlar",
+   "world": true,
+   "columns": [
+    "Asar",
+    "Izoh"
+   ],
+   "rows": [
+    {
+     "page": 5,
+     "label": "«Erkinlikning buyuk xartiyasi»",
+     "info": "1215-yilda Angliyada qabul qilingan"
+    },
+    {
+     "page": 5,
+     "label": "«Huquqning yetti bo‘limi»",
+     "info": "Alfonso X yaratgan qonunlar to‘plami; Rim huquqi asos qilib olingan, o‘rta asrlar Yevropasidagi dastlabki umumiy qonunlar to‘plamlaridan biri"
+    },
+    {
+     "page": 5,
+     "label": "«Qonunlar to‘plami»",
+     "info": "Serbiya imperatori Stefan Dushan qonunlari"
+    },
+    {
+     "page": 5,
+     "label": "«Yongle ensiklopediyasi»",
+     "info": "1408-yilda imperator Yongle davrida yozilgan Xitoy sivilizatsiyasi to‘plami"
+    },
+    {
+     "page": 5,
+     "label": "«Davlat boshqaruvi to‘g‘risida» Katta kodeks",
+     "info": "Koreya (Choson) qiroli Seongjong davrida nihoyasiga yetkazilgan"
+    },
+    {
+     "page": 5,
+     "label": "«Kasalliklarni davolash to‘g‘risida»",
+     "info": "XII asrda Salernoda yozilgan risola"
+    },
+    {
+     "page": 5,
+     "label": "«Sid haqida qo‘shiq» (Ispaniya, XII asr), «Nibelunglar qo‘shig‘i» (Germaniya, XII asr), «Robin Gud haqida ballada» (Angliya, XIV asr)",
+     "info": "O‘rta asr qahramonlik eposlari"
+    },
+    {
+     "page": 5,
+     "label": "«Tulki haqida roman», «Atirgul haqida roman» (Fransiya), «Pop Amis» (Germaniya)",
+     "info": "Shahar adabiyotining satirik dostonlari"
+    },
+    {
+     "page": 5,
+     "label": "«Kitob al-Burxon»",
+     "info": "Oy fazalari tasvirlangan astronomiyaga oid qo‘lyozma"
+    }
+   ]
+  },
+  {
+   "name": "Asarlar va ularning izohlari",
+   "world": true,
+   "columns": [
+    "Asar – muallif",
+    "Izoh"
+   ],
+   "rows": [
+    {
+     "page": 5,
+     "label": "«Marko Polo kitobi»",
+     "info": "Marko Polo Osiyo bo‘ylab sayohatida ko‘rgan-kechirganlari haqida yozgan. Maroqli hikoyalarga boy; yevropaliklarning Osiyoga qiziqishini orttirgan va olam haqidagi tasavvurlarini boyitgan."
+    },
+    {
+     "page": 6,
+     "label": "«Esdaliklar» – Klavixo",
+     "info": "Klavixo Temur saltanati bilan shaxsan tanishib, davlat va jamiyat hayotini tasvirlagan: Sharq mamlakatlari va shaharlari, xalqlarning turmushi, Amir Temur barpo etgan binolar, savdo rastalari, Temuriylar davlatining siyosiy va savdo aloqalari, Temur saroyidagi tartib-qoidalar. Birinchi marta 1582-yili Sevilyada «Buyuk Temurning hayoti va faoliyati» nomi bilan chop etilgan."
+    },
+    {
+     "page": 6,
+     "label": "«Qushlar bilan ov qilish san’ati» – Fridrix II",
+     "info": "Butun Yevropada ushbu mavzuga bag‘ishlangan birinchi kitob."
+    },
+    {
+     "page": 6,
+     "label": "«Huquqning yetti bo‘limi» – Alfonso X",
+     "info": "Rim huquqi asos qilib olingan; o‘rta asrlar Yevropa jamiyatidagi qonunlarning dastlabki umumiy to‘plamlaridan biri."
+    },
+    {
+     "page": 6,
+     "label": "«Ilohiy nisbat to‘g‘risida» – Luka Pacholi",
+     "info": "Rassom va me’morlar uchun amaliy qo‘llanma bo‘lib xizmat qilgan."
+    },
+    {
+     "page": 6,
+     "label": "«Pop Amis»",
+     "info": "XIII asrda Germaniyada yaratilgan novella; har qanday vaziyatdan unumli foydalanadigan aqlli ruhoniy qiyofasida jamiyat muammolari ko‘rsatilgan."
+    },
+    {
+     "page": 6,
+     "label": "«Statir mo‘jizasi» – Mazachcho",
+     "info": "Noyob kompozitsion xususiyatlari bilan rassomning yuksak mahorati va iste’dodini namoyon qilgan. Mazachcho – Ilk Uyg‘onish davrining birinchi rassomi."
+    },
+    {
+     "page": 6,
+     "label": "«Qo‘mondon Bartolomeo Kolleoni» – Andrea del Verrokkio",
+     "info": "Venetsiyadagi San Jovanni maydonida o‘rnatilgan ulug‘vor ot haykali."
+    },
+    {
+     "page": 6,
+     "label": "«Amir Temur va Fransiya» – L. Keren, A. Saidov",
+     "info": "Amir Temurning Fransiya qiroli Karl VI bilan yozishmalari keltirilgan: «Sizning savdogarlaringiz biz tomonga kelsinlar va biz ularni izzat-ikrom qilamiz…»."
+    },
+    {
+     "page": 6,
+     "label": "«Sayohatnoma» – Ibn Battuta",
+     "info": "XIV asrning birinchi yarmida Afrika, O‘rta Osiyo, Hindiston, Xitoy va Ispaniyagacha qilingan sayohatlar."
+    }
+   ]
+  }
+ ],
+ "9": [
+  {
+   "name": "Mahalliy tarixchilar, shoirlar va olimlar",
+   "world": false,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 1,
+     "label": "Mas’ud bin Usmoniy Kuhistoniy",
+     "info": "«Abulxayrxon tarixi»"
+    },
+    {
+     "page": 1,
+     "label": "Zahiriddin Muhammad Bobur",
+     "info": "«Boburnoma» (1518–1519-yillarda yoza boshlagan)\n«Mubayyin» (1521) Devon: 119 g‘azal, 209 ruboiy, masnaviylar va boshqalar"
+    },
+    {
+     "page": 1,
+     "label": "Muhammad Shayboniyxon (taxallusi – Shohbaxt)",
+     "info": "«Devon»\n«Bahr ul-hido» («Hidoyat dengizi»)"
+    },
+    {
+     "page": 1,
+     "label": "Muhammad Solih – shoir, tarixchi, davlat arbobi",
+     "info": "«Shayboniynoma» (she’riy uslubda)"
+    },
+    {
+     "page": 1,
+     "label": "Muhammad Kamoliddin Binoiy (1453-yil Hirotda tug‘ilgan)",
+     "info": "«Shayboniynoma»"
+    },
+    {
+     "page": 1,
+     "label": "Sharafiddin Ali Yazdiy",
+     "info": "«Zafarnoma»\n«Muntaxabi Jome’ va tavorixi shoni» (Ulug‘bekka bag‘ishlangan)\n(Shayboniyxon davrida o‘zbek tiliga o‘girilgan)"
+    },
+    {
+     "page": 1,
+     "label": "Mirzo Muhammad Haydar",
+     "info": "«Tarixi Rashidiy»"
+    },
+    {
+     "page": 1,
+     "label": "Hofiz Tanish Buxoriy",
+     "info": "«Abdullanoma» («Sharafnomayi shohiy», 1584–1589)"
+    },
+    {
+     "page": 1,
+     "label": "Amin Ahmad Roziy",
+     "info": "«Haft iqlim» (1593–1594)"
+    },
+    {
+     "page": 1,
+     "label": "Mutribiy Samarqandiy – shoir, tazkiranavis",
+     "info": "«Tazkirati shuaro» (taxm. 1593–1595; dunyo xaritasi ilova qilingan)"
+    },
+    {
+     "page": 1,
+     "label": "Hasanxo‘ja Nisoriy – buxorolik adabiyotshunos olim, shoir",
+     "info": "«Muzakkiri ahbob» («Do‘stlar yodnomasi»)"
+    },
+    {
+     "page": 1,
+     "label": "Sulton Ali – tabib, olim",
+     "info": "«Dastur al-iloj», «Muqaddimayi dastur al-iloj»"
+    },
+    {
+     "page": 1,
+     "label": "Muhammad Yusuf – tabib",
+     "info": "«Isitmani o‘rganishga doir», «Qon tomiri va peshob»"
+    },
+    {
+     "page": 1,
+     "label": "Subhonqulixon (taxallusi – Nishoniy)",
+     "info": "«Ihyo at-tibbi Subhoniy» («Tibbi Subhoniy», «Subhoniy tibbiyoti bo‘yicha davolash»)\n«Subhonning hayotbaxsh tibbiyoti» (8 qism)\n«Lub-lavoih al-qamar fi-l-ixtiyorat» («Oy nurining ixtiyorat uchun mohiyati»)"
+    },
+    {
+     "page": 1,
+     "label": "Hoji Abdulazim Shar’iy",
+     "info": "«Ayn at-tavorix»"
+    },
+    {
+     "page": 1,
+     "label": "Mahmud ibn Vali",
+     "info": "«Bahr ul-asror»"
+    },
+    {
+     "page": 1,
+     "label": "Xoja Samandar Termiziy",
+     "info": "«Dastur al-muluk»"
+    },
+    {
+     "page": 1,
+     "label": "Muhammad Yusuf Munshiy",
+     "info": "«Muqimxon tarixi»"
+    },
+    {
+     "page": 1,
+     "label": "Mir Muhammad Amin Buxoriy",
+     "info": "«Ubaydullanoma»"
+    },
+    {
+     "page": 1,
+     "label": "Abdurahmon Tole",
+     "info": "«Tarixi Abulfayzxon» («Abulfayzxon tarixi»)"
+    },
+    {
+     "page": 1,
+     "label": "Hojamqulixon Balxiy",
+     "info": "«Qipchoqxon tarixi»"
+    },
+    {
+     "page": 1,
+     "label": "Muhammad Sharif Buxoriy",
+     "info": "«Mizan at-tibb» (unga sharhlar yozilgan)"
+    },
+    {
+     "page": 1,
+     "label": "So‘fi Olloyor",
+     "info": "«Sabot ul-ojizin» («Ojizlar saboti»)\n«Maslak ul-muttaqin» («Taqvodorlar maslagi»)"
+    },
+    {
+     "page": 1,
+     "label": "Muhammad Yoqub (amir Doniyolbiyning o‘g‘li)",
+     "info": "«Gulshan ul-mulk»"
+    },
+    {
+     "page": 1,
+     "label": "Muhammad Hakimxon to‘ra ibn Sayid Ma’sumxon",
+     "info": "«Muntaxab at-tavorix» («Saralangan tarixlar»)"
+    },
+    {
+     "page": 1,
+     "label": "Abulg‘ozi Bahodirxon – Xiva xoni, tarixchi",
+     "info": "«Shajarayi turk» (Anushaxon oxiriga yetkazgan)"
+    },
+    {
+     "page": 1,
+     "label": "Hasanbek Rumlu",
+     "info": "«Eng go‘zal tarix»"
+    },
+    {
+     "page": 2,
+     "label": "Munis Xorazmiy – shoir, tarixnavis, tarjimon, xattot",
+     "info": "«Firdavs ul-iqbol» (1806-yilda Eltuzarxon topshirig‘i bilan; Ogahiy yakunlagan)"
+    },
+    {
+     "page": 2,
+     "label": "Muhammad Rizo Ogahiy – shoir, tarixchi, davlat arbobi",
+     "info": "«Shohidi iqbol»; Kaltaminordagi she’riy ta’rixlar"
+    },
+    {
+     "page": 2,
+     "label": "Yusufbek Bayoniy",
+     "info": "«Shajarai Xorazmshohiy», «Xorazm tarixi» (1912)"
+    },
+    {
+     "page": 2,
+     "label": "Abdulkarim Namangoniy",
+     "info": "«Umarnoma» («Shohnomayi Umarxon», 1820)"
+    },
+    {
+     "page": 2,
+     "label": "Fazliy Namangoniy",
+     "info": "«Majmuayi shoiron» (1821; 63 shoir she’rlari)"
+    },
+    {
+     "page": 2,
+     "label": "Avaz Muhammad Attor Xo‘qandiy",
+     "info": "«Tarixi jahonnamoy»"
+    },
+    {
+     "page": 2,
+     "label": "Mirzo Olim Toshkandiy",
+     "info": "«Qo‘qon xonligi tarixi»"
+    },
+    {
+     "page": 2,
+     "label": "Mulla (Mirzo) Olim Maxdum Hoji",
+     "info": "«Turkiston tarixi» («Tarixi Turkiston»)"
+    },
+    {
+     "page": 2,
+     "label": "Is’hoqxon Junaydullo o‘g‘li Ibrat",
+     "info": "«Farg‘ona tarixi»"
+    },
+    {
+     "page": 2,
+     "label": "Umarxon (taxallusi – Amiriy)",
+     "info": "G‘azallar devoni (1882 – Istanbul, 1905 – Toshkent); 26 ta qo‘lyozma devoni bor"
+    },
+    {
+     "page": 2,
+     "label": "Maxmur (asl ismi Mahmud, v. 1844)",
+     "info": "Hajviy she’rlar devoni (69 asar); «Hapalak»; «Karimquli Mehtarning sifatlari» (masnaviy)"
+    },
+    {
+     "page": 2,
+     "label": "Gulxaniy (Muhammad Sharif, 1770-yilda tug‘ilgan)",
+     "info": "«Zarbulmasal» («Yapaloqqush» hikoyasi)"
+    },
+    {
+     "page": 2,
+     "label": "Dilshodi Barno (Dilshod Otin)",
+     "info": "«Muhojirlar tarixi», «Inson matonati va muhojirlar tarixi», «Barnoning tanlangan she’rlari»"
+    },
+    {
+     "page": 2,
+     "label": "Qozi Abdunabi Xotif",
+     "info": "Nodira haqidagi tugallanmagan voqeaband doston"
+    },
+    {
+     "page": 2,
+     "label": "Kunxo‘ja Ibrohim (1799–1880)",
+     "info": "«O‘roqchilar», «Cho‘ponlar», «El bilan»"
+    },
+    {
+     "page": 2,
+     "label": "Ajiniyoz Qo‘siboy o‘g‘li (taxallusi – Zevar, 1824–1878)",
+     "info": "«Bo‘zatov» (doston)\n«Kerak», «Bo‘ladi», «Bo‘lmasa», «Yaxshi», «Yigitlar»\n«Qiz Mengesh bilan aytishuv» (1878)"
+    },
+    {
+     "page": 2,
+     "label": "Berdaq (Berdimurod Qarg‘aboy o‘g‘li, 1827–1900)",
+     "info": "«Bo‘lgan emas», «Umrim», «Yordam ber»\n«O‘g‘limga», «Ahmoq bo‘lma»\n«Avlodlar», «Omongeldi», «Oydo‘stbiy», «Ernazarbiy»"
+    }
+   ]
+  },
+  {
+   "name": "Boshqa mualliflar va tadqiqotchilar",
+   "world": false,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 2,
+     "label": "Sa’diy Sheroziy (XIII asr)",
+     "info": "«Guliston», «Bo‘ston»"
+    },
+    {
+     "page": 2,
+     "label": "Hofiz Sheroziy (1326–1389)",
+     "info": "«Devon»"
+    },
+    {
+     "page": 2,
+     "label": "Abulqosim Firdavsiy",
+     "info": "«Shohnoma»"
+    },
+    {
+     "page": 2,
+     "label": "Ibroyim Yusupov – shoir",
+     "info": "«Ajiniyoz»"
+    },
+    {
+     "page": 2,
+     "label": "To‘lepbergen Qayipbergenov",
+     "info": "«Qoraqalpoqnoma»"
+    },
+    {
+     "page": 2,
+     "label": "V. I. Masalskiy",
+     "info": "«Туркестанский край»"
+    },
+    {
+     "page": 2,
+     "label": "Shodmon Vohidov",
+     "info": "«Qo‘qon xonligi tarixi (xonlik tarixi – manbalarda)»"
+    },
+    {
+     "page": 2,
+     "label": "Akademik M. Yo‘ldoshev",
+     "info": "«Xiva xonligida feodal yer egaligi va davlat tuzilishi»"
+    },
+    {
+     "page": 2,
+     "label": "Akademik I. Mo‘minov boshchiligida",
+     "info": "«Xorazmning sug‘orilish tarixi» (Qadimgi zamonlardan hozirgacha)"
+    },
+    {
+     "page": 2,
+     "label": "D. Alimova tahriri ostida",
+     "info": "«O‘zbekiston tarixi» (XVI–XIX asrning birinchi yarmi)"
+    },
+    {
+     "page": 2,
+     "label": "Akademik A. Ziyo",
+     "info": "«O‘zbek davlatchiligi tarixi»"
+    },
+    {
+     "page": 2,
+     "label": "Akademik A. Asqarov va boshqalar",
+     "info": "«O‘zbekiston tarixi (Eng qadimgi davrlardan bugungi kungacha)»"
+    }
+   ]
+  },
+  {
+   "name": "Muallifi ko‘rsatilmagan asarlar",
+   "world": false,
+   "columns": [
+    "Asar",
+    "Izoh"
+   ],
+   "rows": [
+    {
+     "page": 2,
+     "label": "«Xiva – ming gumbaz shahri»",
+     "info": "Xiva shahrining 2500 yillik yubileyi munosabati bilan 1997-yilda chop etilgan"
+    },
+    {
+     "page": 3,
+     "label": "«Tuhfat al-xoniy», «Tarixi amir Haydar», «Fathnomayi sultoniy», «Mang‘itlar xonadoni saltanatining qisqacha tarixi», «O‘zbek podshohlari zikri», «Tarixi salotini mang‘itiya, o‘zbakiya va ashtarxoniya»",
+     "info": "Mang‘itlar davrida (XIX asrning birinchi yarmi) yaratilgan tarixiy asarlar"
+    },
+    {
+     "page": 3,
+     "label": "«Tuhfat az-zohirin»",
+     "info": "Xalifa Xudoydod haqida ma’lumot beradi"
+    },
+    {
+     "page": 3,
+     "label": "«Buxoro amirligining tavsifi»",
+     "info": "Rus geografi, sharqshunosi va diplomati yozgan; Amir Nasrullaning musavvir chizgan dastlabki portreti berilgan"
+    },
+    {
+     "page": 3,
+     "label": "«Buyuk davlat kitobi yoki rus hukmdorlarining shajarasi»",
+     "info": "1672; Anushaxonning portreti berilgan"
+    },
+    {
+     "page": 3,
+     "label": "«Haftiyak», «Tavjid», «Farzi ayn», «Chor kitob» («To‘rt kitob»)",
+     "info": "Maktabda o‘qitilgan kitoblar"
+    },
+    {
+     "page": 3,
+     "label": "«Alpomish», «Qublon», «Mastposhsho», «Edigey», «Qirqqiz»",
+     "info": "Qahramonlik dostonlari"
+    }
+   ]
+  },
+  {
+   "name": "Asarlar va ularning izohlari",
+   "world": false,
+   "columns": [
+    "Asar – muallif",
+    "Izoh va parcha"
+   ],
+   "rows": [
+    {
+     "page": 3,
+     "label": "«Abulxayrxon tarixi» – Kuhistoniy",
+     "info": "Parcha: «1428-yil Turada (G‘arbiy Sibir) Abulxayr xon deb e’lon qilinadi. Abulxayrxonni saylashda qatnashganlar orasida nafaqat sultonlar, qabilalar va urug‘larning rahnamolari, bahodirlar, balki musulmon ulamolarining vakillari ham bor edi…»"
+    },
+    {
+     "page": 3,
+     "label": "«Boburnoma» – Bobur",
+     "info": "Bobur nomini dunyoga mashhur qilgan shoh asari; 1493–1529-yillarda bo‘lib o‘tgan voqealar yilma-yil hikoya qilinadi. Panipat jangidan parcha: «…Kun tushga yetganida dushman yengildi va yakson qilindi. Tangri taolo fazl-u karami bilan bunday qiyin ishni bizga oson qildi va shu qadar ko‘psonli lashkarni yarim kunda yer bilan yakson qildi»."
+    },
+    {
+     "page": 3,
+     "label": "«Mubayyin» – Bobur",
+     "info": "1521-yil Hindistonga yurishlari davrida valiahd Humoyun va Komron Mirzolarga dasturulamal sifatida yaratilgan. Masnaviy tarzida yozilgan, islom huquqshunosligi va shariat aqidalariga bag‘ishlangan; Movarounnahr va Hindistonning ijtimoiy-iqtisodiy hayotiga oid ma’lumotlar bor."
+    },
+    {
+     "page": 3,
+     "label": "«Devon», «Bahr ul-hido» – Shayboniyxon",
+     "info": "Devoni Istanbuldagi To‘pqopi saroyi muzeyida, «Bahr ul-hido» Britaniya muzeyida saqlanadi."
+    },
+    {
+     "page": 3,
+     "label": "«Shayboniynoma»",
+     "info": "Muallifi Muhammad Solih: she’riy uslubda; Shayboniyxonning tug‘ilganidan 1505- yilgacha Qipchoq dashti, Movarounnahr va Xorazmdagi voqealar hikoya qilinadi. Muallifi Kamoliddin Binoiy: Shayboniyxonning Samarqandni olishi, Ko‘hak daryosiga ko‘prik qurishi haqida ma’lumot beradi. Binoiy avval Boburga, so‘ng Shayboniyxonga xizmat qilgan; 1512-yilda Bobur va Najmi Soniyning Qarshini egallashida halok bo‘lgan."
+    },
+    {
+     "page": 3,
+     "label": "«Tarixi Rashidiy» – Mirzo Muhammad Haydar",
+     "info": "Boburning Ismoil Safaviy bilan 1510-yildan keyingi munosabatlari haqida. Muallif 1507-yildan Kobulda Bobur saroyida yashagan, 1511-yilda Andijonga qaytgan. Parcha: «Bobur podshoh Samarqand qamali paytida opasi Xonzodabegimni o‘z joni evaziga Shohibekxonga (Shayboniyxonga) berib, o‘zi Samarqanddan chiqib ketgan edi…»"
+    },
+    {
+     "page": 3,
+     "label": "«Abdullanoma» – Hofiz Tanish Buxoriy",
+     "info": "Abdullaxon II ning tug‘ilganidan vafotigacha Markaziy Osiyodagi siyosiy voqealar. Hofiz Tanish voqealarni guvohlar og‘zidan yozib olgan, ko‘plariga o‘zi shohid. Ubaydullaxon o‘limidan so‘ng qo‘shhokimiyatchilik (Buxoro va Samarqand) vujudga kelgani ta’kidlanadi."
+    },
+    {
+     "page": 3,
+     "label": "«Muzakkiri ahbob» – Hasanxo‘ja Nisoriy",
+     "info": "Abdullaxon II ga atab yozilgan; O‘rta Osiyo, Eron va Hindistondagi adabiy muhit haqida boy ma’lumot beruvchi manba. Parcha: «Abdulazizxonning kutubxonasida kotiblar podshohi Amir Ali Husayniy, kitobdor mavlono Sulton Mirak Munshiylar faoliyat yuritgan»."
+    },
+    {
+     "page": 4,
+     "label": "«Tazkirati shuaro» – Mutribiy Samarqandiy",
+     "info": "Dunyo xaritasi ilova qilingan. Rivoyat: Abdullaxon II Xoja Guzorda Mutribiyga she’riyatga oid 3 ta savol bergan, to‘g‘ri javoblari uchun movut chakmon va tilla tangalar bilan mukofotlagan."
+    },
+    {
+     "page": 4,
+     "label": "«Ihyo at-tibbi Subhoniy» – Subhonqulixon",
+     "info": "Turli kasalliklarni aniqlash va davolash usullari; o‘sha davr hakimlari uchun yirik qo‘llanma. Bir nusxasi Budapeshtdagi kutubxonada saqlanmoqda. «Ayn at-tavorix»dan: «Tib ilmida tengi yo‘q edilar, chunonchi, «Tibbi Subhoniy» buning qat’iy dalilidir. She’rga ta’bi baland edi. «Nishoniy»ni taxallus qilgan edilar»."
+    },
+    {
+     "page": 4,
+     "label": "«Subhonning hayotbaxsh tibbiyoti» – Subhonqulixon",
+     "info": "8 qismdan iborat; dorilarning sifatli tayyorlanishi va ishlatilishi, inson sog‘lig‘i uchun foydali o‘simliklar haqida."
+    },
+    {
+     "page": 4,
+     "label": "«Lub-lavoih al-qamar fi-l-ixtiyorat» – Subhonqulixon",
+     "info": "Astronomiyaga oid; o‘zidan oldingi astronom olimlarning ma’lumotlariga asoslanib yozilgan."
+    },
+    {
+     "page": 4,
+     "label": "«Tarixi Abulfayzxon» – Abdurahmon Tole",
+     "info": "Ubaydullaxonning o‘ldirilishi batafsil yozilgan: «…Qotillar xonga tashlanib uni xanjar bilan halok qildi. Suiqasdga Javshan qalmiq boshchilik qildi… Oradan to‘rt oy o‘tgach uning o‘zi ham qatl qilindi»."
+    },
+    {
+     "page": 4,
+     "label": "«Gulshan ul-mulk» – Muhammad Yoqub",
+     "info": "Shayboniylar, ashtarxoniylar va asosan mang‘itlar haqida; muallif Doniyolbek, Shohmurod, amir Haydar va Nasrullo davri voqealariga guvoh. Parcha: «1747-yil Movarounnahrda hokimiyat Muhammad Rahimxon mang‘it qo‘liga o‘tdi. Mang‘itlar 12000 uylik bo‘lib, bir necha urug‘larga bo‘linadi…»"
+    },
+    {
+     "page": 4,
+     "label": "«Muntaxab at-tavorix» («Saralangan tarixlar») – Muhammad Hakimxon",
+     "info": "Muallif Umarxon saroyida naqib bo‘lgan, Namangan hokimi etib tayinlangan. Parcha: «…Shu tariqa Buxoro va Qo‘qonni birlashtirish imkoni qo‘ldan ketdi»."
+    },
+    {
+     "page": 4,
+     "label": "«Shajarayi turk» – Abulg‘ozi Bahodirxon",
+     "info": "Turkiy qabilalar shajarasi haqida qimmatli ma’lumotlar beradi. Parcha: «…Ul vaqtda pul-puchak, yarim misqol ko‘mush bir tanga yerina yurur erdi. Bir tangaga yarim teva yuki bug‘doy berurlar erdi…»"
+    },
+    {
+     "page": 4,
+     "label": "«Eng go‘zal tarix» – Hasanbek Rumlu",
+     "info": "XVI asrning birinchi yarmidagi Xiva tarixiga bag‘ishlangan."
+    },
+    {
+     "page": 4,
+     "label": "«Firdavs ul-iqbol» – Munis",
+     "info": "1806-yilda Eltuzarxon topshirig‘i bilan yozilgan; Xorazmning qadimgi davrdan 1825-yilgacha bo‘lgan tarixi (boshqa ma’lumotda – 250 yillik o‘tmishi) yoritilgan; Xiva xonlarining turkman va qoraqalpoqlar bilan munosabatlari haqida. Munisning o‘limi tufayli Ogahiy yakunlagan."
+    },
+    {
+     "page": 4,
+     "label": "«Shohidi iqbol» – Ogahiy",
+     "info": "1872-yilgacha bo‘lgan tarixni aks ettiradi."
+    },
+    {
+     "page": 4,
+     "label": "«Shajarai Xorazmshohiy» – Yusufbek Bayoniy",
+     "info": "Xiva xonligining 1872–1911-yillardagi tarixi; 1912-yilda Asfandiyorxon topshirig‘i bilan yozilgan."
+    },
+    {
+     "page": 4,
+     "label": "«Umarnoma» («Shohnomayi Umarxon») – Abdulkarim Namangoniy",
+     "info": "1820-yil; she’riy uslubda bitilgan minglar sulolasining rasmiy tarixi. Maqsadi – Umarxonning kelib chiqishini «Oltin beshik» rivoyatiga bog‘lab, hokimiyatining qonuniyligini asoslash."
+    },
+    {
+     "page": 4,
+     "label": "«Majmuayi shoiron» – Fazliy Namangoniy",
+     "info": "1821-yilda Umarxon amriga binoan tuzilgan; 63 shoirning she’rlari jamlangan."
+    },
+    {
+     "page": 4,
+     "label": "«Tarixi jahonnamoy» – Avaz Muhammad Attor Xo‘qandiy",
+     "info": "Parcha: «Shunday zamon bo‘ldiki, har kim o‘zicha hukm surardi. Xon unvoni ma’nosiz bo‘ldi. Musulmonqul va qipchoqning boshqa ashroflari o‘lkani o‘zaro bo‘lib oldilar»."
+    },
+    {
+     "page": 4,
+     "label": "«Turkiston tarixi» – Mulla Olim Maxdum Hoji",
+     "info": "Kaltaminor haqida: Muhammad Aminxon minora qurdirayotganda (1855) Eronga qo‘shin tortib, jangda shahid bo‘lgani, minora bitmay qolgani."
+    },
+    {
+     "page": 4,
+     "label": "«Zarbulmasal» – Gulxaniy",
+     "info": "O‘zbek mumtoz adabiyoti va butun Sharq adabiyotining nodir namunasi; 400 ga yaqin xalq maqoli, saj’lar, masal va rivoyatlardan foydalanilgan. Yapaloqqush bilan Boyo‘g‘lining quda-anda bo‘lishi majoziy, o‘tkir hajviya tarzida tasvirlangan."
+    },
+    {
+     "page": 4,
+     "label": "«Hapalak» – Maxmur",
+     "info": "Hapalak qishlog‘idagi xalq hayotining ayanchli holati; aslida butun xonlik manzarasi: «Xalqini ko‘rsang agar, o‘lasi-yu qoq-u xarob, Ochlikdin egilib qomati misli kamalak…»"
+    },
+    {
+     "page": 4,
+     "label": "«Karimquli Mehtarning sifatlari» – Maxmur",
+     "info": "Hayotda bo‘lgan voqeani badiiy bayon etuvchi masnaviy; shoir hajviy-hazil she’r ustasi sifatida namoyon bo‘ladi."
+    },
+    {
+     "page": 5,
+     "label": "«Sabot ul-ojizin» – So‘fi Olloyor",
+     "info": "Maktabda o‘qitilgan; islom dinining asosiy qoidalari, insoniy fazilatlar, axloqiy hikmatlar, ibratli hikoyalar, she’r va dostonlar. Fors tilidagi asl nusxasi – «Maslak ul-muttaqin»; turkiy qisqartirilgan nusxasi ming baytdan iborat."
+    },
+    {
+     "page": 5,
+     "label": "«Guliston» – Sa’diy Sheroziy",
+     "info": "BMT binosi peshtoqidagi misralar: «Odam bolalari ibtidoda bir gavhardan bino bo‘lganligi tufayli yaxlit bir vujud kabidirlar. Binobarin, zamon uning bir a’zosiga jarohat yetkazsa, boshqa a’zolari ham o‘z tinchini yo‘qotadi»."
+    },
+    {
+     "page": 5,
+     "label": "«Devon» – Hofiz Sheroziy",
+     "info": "Lirik she’rlar to‘plami; maktabxonalarda o‘quvchilarning axloqiy tarbiyasida asosiy qo‘llanma."
+    },
+    {
+     "page": 5,
+     "label": "«Bo‘zatov» – Ajiniyoz",
+     "info": "Qoraqalpoq xalqining boshqa yurtlarga ko‘chishga majbur etilgani tasvirlangan."
+    },
+    {
+     "page": 5,
+     "label": "«Edigey», «Qirqqiz» – xalq dostonlari",
+     "info": "«Edigey»da Amir Temur, To‘xtamish bilan bog‘liq voqealar; «Qirqqiz»da qoraqalpoqlarning ozodlik kurashi, Xorazm xalqining Nodirshohga qarshi kurashi."
+    },
+    {
+     "page": 5,
+     "label": "«Qoraqalpoqnoma» – T. Qayipbergenov",
+     "info": "1723-yilda Jung‘or xonligi hujumi sababli qoraqalpoqlarning uch guruhga bo‘linib ketgani haqida."
+    },
+    {
+     "page": 5,
+     "label": "Nodira haqidagi doston – qozi Abdunabi Xotif",
+     "info": "«Asar yozishdan maqsadim Nodiraning oqila, fahmli, ilm va so‘zning qadriga yetadigan donishmand ayol ekanligini ko‘rsatishdir…»"
+    },
+    {
+     "page": 5,
+     "label": "Dilshodi Barno xotiralari",
+     "info": "«…Ellik bir yil davomida men maktabdorlik qildim… sakkiz yuz to‘qsonta qizning savodini chiqardim, bulardan deyarli chorak qismi she’riyatga qobiliyatli bo‘lib, shoira… edi». Asarlarida: «Bu jabr-u zulmat albat muvaqqat»."
+    },
+    {
+     "page": 5,
+     "label": "«Xorazmning sug‘orilish tarixi»",
+     "info": "Akademik I. Mo‘minov boshchiligida yaratilgan (qadimgi zamonlardan hozirgacha)."
+    }
+   ]
+  },
+  {
+   "name": "Shayboniylar davri",
+   "world": false,
+   "columns": [
+    "Ism",
+    "Ma’lumot"
+   ],
+   "rows": [
+    {
+     "page": 5,
+     "label": "Muhammad Shayboniyxon",
+     "info": "Taxallusi – Shohbaxt. «Devon» va «Bahr ul-hido» muallifi. Saroyida ilmiy munozaralar uyushtirgan (1502-yil Konigil majlisi). Tarixiy va badiiy adabiyotda o‘zbek tilining mavqeyini kuchaytirgan; fors tili va mo‘g‘ul yozuvidagi asarlarni turkiyga tarjima qildirgan. Ta’limda islohot: maktab (6 yoshdan, 2 yil) va 3 bosqichli madrasa (har bosqich 8 yil) – jami 26 yil."
+    },
+    {
+     "page": 5,
+     "label": "Ubaydullaxon",
+     "info": "Taxallusi – Ubaydiy, Qul Ubaydiy. Asarlari va g‘azallari yetib kelgan."
+    },
+    {
+     "page": 5,
+     "label": "Abdullaxon II",
+     "info": "Taxallusi – Xon. O‘zbek va fors tillarida she’rlar yozgan. Buxoroda Abdullaxon kutubxonasi va madrasasi qurilgan; uning davrida 1000 dan ortiq me’moriy obida bunyod etilgan. Portreti (1570) – portret janri namunasi."
+    },
+    {
+     "page": 5,
+     "label": "Do‘st Muhammad Sulton (Navro‘z Ahmadxonning o‘g‘li)",
+     "info": "Asarlari va g‘azallari bizgacha yetib kelgan."
+    },
+    {
+     "page": 5,
+     "label": "Zahiriddin Muhammad Bobur",
+     "info": "Shoir, sarkarda. «Boburnoma», «Mubayyin»; 119 g‘azal, 1 masnu’ she’r, 209 ruboiy, 10 dan ortiq tuyuq va qit’a, 50 dan ortiq muammo, 60 dan ziyod fard, 270 baytli 8 masnaviy. Alisher Navoiy bilan yozishmalari bo‘lgan; san’at va ilm ahliga homiylik qilgan."
+    },
+    {
+     "page": 5,
+     "label": "Hasanxo‘ja Nisoriy",
+     "info": "Buxorolik adabiyotshunos olim, shoir; «Muzakkiri ahbob» muallifi."
+    },
+    {
+     "page": 5,
+     "label": "Mutribiy Samarqandiy",
+     "info": "Shoir, adabiyotshunos, tazkiranavis olim; «Tazkirati shuaro» muallifi."
+    },
+    {
+     "page": 5,
+     "label": "Muhammad Solih",
+     "info": "Shoir, tarixchi, davlat arbobi; «Shayboniynoma» muallifi."
+    },
+    {
+     "page": 5,
+     "label": "Kamoliddin Binoiy",
+     "info": "1453-yilda Hirotda tug‘ilgan; Bobur, so‘ng Shayboniyxonga xizmat qilgan; 1512-yilda halok bo‘lgan. «Shayboniynoma» muallifi."
+    },
+    {
+     "page": 5,
+     "label": "Amir Ali Husayniy",
+     "info": "«Kotiblar podshohi»; Abdulazizxon kutubxonasida faoliyat yuritgan."
+    },
+    {
+     "page": 5,
+     "label": "Sulton Mirak Munshiy",
+     "info": "Abdulazizxon kutubxonasining kitobdori (kutubxona boshlig‘i)."
+    },
+    {
+     "page": 5,
+     "label": "Sulton Ali",
+     "info": "Tabib va olim; «Dastur al-iloj», «Muqaddimayi dastur al-iloj»."
+    },
+    {
+     "page": 5,
+     "label": "Muhammad Yusuf",
+     "info": "Tabib; «Isitmani o‘rganishga doir», «Qon tomiri va peshob»."
+    }
+   ]
+  },
+  {
+   "name": "Ashtarxoniylar davri",
+   "world": false,
+   "columns": [
+    "Ism",
+    "Ma’lumot"
+   ],
+   "rows": [
+    {
+     "page": 6,
+     "label": "Abdulazizxon",
+     "info": "Xattotlik san’atini mukammal egallagan; nas’h va nasta’liq xatlarida yuksak darajada yozgan; Hindiston, Eron va Usmonli davlatiga maktublarni o‘zi tahrir qilgan."
+    },
+    {
+     "page": 6,
+     "label": "Subhonqulixon",
+     "info": "Taxallusi – Nishoniy. Tabobat va astronomiyaga oid asarlar muallifi; Buxoroda 1682-yilda Dor ush-shifo (kasalxona-madrasa) qurdirgan; tibbiyotga oid nodir kutubxonasi bo‘lgan. Yozda non yuziga kunjut sepishni buyurgan."
+    },
+    {
+     "page": 6,
+     "label": "Mimxoqon ibn Xo‘ja Muhammadamin",
+     "info": "Me’mor; Buxorodagi Abdulazizxon madrasasini (1652) qurgan."
+    },
+    {
+     "page": 6,
+     "label": "Soqiy, Yusuf Qorabog‘iy, Turobiy, Sayido Nasafiy, Qosimxoja Samarqandiy, Fitrat, Mulham, So‘fi Olloyor, Mashrab",
+     "info": "XVII asrda faoliyat yuritgan ijodkorlar."
+    },
+    {
+     "page": 6,
+     "label": "Mulla Tursun Faroiziy, mulla Ne’mat Samarqandiy",
+     "info": "Matematika, astronomiya, geometriya sohasidagi olimlar (XVII asr)."
+    },
+    {
+     "page": 6,
+     "label": "Abdullo Ofarinkentiy, Ali Buxoriy, mulla Rahmat Samarqandiy",
+     "info": "Musiqashunoslar (XVII asr)."
+    },
+    {
+     "page": 6,
+     "label": "Muhammad Murod Samarqandiy",
+     "info": "Musavvir; Firdavsiyning «Shohnoma»si (1556-yil nusxasi, 115 miniatyura) va Sa’diyning «Bo‘ston»iga miniatyuralar ishlagan. «Kitob o‘qiyotgan o‘smir», «Piyola tutgan malika» (Muhammad Sharif bilan, 1600–1630), «Saroydagi bazmga tayyorgarlik» (1616)."
+    },
+    {
+     "page": 6,
+     "label": "Muhammad Sharif, Muhammad Muqim, Muhammad Darvish, Muhammad Murod, Avaz Muhammad, Muhammad Amin, Behzod, Mullo Gadoy",
+     "info": "Buxoro miniatyura maktabi vakillari (ashtarxoniylar davri)."
+    }
+   ]
+  },
+  {
+   "name": "Mang‘itlar davri",
+   "world": false,
+   "columns": [
+    "Ism",
+    "Ma’lumot"
+   ],
+   "rows": [
+    {
+     "page": 6,
+     "label": "Amir Shohmurod (1785–1800)",
+     "info": "Mir Arab madrasasi hujrasida ilm olgan, «Amiri Jannatmakon» nomi bilan tanilgan; Samarqandni qayta qurish tarhini o‘zi chizgan, 24 mavze qurdirgan; Samarqandda Chorsu (Toqi musaddas) ni bunyod ettirgan."
+    },
+    {
+     "page": 6,
+     "label": "Xalifa Xudoydod (Shayx Xudoydod ibn Toshmuhammad Azizon al-Buxoriy)",
+     "info": "Xorazm shahzodalaridan; Mir Arab madrasasida ta’lim olgan; 1786-yilda Buxoroda xonaqoh, madrasa, sardoba va tahoratxonadan iborat majmua qurdirgan."
+    },
+    {
+     "page": 6,
+     "label": "Muhammad Yoqub",
+     "info": "Amir Doniyolbiyning o‘g‘li; «Gulshan ul-mulk» muallifi."
+    }
+   ]
+  },
+  {
+   "name": "Xiva xonligi",
+   "world": false,
+   "columns": [
+    "Ism",
+    "Ma’lumot"
+   ],
+   "rows": [
+    {
+     "page": 6,
+     "label": "Abulg‘ozi Bahodirxon",
+     "info": "Xiva xoni, tarixchi olim; «Shajarayi turk» muallifi."
+    },
+    {
+     "page": 6,
+     "label": "Munis Xorazmiy",
+     "info": "Shoir, tarixnavis, tarjimon, xattot, ma’rifatparvar. Xiva madrasalarida o‘qigan; Avazbiy inoq va Eltuzarxon davrida yashagan; xonlikning bosh mirobi bo‘lgan. «Firdavs ul-iqbol» muallifi."
+    },
+    {
+     "page": 6,
+     "label": "Muhammad Rizo Ogahiy",
+     "info": "Shoir, tarixchi, davlat arbobi. «Shohidi iqbol» muallifi; «Firdavs ul-iqbol»ni yakunlagan. Kaltaminorga she’riy ta’rixlar yozgan (16 qatordan 12 tasi saqlangan; fors tilida, nasta’liq yozuvida)."
+    },
+    {
+     "page": 6,
+     "label": "Yusufbek Bayoniy",
+     "info": "Tarixchi; «Shajarai Xorazmshohiy», «Xorazm tarixi»."
+    },
+    {
+     "page": 6,
+     "label": "Hasanbek Rumlu",
+     "info": "Tarixchi olim; «Eng go‘zal tarix»."
+    },
+    {
+     "page": 6,
+     "label": "Usta Rustam Tohirov",
+     "info": "Ta’mirchi usta; Kaltaminordagi Ogahiy yozuvlarini qayta tiklagan (1996– 1997)."
+    },
+    {
+     "page": 6,
+     "label": "Usta Xabir",
+     "info": "Xivalik usta (XIX asr pichoq qini)."
+    }
+   ]
+  },
+  {
+   "name": "Qoraqalpoq ijodkorlari",
+   "world": false,
+   "columns": [
+    "Ism",
+    "Ma’lumot"
+   ],
+   "rows": [
+    {
+     "page": 7,
+     "label": "O‘mirbek laqqi",
+     "info": "Qoraqalpoqlarning qiziqchisi (o‘zbeklarning Afandisi kabi); latifalarida adolatsiz amaldorlar, qozilar, ruhoniylarni fosh qilgan."
+    },
+    {
+     "page": 7,
+     "label": "Jiyen Jirov (1730–1784)",
+     "info": "Mashhur baxshi, hajviy shoir."
+    },
+    {
+     "page": 7,
+     "label": "Kunxo‘ja Ibrohim (1799–1880)",
+     "info": "Qoraqalpoq adabiyotining ko‘zga ko‘ringan vakili; «O‘roqchilar», «Cho‘ponlar», «El bilan»."
+    },
+    {
+     "page": 7,
+     "label": "Ajiniyoz Qo‘siboy o‘g‘li (Zevar, 1824–1878)",
+     "info": "Atoqli shoir; Mo‘ynoqda maktab, Xivadagi Sherg‘ozixon madrasasida o‘qigan; yuzdan ortiq she’r va doston meros qoldirgan. 2024-yilda tavalludining 200 yilligi nishonlangan."
+    },
+    {
+     "page": 7,
+     "label": "Berdaq (Berdimurod Qarg‘aboy o‘g‘li, 1827–1900)",
+     "info": "Qoraqalpoq xalq adabiyotining asoschisi. Navoiy, Fuzuliy, Maxtumquli, Kunxo‘ja asarlarini mutolaa qilgan; 18–19 yoshida do‘mbira chertib she’r aytishni boshlagan, 25 yoshida tanilgan."
+    }
+   ]
+  },
+  {
+   "name": "Qo‘qon xonligi",
+   "world": false,
+   "columns": [
+    "Ism",
+    "Ma’lumot"
+   ],
+   "rows": [
+    {
+     "page": 7,
+     "label": "Umarxon (Amiriy)",
+     "info": "O‘zbek va fors tillarida she’r bitgan; Lutfiy, Jomiy, Navoiy, Fuzuliy, Bedilni ustoz sanagan; atrofida 70 dan ortiq shoir yig‘ilgan. 26 ta qo‘lyozma devoni bor (17 tasi Sharqshunoslik institutida)."
+    },
+    {
+     "page": 7,
+     "label": "Nodira – Mohlaroyim (1792– 1842)",
+     "info": "Shoira, ma’rifatparvar, davlat arbobi; «Komila», «Maknuna» taxalluslari. Kotiblarni «Zarrin qalam» mansabiga ko‘targan; Madrasayi Chalpak, Mohlaroyim madrasasini qurdirgan. 1842-yilda Amir Nasrulla qatl ettirgan."
+    },
+    {
+     "page": 7,
+     "label": "Uvaysiy (Jahon Otin, 1779–1845; boshqa ma’lumotda 1780–1841)",
+     "info": "Shoira, ma’rifatparvar; aruz va muammo san’atini egallagan; Nodiraga ustozlik qilgan. 3 nusxa qo‘lyozma devoni saqlanadi. Marg‘ilonda uy-muzeyi (2007)."
+    },
+    {
+     "page": 7,
+     "label": "Dilshodi Barno (Dilshod Otin)",
+     "info": "Shoira, maktabdor; 51 yil davomida 890 qizni o‘qitgan; Anbar Otin uning o‘quvchisi."
+    },
+    {
+     "page": 7,
+     "label": "Anbar Otin",
+     "info": "Dilshodi Barnoning iqtidorli o‘quvchisi."
+    },
+    {
+     "page": 7,
+     "label": "Fazliy Namangoniy",
+     "info": "«Majmuayi shoiron» (1821) tuzuvchisi."
+    },
+    {
+     "page": 7,
+     "label": "Maxmur (Mahmud)",
+     "info": "XVIII asr oxirida tug‘ilib, 1844-yilda vafot etgan; Madrasayi Mirda o‘qigan, sipohlik qilgan; ijtimoiy hajviyani yuksaltirgan."
+    },
+    {
+     "page": 7,
+     "label": "Gulxaniy (Muhammad Sharif)",
+     "info": "1770-yilda Tavildarada tug‘ilgan; Namanganda mardikorlik, Qo‘qonda hammomda go‘lax bo‘lgan; o‘zbek va tojik tillarida ijod qilgan. «Zarbulmasal» muallifi."
+    },
+    {
+     "page": 7,
+     "label": "Muqimiy, Furqat, Oraziy, Tajalliy",
+     "info": "Umarxon davrida yuzaga kelgan adabiy oqim ta’sirida Farg‘ona vodiysida paydo bo‘lgan pedagoglar, demokrat shoirlar."
+    },
+    {
+     "page": 7,
+     "label": "Abdulkarim Namangoniy",
+     "info": "«Umarnoma» muallifi."
+    },
+    {
+     "page": 7,
+     "label": "Muhammad Hakimxon",
+     "info": "Tarixchi; Umarxon saroyida naqib; «Muntaxab at-tavorix» muallifi."
+    },
+    {
+     "page": 7,
+     "label": "Qozi Abdunabi Xotif",
+     "info": "Nodiraning zamondoshi; Nodira haqida doston yozgan."
+    }
+   ]
+  },
+  {
+   "name": "Yevropa olimlari",
+   "world": false,
+   "columns": [
+    "Ism",
+    "Ma’lumot"
+   ],
+   "rows": [
+    {
+     "page": 7,
+     "label": "Isaak Nyuton (1643–1727)",
+     "info": "Ingliz olimi; butun olam tortishish, mexanik harakat va nurning tarqalish qonunlarini kashf etgan; 1671-yilda kichkina oynali teleskopni ixtiro qilgan; 30 yoshga to‘lmay Qirollik jamiyati a’zosi bo‘lgan."
+    },
+    {
+     "page": 7,
+     "label": "G. V. Leybnis (1646–1716)",
+     "info": "Nemis olimi; XVII–XVIII asrlarda aniq fanlardagi muvaffaqiyatlar uning nomi bilan bog‘liq."
+    }
+   ]
+  },
+  {
+   "name": "Hukmdor va shoirlarning taxalluslari",
+   "world": false,
+   "columns": [
+    "Shaxs",
+    "Taxallusi"
+   ],
+   "rows": [
+    {
+     "page": 7,
+     "label": "Husayn Boyqaro",
+     "info": "Husayniy"
+    },
+    {
+     "page": 7,
+     "label": "Muhammad Shayboniyxon",
+     "info": "Shohbaxt"
+    },
+    {
+     "page": 7,
+     "label": "Ubaydullaxon",
+     "info": "Ubaydiy, Qul Ubaydiy"
+    },
+    {
+     "page": 7,
+     "label": "Abdullaxon II",
+     "info": "Xon"
+    },
+    {
+     "page": 7,
+     "label": "Subhonqulixon",
+     "info": "Nishoniy"
+    },
+    {
+     "page": 8,
+     "label": "Umarxon",
+     "info": "Amiriy"
+    },
+    {
+     "page": 8,
+     "label": "Nodira (Mohlaroyim)",
+     "info": "Nodira, Komila, Maknuna"
+    },
+    {
+     "page": 8,
+     "label": "Uvaysiy",
+     "info": "Uvaysiy (ismi – Jahon)"
+    },
+    {
+     "page": 8,
+     "label": "Gulxaniy",
+     "info": "Gulxaniy (ismi – Muhammad Sharif)"
+    },
+    {
+     "page": 8,
+     "label": "Maxmur",
+     "info": "Maxmur (ismi – Mahmud)"
+    },
+    {
+     "page": 8,
+     "label": "Ajiniyoz Qo‘siboy o‘g‘li",
+     "info": "Zevar"
+    },
+    {
+     "page": 8,
+     "label": "Berdimurod Qarg‘aboy o‘g‘li",
+     "info": "Berdaq"
+    }
+   ]
+  },
+  {
+   "name": "Mualliflar va asarlar",
+   "world": true,
+   "columns": [
+    "Muallif",
+    "Asarlari"
+   ],
+   "rows": [
+    {
+     "page": 9,
+     "label": "Tomas Mor (1478–1535) – qirolning birinchi vaziri",
+     "info": "«Utopiya» («Mavjud bo‘lmagan yer»)"
+    },
+    {
+     "page": 9,
+     "label": "Uilyam Shekspir (1564–1616)",
+     "info": "«Otello», «Hamlet», «Qirol Lir», «Romeo va Julyetta»"
+    },
+    {
+     "page": 9,
+     "label": "Migel de Servantes (1547–1616)",
+     "info": "«Don Kixot»"
+    },
+    {
+     "page": 9,
+     "label": "Leonardo da Vinchi (1452–1519)",
+     "info": "«Chaqaloq ko‘targan Madonna», «Mona Liza» («Jokonda»)"
+    },
+    {
+     "page": 9,
+     "label": "Rafael Santi (1483–1520)",
+     "info": "«Sikstin madonnasi»"
+    },
+    {
+     "page": 9,
+     "label": "Mikelanjelo Buonarroti (1475– 1564)",
+     "info": "«David» haykali"
+    },
+    {
+     "page": 9,
+     "label": "Rembrandt",
+     "info": "«Adashgan o‘g‘ilning qaytishi»"
+    },
+    {
+     "page": 9,
+     "label": "Martin Lyuter",
+     "info": "«95 tezis» (1517)"
+    },
+    {
+     "page": 9,
+     "label": "Deni Didro",
+     "info": "«Ensiklopediya yoki Fan, san’at va hunar izohli lug‘ati» (35 jild, 1751– 1780)"
+    },
+    {
+     "page": 9,
+     "label": "Daniel Defo",
+     "info": "«Robinzon Kruzoning hayoti va g‘aroyib sarguzashtlari»"
+    },
+    {
+     "page": 9,
+     "label": "Jonatan Svift",
+     "info": "«Gulliverning sayohati»"
+    },
+    {
+     "page": 9,
+     "label": "Iogann Volfgang Gyote",
+     "info": "«Faust» (falsafiy drama)"
+    },
+    {
+     "page": 9,
+     "label": "Antuan Vatto – rassom",
+     "info": "«Qiyin taklif», «Beparvo»"
+    },
+    {
+     "page": 9,
+     "label": "Iogann Sebastyan Bax – kompozitor",
+     "info": "«Matto bayon etgan buyuk musibat»"
+    },
+    {
+     "page": 9,
+     "label": "Volfgang Amadey Motsart – kompozitor",
+     "info": "«Figaroning uylanishi» (opera), «Rekviyem»"
+    },
+    {
+     "page": 9,
+     "label": "Lyudvig van Betxoven – kompozitor",
+     "info": "«Fantaziya yo‘lida sonata» («Oydin»), «Qahramonona» simfoniyasi"
+    },
+    {
+     "page": 9,
+     "label": "Fenimor Kuper",
+     "info": "«So‘nggi mogikan» (1826), «Chingachguk – ulkan ilon» (1841), «Izquvar»\n(1840)"
+    },
+    {
+     "page": 9,
+     "label": "Garriyet Bicher Stou",
+     "info": "«Tom tog‘aning kulbasi»"
+    },
+    {
+     "page": 9,
+     "label": "Jyul Vern",
+     "info": "«O‘n besh yoshli kapitan», «Yer markaziga sayohat»"
+    },
+    {
+     "page": 9,
+     "label": "Piter Abrahams",
+     "info": "«Qabrdagi gulchambar»"
+    },
+    {
+     "page": 9,
+     "label": "Su Insin",
+     "info": "«Osmon yaratgan va mehnat bilan olinadigan oziq-ovqat mahsulotlari haqida» (1637)"
+    },
+    {
+     "page": 9,
+     "label": "Syuy Guansi – amaldor",
+     "info": "«Qishloq xo‘jaligi ensiklopediyasi»"
+    },
+    {
+     "page": 9,
+     "label": "Abul Fayziy",
+     "info": "«Nal va Daman» (poema)"
+    },
+    {
+     "page": 9,
+     "label": "Abul Fazl – shoir, tarixchi",
+     "info": "Hindiston tarixiga bag‘ishlangan asarlar"
+    },
+    {
+     "page": 9,
+     "label": "Zahiriddin Muhammad Bobur",
+     "info": "«Boburnoma»"
+    },
+    {
+     "page": 9,
+     "label": "Avliyo Chalabiy",
+     "info": "«Sayohatnoma»"
+    },
+    {
+     "page": 9,
+     "label": "Ibrohim Shinasi",
+     "info": "«Tasviri efkar» («G‘oyalar ifodachisi») gazetasi"
+    }
+   ]
+  },
+  {
+   "name": "Boshqa asarlar va hujjatlar",
+   "world": true,
+   "columns": [
+    "Asar",
+    "Izoh"
+   ],
+   "rows": [
+    {
+     "page": 9,
+     "label": "«Yongle ensiklopediyasi»",
+     "info": "—"
+    },
+    {
+     "page": 9,
+     "label": "«G‘arbga sayohat»",
+     "info": "Qadimgi xalq afsonalari asosida yaratilgan xitoy romani"
+    },
+    {
+     "page": 9,
+     "label": "«Fuqarolik kodeksi» («Napoleon kodeksi»)",
+     "info": "Napoleon davrida qabul qilingan"
+    },
+    {
+     "page": 9,
+     "label": "«Inson va fuqaro huquqlari deklaratsiyasi»",
+     "info": "Fransuz inqilobi davri hujjati"
+    }
+   ]
+  },
+  {
+   "name": "Asarlar va ularning izohlari",
+   "world": true,
+   "columns": [
+    "Asar – muallif",
+    "Izoh"
+   ],
+   "rows": [
+    {
+     "page": 10,
+     "label": "«Utopiya» – Tomas Mor",
+     "info": "Ideal davlat namunasi yaratilgan; shundan buyon adolatli jamiyat tasvirlangan asarlar va g‘oyalar «utopiya» deb ataladi. Utopiya – mavjud bo‘lmagan, xayoliy jamiyat haqidagi orzular."
+    },
+    {
+     "page": 10,
+     "label": "Shekspir asarlari",
+     "info": "Shekspir: «Inson – tabiatning ajoyib mo‘jizasi»; «Butun olam – teatr, odamlar esa aktyorlar». Asarlari 1599–1644-yillarda Londonda faoliyat yuritgan «Globus» teatrida qo‘yilgan."
+    },
+    {
+     "page": 10,
+     "label": "«Don Kixot» – Servantes",
+     "info": "Qahramoni – jahongashta Don Kixot, adolatsizlik olamidagi so‘nggi oliyjanob ritsar; odamlar hayotini yaxshilash yo‘lida harakat qiladi."
+    },
+    {
+     "page": 10,
+     "label": "«Chaqaloq ko‘targan Madonna» – Leonardo da Vinchi",
+     "info": "Yorug‘lik va soyaning yumshoq oqimlarida ona o‘z go‘dagini bag‘riga bosib turibdi; nimtabassum onaning cheksiz muhabbatini anglatadi. Leonardo rasm chizishni «san’atlar malikasi» degan."
+    },
+    {
+     "page": 10,
+     "label": "«Sikstin madonnasi» – Rafael",
+     "info": "Oyoqyalang Bibi Maryam go‘yo bulutlar ustida uchib, o‘z qismatiga peshvoz chiqmoqda; go‘dak Isoning nigohlari kattalarnikidek jiddiy."
+    },
+    {
+     "page": 10,
+     "label": "«David» – Mikelanjelo",
+     "info": "Mikelanjelo uni 26 yoshida yaxlit marmardan yasagan; balandligi 5,2 m, og‘irligi 5,7 t. Injil rivoyati: cho‘pon yigit David devsifat Goliafni palaxmon toshi bilan yengadi."
+    },
+    {
+     "page": 10,
+     "label": "«Adashgan o‘g‘ilning qaytishi» – Rembrandt",
+     "info": "Ota va o‘g‘ilning uchrashuv payti: o‘g‘il ostona oldida tiz cho‘kkan; yirtiq kiyim va sochsiz bosh o‘tgan umr kulfatlaridan dalolat beradi."
+    },
+    {
+     "page": 10,
+     "label": "«Ensiklopediya» – Didro",
+     "info": "35 tomlik; Fransiyada 1751–1780-yillarda nashr qilingan; 4000 kishi obuna bo‘lgan. Bastiliya mahbuslari qatorida bu kitob ham bo‘lgan."
+    },
+    {
+     "page": 10,
+     "label": "«Robinzon Kruzo…» – Defo",
+     "info": "Qahramon ishbilarmon, mehnatsevar, o‘z kuchiga ishonuvchi; roman mehnat, tirishqoqlik va jasorat madhiyasi."
+    },
+    {
+     "page": 10,
+     "label": "«Gulliverning sayohati» – Svift",
+     "info": "Ma’rifatchilar g‘oyalari odamlarni o‘zgartirmaganini, burjua jamiyati ham mukammallikdan yiroqligini ochib bergan. Svift: «Inson siz o‘ylagandan ko‘ra qudratliroq»."
+    },
+    {
+     "page": 10,
+     "label": "«Faust» – Gyote",
+     "info": "Yaratilishiga 60 yil sarflangan falsafiy drama: «Faqat shu munosib hayot va erkka, Kim har kun ular-chun kurashga kirsa!»"
+    },
+    {
+     "page": 10,
+     "label": "«Matto bayon etgan buyuk musibat» – Bax",
+     "info": "Xor, solistlar va orkestr uchun yozilgan; Iso Masihning uqubatlari xalq dramasi sifatida bayon qilingan."
+    },
+    {
+     "page": 10,
+     "label": "«Figaroning uylanishi», «Rekviyem» – Motsart",
+     "info": "«Figaroning uylanishi» Motsartni juda mashhur qilgan; «Rekviyem» – so‘nggi asari, birinchi ijrosigacha yashash nasib etmagan."
+    },
+    {
+     "page": 10,
+     "label": "«Oydin» sonatasi, «Qahramonona» simfoniyasi – Betxoven",
+     "info": "«Oydin» – kompozitorning baxtsiz muhabbati haqida; «Qahramonona» dastlab Bonapartga bag‘ishlangan."
+    },
+    {
+     "page": 10,
+     "label": "«Osmon yaratgan…» – Su Insin",
+     "info": "O‘ziga xos texnik ensiklopediya; xitoy hunarmandchiligi rivojlanishining uzoq yo‘li yoritilgan."
+    },
+    {
+     "page": 10,
+     "label": "«Qishloq xo‘jaligi ensiklopediyasi» – Syuy Guansi",
+     "info": "Xitoy va qisman Yevropadagi dehqonchilik holati ta’riflangan."
+    },
+    {
+     "page": 10,
+     "label": "«G‘arbga sayohat»",
+     "info": "Xitoylik ruhoniyning mo‘jiza izlab Hindistonga qilgan safari tasvirlangan roman."
+    },
+    {
+     "page": 10,
+     "label": "«Nal va Daman» – Abul Fayziy",
+     "info": "Hindiston adabiyotining yuksak namunalaridan."
+    },
+    {
+     "page": 10,
+     "label": "«Sayohatnoma» – Avliyo Chalabiy",
+     "info": "Tarixiy-etnografik manba sifatida alohida ahamiyatga ega."
+    },
+    {
+     "page": 10,
+     "label": "«Tasviri efkar» – Ibrohim Shinasi",
+     "info": "Gazeta; jamiyatni yangi g‘oyalar bilan tanishtirgan; turk tilida «vatan», «millat», «vatanparvarlik», «inqilob» kabi so‘zlar paydo bo‘lishida aks etgan."
+    }
+   ]
+  },
+  {
+   "name": "Olimlar, ixtirochilar va ijodkorlar",
+   "world": true,
+   "columns": [
+    "Ism",
+    "Ma’lumot"
+   ],
+   "rows": [
+    {
+     "page": 10,
+     "label": "Nikolay Kopernik (1473–1543)",
+     "info": "Polyak astronomi; 30 yil kuzatib, Yer Quyosh atrofida va o‘z o‘qi atrofida aylanadi degan xulosaga kelgan."
+    },
+    {
+     "page": 11,
+     "label": "Jordano Bruno (1548–1600)",
+     "info": "Italyan olimi; olamning cheksizligi va abadiyligi nazariyasini yaratgan; cherkov gulxanda yoqishga hukm qilgan."
+    },
+    {
+     "page": 11,
+     "label": "Galileo Galiley (1564–1642)",
+     "info": "Geliotsentrik nazariyaga asos solgan; yevropalik olimlar orasida birinchi bo‘lib osmon jismlarini teleskop bilan kuzatgan."
+    },
+    {
+     "page": 11,
+     "label": "Isaak Nyuton (1642–1727; jadvalda 1643–1727)",
+     "info": "Mexanika va astronomiyaning nazariy asoslari, butun olam tortishish qonuni, ko‘zguli teleskop; differensial va integral hisoblash, yorug‘lik tabiatini tushuntirish."
+    },
+    {
+     "page": 11,
+     "label": "Gotfrid Vilgelm Leybnis (1646– 1716)",
+     "info": "Ikkilik sanoq sistemasi (0 va 1); «tirik kuch» tushunchasi; energiyaning saqlanish qonunini shakllantirgan."
+    },
+    {
+     "page": 11,
+     "label": "Leonard Eyler (1707–1783)",
+     "info": "Sonlar nazariyasi, variatsion hisoblash, kompleks funksiyalar nazariyasi, sirt differensial geometriyasi."
+    },
+    {
+     "page": 11,
+     "label": "X. Gyuygens",
+     "info": "1657-yilda mayatnikli soatni kashf qilgan."
+    },
+    {
+     "page": 11,
+     "label": "Jon Lokk (1632–1704)",
+     "info": "Insonning tabiiy huquqlari (yashash, erkinlik, mulk) haqidagi ta’limot; hokimiyatni bo‘lish g‘oyasi."
+    },
+    {
+     "page": 11,
+     "label": "Volter, Sharl Monteskyo, Jan Jak Russo, Deni Didro, Adam Smit",
+     "info": "Ma’rifatparvarlar; turli tabaqa kishilari bir xil huquq va erkinliklarga ega bo‘lishi lozimligini ta’kidlaganlar."
+    },
+    {
+     "page": 11,
+     "label": "F. Bekon",
+     "info": "Angliya fani namoyandasi (Shekspir bilan birga nomi dunyoga mashhur)."
+    },
+    {
+     "page": 11,
+     "label": "Fransua Bushe",
+     "info": "«Qirolning birinchi tasvirchisi», afsonaviy sahnalar ustasi."
+    },
+    {
+     "page": 11,
+     "label": "Jon Key",
+     "info": "To‘quvchi, mexanik; 1733-yilda to‘quv dastgohi (to‘qishni 2 marta tezlashtirgan)."
+    },
+    {
+     "page": 11,
+     "label": "Jeyms Xargrivs",
+     "info": "1765-yilda 15–18 yigirgichli mexanik urchuq «Jenni»."
+    },
+    {
+     "page": 11,
+     "label": "Xeys",
+     "info": "1767-yilda suv g‘ildiragi bilan ishlaydigan mashina."
+    },
+    {
+     "page": 11,
+     "label": "Edmund Kartrayt",
+     "info": "Yangi to‘quv dastgohi – unumdorlikni 40 marta oshirgan."
+    },
+    {
+     "page": 11,
+     "label": "Jeyms Uatt",
+     "info": "Universal bug‘ mashinasi."
+    },
+    {
+     "page": 11,
+     "label": "Kort, Modsli",
+     "info": "Kort – prokatlash stani; Modsli – tokarlik dastgohi."
+    },
+    {
+     "page": 11,
+     "label": "Jorj Stefenson",
+     "info": "1825-yilda Angliyada dunyodagi birinchi temiryo‘lni (40 km) qurgan."
+    },
+    {
+     "page": 11,
+     "label": "Jon Fitch, Robert Fulton",
+     "info": "Fitch – 1787-yilda bug‘ dvigatelli qayiq; Fulton – 1807-yilda Gudzonda dunyodagi birinchi paroxod."
+    },
+    {
+     "page": 11,
+     "label": "Morze",
+     "info": "Elektromagnit telegraf (AQSHda 40-yillarda keng tarqalgan)."
+    },
+    {
+     "page": 11,
+     "label": "Li Shi Chjen",
+     "info": "Xitoy shifokori; farmakopeya bo‘yicha asarida 1900 ga yaqin o‘simlik, hayvonot va minerallarga oid dorilar."
+    },
+    {
+     "page": 11,
+     "label": "Van Yanmin",
+     "info": "Minlar davri olimi; konfutsiylikni yangicha sharhlagan."
+    },
+    {
+     "page": 11,
+     "label": "Mirzo Abdulqodir Bedil (1644– 1721)",
+     "info": "Sharq xalqlarining genial shoiri, faylasufi; Hindiston adabiyotining eng yuksak cho‘qqisi."
+    },
+    {
+     "page": 11,
+     "label": "Kamoliddin Behzod (1455–1535)",
+     "info": "Xattot, naqqosh, miniatyura ustasi; Hirot maktabi; G‘arbda «Sharq Rafaeli»."
+    },
+    {
+     "page": 11,
+     "label": "Kotib Chalabiy; Xizir Xalifa Tabariy, Mulla Mehmet Chalabiy, Mustafo Koshifzoda",
+     "info": "Turk olimlari (matematika va astronomiya)."
+    },
+    {
+     "page": 11,
+     "label": "Ibrohim Shinasi, Namiq Kemal, Ziyobey",
+     "info": "Birinchi turk ma’rifatparvarlari; «Usmoniylar ma’rifat jamiyati», «Kitobsevarlar jamiyati»ni tuzganlar. Namiq Kemal – dramaturg."
+    },
+    {
+     "page": 11,
+     "label": "A. S. Pushkin, M. Y. Lermontov, F. M. Dostoyevskiy, L. N. Tolstoy, A. P. Chexov, N. V. Gogol",
+     "info": "Rus adabiyoti daholari."
+    },
+    {
+     "page": 11,
+     "label": "M. I. Glinka, M. P. Musorgskiy, P. I. Chaykovskiy, N. A. Rimskiy-Korsakov",
+     "info": "Rus kompozitorlari."
+    },
+    {
+     "page": 11,
+     "label": "Jorj Bayron",
+     "info": "Ingliz shoiri; luddchilar qatli haqida she’r yozgan."
+    }
+   ]
+  }
+ ]
+}

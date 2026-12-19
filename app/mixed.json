@@ -1,0 +1,4656 @@
+[
+ [
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 2,
+   "options": [
+    "Yer avlodga o‘tuvchi xizmat mulki sanalgan · Pipin Pakana",
+    "Yer avlodga o‘tuvchi xizmat mulki sanalgan · Karl Martell",
+    "Yer xizmat evaziga shartli berilgan · Karl Martell",
+    "Yer xizmat evaziga shartli berilgan · Pipin Pakana"
+   ],
+   "explanation": "Benefitsiy dastlab xizmat muddatiga berilgan. Keyinchalik merosiy feodlar kengaydi. Benefitsiy islohotini franklarda kim o‘tkazgan? — Karl Martell.",
+   "type": "choice",
+   "topic": "7-sinf · Franklar",
+   "label": "1",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Franklar davlatida benefitsiy islohotining dastlabki bosqichida yerga egalik qanday huquqiy asosga ega edi?"
+     ],
+     [
+      "2",
+      "Benefitsiy islohotini franklarda kim o‘tkazgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 2,
+   "options": [
+    "Mahalliy sulola saqlanib, tashqi bitimlar mustaqil tuzilgan · 1868",
+    "Mahalliy sulola saqlanib, tashqi siyosat cheklangan · 1868",
+    "Mahalliy sulola saqlanib, tashqi siyosat cheklangan · 1873",
+    "Mahalliy sulola saqlanib, tashqi bitimlar mustaqil tuzilgan · 1873"
+   ],
+   "explanation": "Amir va xon taxtda qoldi. General-gubernatorlikda esa imperiya ma’muriyati bevosita hukmron edi. Xiva bilan shunday munosabatni rasmiylashtirgan bitim qaysi yilda imzolangan? — 1873.",
+   "type": "choice",
+   "topic": "10-sinf · Turkiston",
+   "label": "2",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Buxoro va Xiva bilan tuzilgan bitimlardan so‘ng ularning maqomini Turkiston general-gubernatorligidan ajratgan belgini toping."
+     ],
+     [
+      "2",
+      "Xiva bilan shunday munosabatni rasmiylashtirgan bitim qaysi yilda imzolangan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 0,
+   "options": [
+    "Solon islohoti · 594-yil",
+    "Solon islohoti · 509-yil",
+    "Klisfen islohoti · 509-yil",
+    "Klisfen islohoti · 594-yil"
+   ],
+   "explanation": "Solon qarzlarni bekor qilib, afinalikni qarz evaziga qul qilishni taqiqladi. Bu qarz islohoti qachon amalga oshirilgan (mil. avv.)? — 594-yil.",
+   "type": "choice",
+   "topic": "6-sinf · Yunoniston",
+   "label": "3",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Qaysi islohot Afina fuqarosining qarz tufayli o‘z yurtida qullikka tushishiga chek qo‘ydi?"
+     ],
+     [
+      "2",
+      "Bu qarz islohoti qachon amalga oshirilgan (mil. avv.)?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Voqealarni eng avvalgisidan boshlab xronologik tartibda joylashtiring.",
+   "answer": 0,
+   "options": [
+    "6 → 5 → 4 → 1 → 2 → 3",
+    "5 → 6 → 1 → 4 → 2 → 3",
+    "6 → 5 → 1 → 4 → 3 → 2",
+    "5 → 6 → 4 → 1 → 3 → 2"
+   ],
+   "explanation": "751 — Talas jangi. 800 — Karlga imperatorlik tojining kiydirilishi. 843 — Verden shartnomasi. 875 — Nasr ibn Ahmadning Movarounnahrga hukmdor etib tayinlanishi. 999 — Qoraxoniylarning Buxoroni egallashi. 1066 — Gastings jangi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Voqea"
+    ],
+    "rows": [
+     [
+      "1",
+      "Nasr ibn Ahmadning Movarounnahrga hukmdor etib tayinlanishi"
+     ],
+     [
+      "2",
+      "Qoraxoniylarning Buxoroni egallashi"
+     ],
+     [
+      "3",
+      "Gastings jangi"
+     ],
+     [
+      "4",
+      "Verden shartnomasi"
+     ],
+     [
+      "5",
+      "Karlga imperatorlik tojining kiydirilishi"
+     ],
+     [
+      "6",
+      "Talas jangi"
+     ]
+    ]
+   },
+   "topic": "O‘zbekiston va jahon · O‘rta asrlar",
+   "label": "4",
+   "points": 3.2
+  },
+  {
+   "prompt": "Tushunchalarni tegishli izohlar bilan moslang.",
+   "answer": 3,
+   "options": [
+    "1–f · 2–a · 3–b · 4–d",
+    "1–a · 2–f · 3–d · 4–b",
+    "1–f · 2–a · 3–d · 4–b",
+    "1–a · 2–f · 3–b · 4–d"
+   ],
+   "explanation": "Iqto — Muayyan hudud daromadini xizmat evaziga olish huquqi; Vaqf — Diniy yoki xayriya muassasasiga ajratilgan mulk; Allod — Erkin, merosiy yer mulki; Barshchina — Dehqonning feodal yerida majburiy ishlab berishi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Iqto",
+      "a) Muayyan hudud daromadini xizmat evaziga olish huquqi"
+     ],
+     [
+      "2. Vaqf",
+      "b) Erkin, merosiy yer mulki"
+     ],
+     [
+      "3. Allod",
+      "c) Shaharlik savdogarlar uyushmasi"
+     ],
+     [
+      "4. Barshchina",
+      "d) Dehqonning feodal yerida majburiy ishlab berishi"
+     ],
+     [
+      "",
+      "e) Dehqonning mahsulot yoki pul bilan to‘laydigan rentasi"
+     ],
+     [
+      "",
+      "f) Diniy yoki xayriya muassasasiga ajratilgan mulk"
+     ]
+    ]
+   },
+   "topic": "7–9-sinf · Yer munosabatlari",
+   "label": "5",
+   "points": 3.2
+  },
+  {
+   "prompt": "Atamalarni farqlang.",
+   "answer": 1,
+   "options": [
+    "1–c · 2–e · 3–a · 4–f",
+    "1–c · 2–e · 3–f · 4–a",
+    "1–e · 2–c · 3–a · 4–f",
+    "1–e · 2–c · 3–f · 4–a"
+   ],
+   "explanation": "Protektorat — Tashqi siyosati kuchli davlat nazoratidagi qaram hudud; Referendum — Masalani umumxalq ovoziga qo‘yish; Restavratsiya — Ag‘darilgan sulola yoki tuzumni qayta tiklash; Federatsiya — Vakolatlari markaz bilan bo‘lingan subyektlardan iborat davlat.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Protektorat",
+      "a) Vakolatlari markaz bilan bo‘lingan subyektlardan iborat davlat"
+     ],
+     [
+      "2. Referendum",
+      "b) Hududni boshqa davlatga zo‘rlik bilan qo‘shish"
+     ],
+     [
+      "3. Restavratsiya",
+      "c) Tashqi siyosati kuchli davlat nazoratidagi qaram hudud"
+     ],
+     [
+      "4. Federatsiya",
+      "d) Mustaqil davlatlarning shartnomaviy uyushmasi"
+     ],
+     [
+      "",
+      "e) Masalani umumxalq ovoziga qo‘yish"
+     ],
+     [
+      "",
+      "f) Ag‘darilgan sulola yoki tuzumni qayta tiklash"
+     ]
+    ]
+   },
+   "topic": "9–11-sinf · Siyosiy tushunchalar",
+   "label": "6",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 0,
+   "options": [
+    "O‘lja taqsimotidan so‘ng ittifoqchilarning ajralishi · Sind",
+    "O‘lja taqsimotidan oldin poytaxtdan yordam kelmay qolishi · Sind",
+    "O‘lja taqsimotidan so‘ng ittifoqchilarning ajralishi · Amudaryo",
+    "O‘lja taqsimotidan oldin poytaxtdan yordam kelmay qolishi · Amudaryo"
+   ],
+   "explanation": "Parvondan so‘ng lashkarboshilar orasidagi nizo sabab bir qism qo‘shin ketgan. Bu Sind bo‘yidagi jang oldidan yuz bergan. Parvon jangidan keyin Jaloliddin Chingizxon bilan qaysi daryo bo‘yida to‘qnashgan? — Sind.",
+   "type": "choice",
+   "topic": "8-sinf · Xorazmshohlar",
+   "label": "7",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Jaloliddinning Parvon g‘alabasidan keyin qo‘shini zaiflashishini qaysi omil tezlashtirgan?"
+     ],
+     [
+      "2",
+      "Parvon jangidan keyin Jaloliddin Chingizxon bilan qaysi daryo bo‘yida to‘qnashgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 2,
+   "options": [
+    "Abulg‘oziy · Ashtarxoniylar",
+    "Anushaxon · Ashtarxoniylar",
+    "Abulg‘oziy · Arabshohiylar",
+    "Anushaxon · Arabshohiylar"
+   ],
+   "explanation": "Xivadagi Arabshohiylar sulolasidan Abulg‘oziy Bahodirxon “Shajarayi turk” va “Shajarayi tarokima” asarlarini yozgan.",
+   "type": "choice",
+   "topic": "9-sinf · Tarixnavislik",
+   "label": "8",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "U XVII asrda Xiva taxtida o‘tirgan, turkiy xalqlarning kelib chiqishi va sulolalar tarixini yoritgan. Ikki shajara muallifini aniqlang."
+     ],
+     [
+      "2",
+      "Mazkur hukmdor qaysi sulolaning Xivadagi vakili bo‘lgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 0,
+   "options": [
+    "Ikki imtiyozli tabaqa ikki ovoz bilan ustun kelardi · 1789",
+    "Ikki imtiyozli tabaqa ikki ovoz bilan ustun kelardi · 1788",
+    "Imtiyozli tabaqalar har biri ikki ovozga ega edi · 1788",
+    "Imtiyozli tabaqalar har biri ikki ovozga ega edi · 1789"
+   ],
+   "explanation": "Har bir tabaqa bir ovozga ega bo‘lsa, uchinchi tabaqa deputatlari soni oshishi kuchlar nisbatini o‘zgartirmaydi. General shtatlar inqilob arafasida qaysi yili chaqirildi? — 1789.",
+   "type": "choice",
+   "topic": "9-sinf · Yevropa",
+   "label": "9",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "General shtatlarda tabaqalar bo‘yicha ovoz berish nega uchinchi tabaqa vakillariga noqulay edi?"
+     ],
+     [
+      "2",
+      "General shtatlar inqilob arafasida qaysi yili chaqirildi?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 2,
+   "options": [
+    "1992 va 1994 · 2002-yil",
+    "1992 va 1993 · 1999-yil",
+    "1992 va 1993 · 2002-yil",
+    "1992 va 1994 · 1999-yil"
+   ],
+   "explanation": "Shartnoma 1992-yilda imzolandi. 1993-yilda kuchga kirishi bilan Yevropa Ittifoqi tashkil topdi. Yevro banknotlari va tangalari muomalaga qachon kirgan? — 2002-yil.",
+   "type": "choice",
+   "topic": "11-sinf · Yevropa integratsiyasi",
+   "label": "10",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Maastrixt hujjati imzolangan va kuchga kirgan yillarni farqlang."
+     ],
+     [
+      "2",
+      "Yevro banknotlari va tangalari muomalaga qachon kirgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Yodgorlikni uning tarixiy hududi bilan bog‘lang.",
+   "answer": 1,
+   "options": [
+    "1–d · 2–b · 3–f · 4–c",
+    "1–d · 2–b · 3–c · 4–f",
+    "1–b · 2–d · 3–c · 4–f",
+    "1–b · 2–d · 3–f · 4–c"
+   ],
+   "explanation": "Zikkuratning Ur shahridagi namunasi — Janubiy Mesopotamiya; Partenon — Afina akropoli; Qutb Minor — Dehli; Bibixonim jome masjidi — Samarqand.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Zikkuratning Ur shahridagi namunasi",
+      "a) Buxoro"
+     ],
+     [
+      "2. Partenon",
+      "b) Afina akropoli"
+     ],
+     [
+      "3. Qutb Minor",
+      "c) Dehli"
+     ],
+     [
+      "4. Bibixonim jome masjidi",
+      "d) Janubiy Mesopotamiya"
+     ],
+     [
+      "",
+      "e) Konstantinopol"
+     ],
+     [
+      "",
+      "f) Samarqand"
+     ]
+    ]
+   },
+   "topic": "6–8-sinf · Madaniyat",
+   "label": "11",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 2,
+   "options": [
+    "Buxoroda Nasrulloning taxtga chiqishi va uning Qo‘qonni egallashi · 9 yil",
+    "Qo‘qonda Xudoyorxonning ilk taxtga chiqishi va xonlik tugatilishi · 8 yil",
+    "Qo‘qonda Xudoyorxonning ilk taxtga chiqishi va xonlik tugatilishi · 9 yil",
+    "Buxoroda Nasrulloning taxtga chiqishi va uning Qo‘qonni egallashi · 8 yil"
+   ],
+   "explanation": "Xudoyorxon ilk bor 1845-yilda taxtga chiqdi. Qo‘qon xonligi 1876-yilda tugatildi. Qo‘qon xonligi tugatilishidan necha yil oldin Turkiston general-gubernatorligi tashkil topgan? — 9 yil.",
+   "type": "choice",
+   "topic": "9-sinf · Xonliklar",
+   "label": "12",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Quyidagi juftliklardan qaysi biri XIX asrning birinchi yarmidagi voqealar doirasiga sig‘maydi?"
+     ],
+     [
+      "2",
+      "Qo‘qon xonligi tugatilishidan necha yil oldin Turkiston general-gubernatorligi tashkil topgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Faqat Birinchi jahon urushi tugaganidan keyin, Ikkinchi jahon urushi boshlanishidan oldin sodir bo‘lganlarini tanlang.",
+   "answer": 1,
+   "options": [
+    "2, 4, 6",
+    "1, 4, 5",
+    "1, 2, 3",
+    "3, 5, 6"
+   ],
+   "explanation": "Parij tinchlik konferensiyasi 1919-yilda ochildi, fashistlar Italiyada 1922-yilda hokimiyatga keldi, Germaniya 1938-yilda Avstriyani qo‘shib oldi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Mussolini hukumat boshlig‘i bo‘ldi"
+     ],
+     [
+      "2",
+      "Brest sulhi imzolandi"
+     ],
+     [
+      "3",
+      "Yaponiya Perl-Harborga hujum qildi"
+     ],
+     [
+      "4",
+      "Avstriya Germaniyaga qo‘shib olindi"
+     ],
+     [
+      "5",
+      "Parij tinchlik konferensiyasi ochildi"
+     ],
+     [
+      "6",
+      "BMT tuzildi"
+     ]
+    ]
+   },
+   "topic": "10-sinf · Jahon urushlari",
+   "label": "13",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 0,
+   "options": [
+    "Davlat gerbi · iyul va dekabr",
+    "Davlat gerbi · iyun va dekabr",
+    "Davlat madhiyasi · iyun va dekabr",
+    "Davlat madhiyasi · iyul va dekabr"
+   ],
+   "explanation": "1992-yil 2-martdan 8-dekabrgacha bo‘lgan oraliqqa gerb haqidagi 2-iyul qonuni kiradi. Ushbu ramz to‘g‘risidagi qonun va Konstitutsiya qaysi oylarda tasdiqlangan? — iyul va dekabr.",
+   "type": "choice",
+   "topic": "11-sinf · Davlat ramzlari",
+   "label": "14",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "O‘zbekiston BMTga qabul qilinganidan keyin, Konstitutsiya qabul qilinishidan avval qaysi ramz haqidagi qonun tasdiqlandi?"
+     ],
+     [
+      "2",
+      "Ushbu ramz to‘g‘risidagi qonun va Konstitutsiya qaysi oylarda tasdiqlangan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "1991-yilning o‘zida yuz bergan voqealarni ajrating.",
+   "answer": 1,
+   "options": [
+    "1, 5, 6",
+    "1, 2, 3",
+    "2, 4, 5",
+    "3, 4, 6"
+   ],
+   "explanation": "Mustaqillik asoslari haqidagi qonun 31-avgustda, bayroq qonuni 18-noyabrda qabul qilindi. Saylov va referendum 29-dekabrda o‘tdi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Davlat mustaqilligi asoslari haqidagi qonun qabul qilindi"
+     ],
+     [
+      "2",
+      "Bayroq tasdiqlandi"
+     ],
+     [
+      "3",
+      "Mustaqillik bo‘yicha referendum bo‘ldi"
+     ],
+     [
+      "4",
+      "Konstitutsiya qabul qilindi"
+     ],
+     [
+      "5",
+      "So‘m muomalaga kirdi"
+     ],
+     [
+      "6",
+      "Prezident lavozimi ilk bor ta’sis etildi"
+     ]
+    ]
+   },
+   "topic": "11-sinf · Mustaqillik",
+   "label": "15",
+   "points": 2.2
+  },
+  {
+   "prompt": "Voqealarni eng avvalgisidan boshlab xronologik tartibda joylashtiring.",
+   "answer": 3,
+   "options": [
+    "1 → 3 → 6 → 5 → 4 → 2",
+    "3 → 1 → 6 → 5 → 2 → 4",
+    "1 → 3 → 5 → 6 → 2 → 4",
+    "3 → 1 → 5 → 6 → 4 → 2"
+   ],
+   "explanation": "1853 — Oqmachitning Rossiya tomonidan egallanishi. 1861 — Rossiyada krepostnoylik bekor qilinishi. 1865 — Toshkentning bosib olinishi. 1867 — Turkiston general-gubernatorligi tuzilishi. 1871 — Germaniya imperiyasi e’lon qilinishi. 1873 — Gandimiyon shartnomasi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Voqea"
+    ],
+    "rows": [
+     [
+      "1",
+      "Rossiyada krepostnoylik bekor qilinishi"
+     ],
+     [
+      "2",
+      "Gandimiyon shartnomasi"
+     ],
+     [
+      "3",
+      "Oqmachitning Rossiya tomonidan egallanishi"
+     ],
+     [
+      "4",
+      "Germaniya imperiyasi e’lon qilinishi"
+     ],
+     [
+      "5",
+      "Toshkentning bosib olinishi"
+     ],
+     [
+      "6",
+      "Turkiston general-gubernatorligi tuzilishi"
+     ]
+    ]
+   },
+   "topic": "Jahon va Turkiston · XIX asr",
+   "label": "16",
+   "points": 2.2
+  },
+  {
+   "prompt": "G‘arbida Fransiya, sharqida Polsha, janubida Avstriya joylashgan hozirgi davlatni aniqlang. Faqat shu davlat tarixiga tegishli bandlarni toping.",
+   "answer": 3,
+   "options": [
+    "1, 4, 6",
+    "3, 5, 6",
+    "2, 4, 5",
+    "1, 2, 3"
+   ],
+   "explanation": "Bu Germaniya. Imperiya Versalda e’lon qilingan, 1919-yilda Veymar konstitutsiyasi qabul qilingan, 1990-yilda birlashish yuz bergan.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Veymar konstitutsiyasi qabul qilindi"
+     ],
+     [
+      "2",
+      "1990-yilda ikki davlat birlashdi"
+     ],
+     [
+      "3",
+      "Imperiya Versalda e’lon qilindi"
+     ],
+     [
+      "4",
+      "1936-yilda fuqarolar urushi boshlandi"
+     ],
+     [
+      "5",
+      "Uchinchi respublika 1870-yilda e’lon qilindi"
+     ],
+     [
+      "6",
+      "1922-yilda Rimga yurish bo‘ldi"
+     ]
+    ]
+   },
+   "topic": "10-sinf · Tarixiy geografiya",
+   "label": "17",
+   "points": 2.2
+  },
+  {
+   "prompt": "Voqea va uning natijasi noto‘g‘ri juftlangan qatorlarni belgilang.",
+   "answer": 0,
+   "options": [
+    "1, 3, 6",
+    "1, 4, 5",
+    "2, 3, 5",
+    "2, 4, 6"
+   ],
+   "explanation": "Verden Franklar imperiyasini bo‘ldi. Vena kongressi Napoleon urushlaridan keyin o‘tdi. Gandimiyon Xiva xonligini vassalga aylantirdi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Gandimiyon shartnomasi — Qo‘qon xonligi tugatildi"
+     ],
+     [
+      "2",
+      "Anqara jangi — Boyazid I asir olindi"
+     ],
+     [
+      "3",
+      "Vena kongressi — Millatlar Ligasi tashkil etildi"
+     ],
+     [
+      "4",
+      "Nankin shartnomasi — Gonkong oroli Britaniyaga o‘tdi"
+     ],
+     [
+      "5",
+      "Vestfaliya sulhi — O‘ttiz yillik urush yakunlandi"
+     ],
+     [
+      "6",
+      "Verden shartnomasi — Germaniya imperiyasi tuzildi"
+     ]
+    ]
+   },
+   "topic": "8–10-sinf · Sabab va oqibat",
+   "label": "18",
+   "points": 3.2
+  },
+  {
+   "prompt": "Har bir mahalliy voqeani aynan o‘sha asrda bo‘lgan jahon voqeasi bilan bog‘lang.",
+   "answer": 0,
+   "options": [
+    "1–a · 2–d · 3–c · 4–b",
+    "1–a · 2–d · 3–b · 4–c",
+    "1–d · 2–a · 3–b · 4–c",
+    "1–d · 2–a · 3–c · 4–b"
+   ],
+   "explanation": "Mos asrlar ketma-ket X, XIII, XIV va XV. Somoniylar davlatining tugashi — Otton I ning imperator deb e’lon qilinishi; Chingizxon qo‘shinlarining Buxoroga kirishi — Angliyada Buyuk erkinlik xartiyasi qabul qilinishi; Amir Temurning hokimiyatga kelishi — Yuz yillik urushning boshlanishi; Ulug‘bek rasadxonasining barpo etilishi — Konstantinopolning Usmoniylar tomonidan egallanishi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Somoniylar davlatining tugashi",
+      "a) Otton I ning imperator deb e’lon qilinishi"
+     ],
+     [
+      "2. Chingizxon qo‘shinlarining Buxoroga kirishi",
+      "b) Konstantinopolning Usmoniylar tomonidan egallanishi"
+     ],
+     [
+      "3. Amir Temurning hokimiyatga kelishi",
+      "c) Yuz yillik urushning boshlanishi"
+     ],
+     [
+      "4. Ulug‘bek rasadxonasining barpo etilishi",
+      "d) Angliyada Buyuk erkinlik xartiyasi qabul qilinishi"
+     ]
+    ]
+   },
+   "topic": "O‘zbekiston va jahon · Sinxron tarix",
+   "label": "19",
+   "points": 3.2
+  },
+  {
+   "prompt": "Belgilarni Venn diagrammasiga joylang. I — faqat chap, II — faqat o‘ng, III — ikkalasiga ham xos.",
+   "answer": 3,
+   "options": [
+    "I–1, II–3, III–2, 4",
+    "I–2, II–4, III–1, 3",
+    "I–1, II–4, III–2, 3",
+    "I–2, II–3, III–1, 4"
+   ],
+   "explanation": "Temur 1402-yilda Boyazidni, Bobur 1526-yilda Ibrohim Lo‘diyni mag‘lub etgan. Har ikkisi Samarqandni egallagan. 4-band ikkala tomonga ham tegishli.",
+   "type": "choice",
+   "venn": [
+    "Amir Temur",
+    "Bobur"
+   ],
+   "table": {
+    "headers": [
+     "№",
+     "Belgi"
+    ],
+    "rows": [
+     [
+      "1",
+      "Samarqand uchun kurashdi"
+     ],
+     [
+      "2",
+      "Anqara jangida g‘alaba qildi"
+     ],
+     [
+      "3",
+      "Panipat jangida Ibrohim Lo‘diyni yengdi"
+     ],
+     [
+      "4",
+      "Harbiy g‘alabalari natijasida katta saltanat tuzgan"
+     ]
+    ]
+   },
+   "topic": "8–9-sinf · Saltanatlar",
+   "label": "20",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Qoraxoniylar · Qoraxoniylar",
+    "Somoniylar · Qoraxoniylar",
+    "Qoraxoniylar · G‘aznaviylar",
+    "Somoniylar · G‘aznaviylar"
+   ],
+   "explanation": "Ismoil Somoniy davrida Buxoro davlat markaziga aylandi. Tohiriylar markazi Nishopur edi. Buxoro 999-yilda qaysi sulola vakili qo‘liga o‘tgan? — Qoraxoniylar.",
+   "type": "choice",
+   "topic": "7-sinf · Movarounnahr",
+   "label": "21",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Qaysi sulola davrida Buxoro poytaxt bo‘lib, davlat boshqaruvida dargoh va devonlar tizimi taraqqiy etdi?"
+     ],
+     [
+      "2",
+      "Buxoro 999-yilda qaysi sulola vakili qo‘liga o‘tgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Fabrika tizimiga o‘tishni bevosita ifodalovchi belgilarni aniqlang.",
+   "answer": 2,
+   "options": [
+    "1, 3",
+    "2, 3",
+    "2, 5",
+    "1, 5"
+   ],
+   "explanation": "Mashinalarning yagona energiya manbayi bilan ishlashi va ishchilarning fabrika tartibiga bo‘ysunishi hal qiluvchi o‘zgarishlardir. Mehnat taqsimoti manufakturada ham mavjud edi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Faqat qo‘l mehnatiga tayangan ixtisoslashuv"
+     ],
+     [
+      "2",
+      "Dastgohlarni bug‘ mashinasi orqali harakatga keltirish"
+     ],
+     [
+      "3",
+      "Uyda buyurtma asosida ip yigirish"
+     ],
+     [
+      "4",
+      "Sex ustalarining shogird sonini cheklashi"
+     ],
+     [
+      "5",
+      "Ish sur’atining mashina ritmiga bog‘lanishi"
+     ]
+    ]
+   },
+   "topic": "9-sinf · Sanoat to‘ntarishi",
+   "label": "22",
+   "points": 2.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Abdulla Avloniy · Toshkent",
+    "Mahmudxo‘ja Behbudiy · Toshkent",
+    "Abdulla Avloniy · Samarqand",
+    "Mahmudxo‘ja Behbudiy · Samarqand"
+   ],
+   "explanation": "Behbudiy drama muallifi va Samarqandda “Oyina” jurnalini chiqargan ma’rifatparvar edi. “Oyina” chiqqan shaharni belgilang. — Samarqand.",
+   "type": "choice",
+   "topic": "10-sinf · Jadidlar",
+   "label": "23",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "“Padarkush” dramasining yaratilishi bilan “Oyina” jurnalini bog‘lovchi shaxsni toping."
+     ],
+     [
+      "2",
+      "“Oyina” chiqqan shaharni belgilang."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 0,
+   "options": [
+    "Mang‘itlar · 1785",
+    "Qo‘ng‘irotlar · 1785",
+    "Qo‘ng‘irotlar · 1756",
+    "Mang‘itlar · 1756"
+   ],
+   "explanation": "Buxoroda mang‘itlar sulolasi qaror topdi. Qo‘ng‘irotlar Xiva, minglar Qo‘qon bilan bog‘liq. Amir Shohmurod hukmronligining boshlanish yilini aniqlang. — 1785.",
+   "type": "choice",
+   "topic": "9-sinf · Buxoro",
+   "label": "24",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Ashtarxoniylardan keyin amir unvonini qo‘llagan hukmdorlar qaysi suloladan edi?"
+     ],
+     [
+      "2",
+      "Amir Shohmurod hukmronligining boshlanish yilini aniqlang."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Qo‘shin qo‘mondonini alohida tayinlash · sigl",
+    "Viloyat harbiy qo‘mondonligini satrapga vaqtincha topshirish · sigl",
+    "Viloyat harbiy qo‘mondonligini satrapga vaqtincha topshirish · darik",
+    "Qo‘shin qo‘mondonini alohida tayinlash · darik"
+   ],
+   "explanation": "Fuqarolik va harbiy vakolatlarni ajratish markaziy hokimiyat nazoratiga yordam bergan. Doro I ning oltin tangasi nima deb atalgan? — darik.",
+   "type": "choice",
+   "topic": "6-sinf · Qadimgi Sharq",
+   "label": "25",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Doro I satraplarni nazorat qilishda qaysi chora orqali mahalliy hokimning harbiy kuchni ham to‘liq egallashini cheklagan?"
+     ],
+     [
+      "2",
+      "Doro I ning oltin tangasi nima deb atalgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Voqealarni eng avvalgisidan boshlab xronologik tartibda joylashtiring.",
+   "answer": 2,
+   "options": [
+    "2 → 3 → 5 → 1 → 4",
+    "3 → 2 → 5 → 4 → 1",
+    "2 → 3 → 5 → 4 → 1",
+    "3 → 2 → 5 → 1 → 4"
+   ],
+   "explanation": "1916 — Turkistonda mardikorlikka qarshi qo‘zg‘olon. 1917 — Turkiston muxtoriyati e’lon qilinishi. 1920 — Buxoro amirligi tugatilishi. 1922 — SSSR tuzilishi. 1924 — O‘rta Osiyoda milliy-hududiy chegaralanish.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Voqea"
+    ],
+    "rows": [
+     [
+      "1",
+      "O‘rta Osiyoda milliy-hududiy chegaralanish"
+     ],
+     [
+      "2",
+      "Turkistonda mardikorlikka qarshi qo‘zg‘olon"
+     ],
+     [
+      "3",
+      "Turkiston muxtoriyati e’lon qilinishi"
+     ],
+     [
+      "4",
+      "SSSR tuzilishi"
+     ],
+     [
+      "5",
+      "Buxoro amirligi tugatilishi"
+     ]
+    ]
+   },
+   "topic": "O‘zbekiston va jahon · XX asr",
+   "label": "26",
+   "points": 2.2
+  },
+  {
+   "prompt": "Bitim va uning tarixiy mazmunini moslang.",
+   "answer": 1,
+   "options": [
+    "1–a · 2–e · 3–b · 4–c",
+    "1–a · 2–e · 3–c · 4–b",
+    "1–e · 2–a · 3–b · 4–c",
+    "1–e · 2–a · 3–c · 4–b"
+   ],
+   "explanation": "Brest — Sovet Rossiyasining jahon urushidan chiqishi; Versal — Germaniya bilan 1919-yilgi tinchlik; Myunxen — Sudet viloyati taqdiri; Potsdam — Germaniyani urushdan keyin boshqarish tamoyillari.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Brest",
+      "a) Sovet Rossiyasining jahon urushidan chiqishi"
+     ],
+     [
+      "2. Versal",
+      "b) Germaniyani urushdan keyin boshqarish tamoyillari"
+     ],
+     [
+      "3. Myunxen",
+      "c) Sudet viloyati taqdiri"
+     ],
+     [
+      "4. Potsdam",
+      "d) Yevropa Ittifoqi tuzilishiga asos"
+     ],
+     [
+      "",
+      "e) Germaniya bilan 1919-yilgi tinchlik"
+     ]
+    ]
+   },
+   "topic": "10-sinf · Xalqaro bitimlar",
+   "label": "27",
+   "points": 2.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Shohrux · Samarqand",
+    "Mirzo Ulug‘bek · Buxoro",
+    "Shohrux · Buxoro",
+    "Mirzo Ulug‘bek · Samarqand"
+   ],
+   "explanation": "Ulug‘bek uch shaharda madrasa qurdirib, Samarqanddagi ilmiy muhitni rivojlantirdi. Bu uch madrasadan dastlab qaysi shahardagisi qurilgan? — Buxoro.",
+   "type": "choice",
+   "topic": "8-sinf · Temuriylar",
+   "label": "28",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Buxoro, Samarqand va G‘ijduvondagi madrasalar qurilishini bir hukmdorning ma’rifiy siyosati bilan bog‘lang."
+     ],
+     [
+      "2",
+      "Bu uch madrasadan dastlab qaysi shahardagisi qurilgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Persepol saroy bitiklari · Spitamen",
+    "Behistun bitiklari · Spitamen",
+    "Persepol saroy bitiklari · Frada",
+    "Behistun bitiklari · Frada"
+   ],
+   "explanation": "Behistun yozuvi hukmdorning o‘z g‘alabalariga bergan bahosini aks ettiradi. Unda Marg‘iyonadagi qo‘zg‘olon rahbari sifatida kim qayd etilgan? — Frada.",
+   "type": "choice",
+   "topic": "6-sinf · Manbalar",
+   "label": "29",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Ahamoniylar tarkibidagi hududlar va Doro I ga qarshi qo‘zg‘olonlar haqida podsho nomidan bayon etilgan manbani toping."
+     ],
+     [
+      "2",
+      "Unda Marg‘iyonadagi qo‘zg‘olon rahbari sifatida kim qayd etilgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Mualliflarni asarlari bilan juftlang.",
+   "answer": 2,
+   "options": [
+    "1–e · 2–d · 3–c · 4–a",
+    "1–d · 2–e · 3–a · 4–c",
+    "1–d · 2–e · 3–c · 4–a",
+    "1–e · 2–d · 3–a · 4–c"
+   ],
+   "explanation": "Narshaxiy — Buxoro tarixi; Mahmud Koshg‘ariy — Devonu lug‘otit turk; Yusuf Xos Hojib — Qutadg‘u bilig; Abulg‘oziy — Shajarayi turk.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Narshaxiy",
+      "a) Shajarayi turk"
+     ],
+     [
+      "2. Mahmud Koshg‘ariy",
+      "b) Jome ut-tavorix"
+     ],
+     [
+      "3. Yusuf Xos Hojib",
+      "c) Qutadg‘u bilig"
+     ],
+     [
+      "4. Abulg‘oziy",
+      "d) Buxoro tarixi"
+     ],
+     [
+      "",
+      "e) Devonu lug‘otit turk"
+     ],
+     [
+      "",
+      "f) Zafarnoma"
+     ]
+    ]
+   },
+   "topic": "7–9-sinf · Asarlar",
+   "label": "30",
+   "points": 2.2
+  },
+  {
+   "prompt": "Shaxs va tarixiy vazifani moslang.",
+   "answer": 2,
+   "options": [
+    "1–f · 2–a · 3–e · 4–b",
+    "1–a · 2–f · 3–b · 4–e",
+    "1–a · 2–f · 3–e · 4–b",
+    "1–f · 2–a · 3–b · 4–e"
+   ],
+   "explanation": "Otto fon Bismark — Prussiya boshchiligidagi birlashuv; Kamillo Kavur — Piyemont bosh vaziri; Juzeppe Garibaldi — Sitsiliyaga “Minglar” yurishi; Vilgelm I — Birlashgan Germaniyaning ilk imperatori.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Otto fon Bismark",
+      "a) Prussiya boshchiligidagi birlashuv"
+     ],
+     [
+      "2. Kamillo Kavur",
+      "b) Birlashgan Germaniyaning ilk imperatori"
+     ],
+     [
+      "3. Juzeppe Garibaldi",
+      "c) Avstriya kansleri, Vena kongressi arbobi"
+     ],
+     [
+      "4. Vilgelm I",
+      "d) Fransiyaning oxirgi imperatori"
+     ],
+     [
+      "",
+      "e) Sitsiliyaga “Minglar” yurishi"
+     ],
+     [
+      "",
+      "f) Piyemont bosh vaziri"
+     ]
+    ]
+   },
+   "topic": "8–10-sinf · Davlat arboblari",
+   "label": "31",
+   "points": 2.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "G‘arbiy Rim imperiyasining tugashi va Franklar qirolligining vujudga kelishi · 101 yil",
+    "Verden shartnomasi va Karl Martellning Puatye jangi · 101 yil",
+    "Verden shartnomasi va Karl Martellning Puatye jangi · 111 yil",
+    "G‘arbiy Rim imperiyasining tugashi va Franklar qirolligining vujudga kelishi · 111 yil"
+   ],
+   "explanation": "476 va 486-yillar V asrga kiradi. Puatye jangi 732-yilda, Verden shartnomasi 843-yilda bo‘lgan. Farq 111 yil.",
+   "type": "choice",
+   "topic": "6–8-sinf · Asrlar",
+   "label": "32",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Qaysi ikki voqea bir asrda sodir bo‘lgan?"
+     ],
+     [
+      "2",
+      "Puatye jangi bilan Verden shartnomasi orasidagi yil farqini toping."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Bosh qarorgohi Nyu-Yorkda bo‘lgan, dastlab 51 a’zoga ega tuzilmani aniqlang.",
+   "explanation": "1945-yilda San-Fransiskoda BMT Nizomi imzolandi.",
+   "topic": "10–11-sinf · Tashkilotlar",
+   "context": "33–35. Har bir savol uchun umumiy A–F variantlaridan mosini tanlang.",
+   "options": [
+    "Millatlar Ligasi",
+    "NATO",
+    "Yevropa Ittifoqi",
+    "MDH",
+    "BMT",
+    "ShHT"
+   ],
+   "answer": 4,
+   "label": "33",
+   "type": "matching",
+   "points": 2.2
+  },
+  {
+   "prompt": "Vashington shartnomasiga asosan 12 ta davlat ta’sis etgan ittifoqni belgilang.",
+   "explanation": "NATO 1949-yilda, Varshava shartnomasi tashkiloti 1955-yilda tuzilgan.",
+   "topic": "10–11-sinf · Tashkilotlar",
+   "context": "33–35. Har bir savol uchun umumiy A–F variantlaridan mosini tanlang.",
+   "options": [
+    "Millatlar Ligasi",
+    "NATO",
+    "Yevropa Ittifoqi",
+    "MDH",
+    "BMT",
+    "ShHT"
+   ],
+   "answer": 1,
+   "label": "34",
+   "type": "matching",
+   "points": 2.2
+  },
+  {
+   "prompt": "Toshkentda mintaqaviy aksilterror tuzilmasi, Pekinda kotibiyati joylashgan tashkilotni toping.",
+   "explanation": "ShHT 2001-yilda Shanxayda olti davlat tomonidan tuzildi.",
+   "topic": "10–11-sinf · Tashkilotlar",
+   "context": "33–35. Har bir savol uchun umumiy A–F variantlaridan mosini tanlang.",
+   "options": [
+    "Millatlar Ligasi",
+    "NATO",
+    "Yevropa Ittifoqi",
+    "MDH",
+    "BMT",
+    "ShHT"
+   ],
+   "answer": 5,
+   "label": "35",
+   "type": "matching",
+   "points": 2.2
+  },
+  {
+   "topic": "6-sinf · Yunon-fors urushlari",
+   "context": "Yunonlar bilan janglarda Ahamoniylarning ikki yurishini ajrating.",
+   "prompt": "Miltiad qo‘mondonligidagi afinaliklar forslarni Attikaning qaysi tekisligida mag‘lub etgan?",
+   "answer": "Marafon",
+   "aliases": [
+    "Marafon tekisligi"
+   ],
+   "type": "open",
+   "explanation": "Marafon Doro I davriga, Fermopil va Salamin Kserks yurishiga tegishli.",
+   "label": "36a",
+   "points": 1.1
+  },
+  {
+   "topic": "6-sinf · Yunon-fors urushlari",
+   "context": "Yunonlar bilan janglarda Ahamoniylarning ikki yurishini ajrating.",
+   "prompt": "Oradan o‘n yil o‘tib Fermopil tomon yurishni boshlagan hukmdorni yozing.",
+   "answer": "Kserks",
+   "aliases": [
+    "Kserks I"
+   ],
+   "type": "open",
+   "explanation": "Marafon Doro I davriga, Fermopil va Salamin Kserks yurishiga tegishli.",
+   "label": "36b",
+   "points": 1.1
+  },
+  {
+   "topic": "7-sinf · Somoniylar",
+   "context": "Balx yaqinidagi jangdan keyin Movarounnahr va Xuroson bir qo‘lda jamlandi.",
+   "prompt": "G‘alaba qozongan, Buxoroni markazga aylantirgan amirning to‘liq nomini yozing.",
+   "answer": "Ismoil Somoniy",
+   "aliases": [
+    "Ismoil ibn Ahmad",
+    "Ismoil ibn Ahmad Somoniy"
+   ],
+   "type": "open",
+   "explanation": "Balx yaqinidagi g‘alaba Xurosonning Somoniylar qo‘liga o‘tishiga yo‘l ochdi.",
+   "label": "37a",
+   "points": 1.5
+  },
+  {
+   "topic": "7-sinf · Somoniylar",
+   "context": "Balx yaqinidagi jangdan keyin Movarounnahr va Xuroson bir qo‘lda jamlandi.",
+   "prompt": "Mag‘lub bo‘lgan Amr ibn Lays qaysi hukmdorlar sulolasiga mansub?",
+   "answer": "Safforiylar",
+   "aliases": [
+    "Safforiy"
+   ],
+   "type": "open",
+   "explanation": "Balx yaqinidagi g‘alaba Xurosonning Somoniylar qo‘liga o‘tishiga yo‘l ochdi.",
+   "label": "37b",
+   "points": 1.7
+  },
+  {
+   "topic": "8-sinf · Amir Temur",
+   "context": "Sohibqironning Oltin O‘rda va Usmoniylarga qarshi hal qiluvchi ikki jangini qiyoslang.",
+   "prompt": "Qunduzcha jangidan to‘rt yil keyin To‘xtamish qaysi daryo bo‘yida yana mag‘lub bo‘lgan?",
+   "answer": "Terek",
+   "aliases": [
+    "Terek daryosi"
+   ],
+   "type": "open",
+   "explanation": "Terek bo‘yida To‘xtamish, Anqara yaqinida Boyazid I yengildi.",
+   "label": "38a",
+   "points": 1.5
+  },
+  {
+   "topic": "8-sinf · Amir Temur",
+   "context": "Sohibqironning Oltin O‘rda va Usmoniylarga qarshi hal qiluvchi ikki jangini qiyoslang.",
+   "prompt": "Keyingi yetti yillik yurishda asirga olingan, “Yildirim” laqabli sulton kim?",
+   "answer": "Boyazid I",
+   "aliases": [
+    "Yildirim Boyazid",
+    "Boyazid",
+    "Boyazid 1"
+   ],
+   "type": "open",
+   "explanation": "Terek bo‘yida To‘xtamish, Anqara yaqinida Boyazid I yengildi.",
+   "label": "38b",
+   "points": 1.7
+  },
+  {
+   "topic": "9-sinf · Dengiz sayohatlari",
+   "context": "Ikki ekspeditsiya Sharq bilan savdo uchun yangi yo‘l izladi.",
+   "prompt": "Palos portidan chiqib, Guanaxani oroliga yetgan dengizchi kim?",
+   "answer": "Xristofor Kolumb",
+   "aliases": [
+    "Kolumb",
+    "Kristofor Kolumb"
+   ],
+   "type": "open",
+   "explanation": "Kolumb Atlantikani g‘arbga kesib o‘tdi. Da Gama Kalikutga yetib bordi.",
+   "label": "39a",
+   "points": 1.5
+  },
+  {
+   "topic": "9-sinf · Dengiz sayohatlari",
+   "context": "Ikki ekspeditsiya Sharq bilan savdo uchun yangi yo‘l izladi.",
+   "prompt": "Ushbu sayohatdan olti yil o‘tib Kalikutga yetib kelgan ekspeditsiya rahbari kim?",
+   "answer": "Vasko da Gama",
+   "aliases": [
+    "Vasko da Gamma",
+    "Vasko de Gama"
+   ],
+   "type": "open",
+   "explanation": "Kolumb Atlantikani g‘arbga kesib o‘tdi. Da Gama Kalikutga yetib bordi.",
+   "label": "39b",
+   "points": 1.7
+  },
+  {
+   "topic": "9-sinf · Xonliklar",
+   "context": "XIX asr boshlaridagi ikkita sulolani ajrating.",
+   "prompt": "Eltuzarxon va undan keyingi Muhammad Rahimxon I ning sulolasini yozing.",
+   "answer": "Qo‘ng‘irotlar",
+   "aliases": [
+    "Qo‘ng‘irot"
+   ],
+   "type": "open",
+   "explanation": "Qo‘ng‘irotlar Xivada, minglar Farg‘ona vodiysida hukmronlik qilgan.",
+   "label": "40a",
+   "points": 1.1
+  },
+  {
+   "topic": "9-sinf · Xonliklar",
+   "context": "XIX asr boshlaridagi ikkita sulolani ajrating.",
+   "prompt": "Olimxon va uning ukasi Umarxonning sulolasini yozing.",
+   "answer": "Minglar",
+   "aliases": [
+    "Ming"
+   ],
+   "type": "open",
+   "explanation": "Qo‘ng‘irotlar Xivada, minglar Farg‘ona vodiysida hukmronlik qilgan.",
+   "label": "40b",
+   "points": 1.1
+  },
+  {
+   "topic": "10-sinf · Turkiston",
+   "context": "Sirdaryo va Yettisuv viloyatlarini birlashtirgan ma’muriy birlikni nazarda tuting.",
+   "prompt": "Tuzilishidan ikki yil avval imperiya egallagan, so‘ng ma’muriy markaz etib belgilangan shaharni toping.",
+   "answer": "Toshkent",
+   "aliases": [],
+   "type": "open",
+   "explanation": "Markaz Toshkent bo‘lib, general-gubernatorlikka K. P. Kaufman tayinlandi.",
+   "label": "41a",
+   "points": 1.1
+  },
+  {
+   "topic": "10-sinf · Turkiston",
+   "context": "Sirdaryo va Yettisuv viloyatlarini birlashtirgan ma’muriy birlikni nazarda tuting.",
+   "prompt": "Buxoro bilan 1868-yilgi sulh vaqtida bu birlikni boshqargan amaldorning familiyasini yozing.",
+   "answer": "Kaufman",
+   "aliases": [
+    "K. P. Kaufman",
+    "Konstantin Kaufman",
+    "fon Kaufman"
+   ],
+   "type": "open",
+   "explanation": "Markaz Toshkent bo‘lib, general-gubernatorlikka K. P. Kaufman tayinlandi.",
+   "label": "41b",
+   "points": 1.1
+  },
+  {
+   "topic": "10-sinf · Ikkinchi jahon urushi",
+   "context": "Urush yillarida uch davlat rahbarlari bir necha marta uchrashdi.",
+   "prompt": "G‘arbiy Yevropada ikkinchi front ochish muddati kelishilgan anjuman qaysi shaharda bo‘lgan?",
+   "answer": "Tehron",
+   "aliases": [],
+   "type": "open",
+   "explanation": "Tehronda ikkinchi front, Yaltada urushdan keyingi tartib muhokama qilindi.",
+   "label": "42a",
+   "points": 1.1
+  },
+  {
+   "topic": "10-sinf · Ikkinchi jahon urushi",
+   "context": "Urush yillarida uch davlat rahbarlari bir necha marta uchrashdi.",
+   "prompt": "Potsdamdan oldin, Qrimda o‘tkazilgan uchrashuvning shahar nomini yozing.",
+   "answer": "Yalta",
+   "aliases": [],
+   "type": "open",
+   "explanation": "Tehronda ikkinchi front, Yaltada urushdan keyingi tartib muhokama qilindi.",
+   "label": "42b",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Pul islohoti",
+   "context": "O‘zbekiston milliy pul tizimiga o‘tishning ikki bosqichini ajrating.",
+   "prompt": "Rubl bilan parallel muomalaga chiqarilgan oraliq to‘lov vositasini yozing.",
+   "answer": "so‘m-kupon",
+   "aliases": [
+    "so‘m kupon"
+   ],
+   "type": "open",
+   "explanation": "So‘m-kupondan so‘ng 1994-yil 1-iyulda so‘m muomalaga kirdi.",
+   "label": "43a",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Pul islohoti",
+   "context": "O‘zbekiston milliy pul tizimiga o‘tishning ikki bosqichini ajrating.",
+   "prompt": "Mingta vaqtinchalik birlik bitta yangi birlikka almashtirila boshlangan yilni yozing.",
+   "answer": "1994",
+   "aliases": [],
+   "type": "open",
+   "explanation": "So‘m-kupondan so‘ng 1994-yil 1-iyulda so‘m muomalaga kirdi.",
+   "label": "43b",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Yevropa",
+   "context": "Markaziy Yevropada ikki qarama-qarshi hududiy jarayon kuzatildi.",
+   "prompt": "“Ikki plyus to‘rt” kelishuvi qaysi davlatning birlashishiga yo‘l ochdi?",
+   "answer": "Germaniya",
+   "aliases": [
+    "GFR"
+   ],
+   "type": "open",
+   "explanation": "Germaniya birlashdi, Chexoslovakiya Chexiya va Slovakiyaga bo‘lindi.",
+   "label": "44a",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Yevropa",
+   "context": "Markaziy Yevropada ikki qarama-qarshi hududiy jarayon kuzatildi.",
+   "prompt": "Bu birlashuvdan keyin Praga va Bratislava alohida davlatlar poytaxtiga aylandi. Avvalgi davlatni yozing.",
+   "answer": "Chexoslovakiya",
+   "aliases": [],
+   "type": "open",
+   "explanation": "Germaniya birlashdi, Chexoslovakiya Chexiya va Slovakiyaga bo‘lindi.",
+   "label": "44b",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Parlament",
+   "context": "Vakillik organi islohotining qaror va amaliyot bosqichlarini ajrating.",
+   "prompt": "Ikki palata ish boshlashidan uch yil avval bo‘lib o‘tgan referendum yilini toping.",
+   "answer": "2002",
+   "aliases": [],
+   "type": "open",
+   "explanation": "2002-yilgi referendumdan so‘ng 2005-yilda Qonunchilik palatasi va Senat ish boshladi.",
+   "label": "45a",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Parlament",
+   "context": "Vakillik organi islohotining qaror va amaliyot bosqichlarini ajrating.",
+   "prompt": "Hududlar vakilligi tamoyiliga tayangan palatani yozing.",
+   "answer": "Senat",
+   "aliases": [
+    "Oliy Majlis Senati"
+   ],
+   "type": "open",
+   "explanation": "2002-yilgi referendumdan so‘ng 2005-yilda Qonunchilik palatasi va Senat ish boshladi.",
+   "label": "45b",
+   "points": 1.1
+  }
+ ],
+ [
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 2,
+   "options": [
+    "Xalq majlisining senatga murojaati · 12",
+    "Xalq majlisining senatga murojaati · 10",
+    "Xalq tribunining vetosi · 12",
+    "Xalq tribunining vetosi · 10"
+   ],
+   "explanation": "Tribun veto orqali plebey manfaatiga zid qarorni to‘xtata olgan. Plebeylar talabi bilan yozma ravishda jamlangan ilk mashhur qonunlar nechta jadvaldan iborat? — 12.",
+   "type": "choice",
+   "topic": "6-sinf · Rim",
+   "label": "1",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Rimda plebeylarning mansabdorlar qarorini to‘xtatish imkoniyati qaysi huquq bilan bog‘liq?"
+     ],
+     [
+      "2",
+      "Plebeylar talabi bilan yozma ravishda jamlangan ilk mashhur qonunlar nechta jadvaldan iborat?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Jizya · zakot",
+    "Jizya · xiroj",
+    "Xiroj · zakot",
+    "Xiroj · xiroj"
+   ],
+   "explanation": "Jizya musulmon bo‘lmaganlardan olinishi bilan yer solig‘i xirojdan farqlangan. Arab istilosi davrida hosildan undiriladigan asosiy yer solig‘i qanday atalgan? — xiroj.",
+   "type": "choice",
+   "topic": "7-sinf · Arab xalifaligi",
+   "label": "2",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Movarounnahrda islomni qabul qilgan aholidan ham qaysi soliqning undirilishi alohida norozilik tug‘dirgan?"
+     ],
+     [
+      "2",
+      "Arab istilosi davrida hosildan undiriladigan asosiy yer solig‘i qanday atalgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 2,
+   "options": [
+    "Huquq to‘g‘risidagi petitsiya · 1688",
+    "Huquqlar to‘g‘risidagi bill · 1688",
+    "Huquqlar to‘g‘risidagi bill · 1689",
+    "Huquq to‘g‘risidagi petitsiya · 1689"
+   ],
+   "explanation": "1689-yilgi bill parlament roziligisiz soliq joriy qilishni chekladi. Mazkur hujjat qabul qilingan yilni aniqlang. — 1689.",
+   "type": "choice",
+   "topic": "9-sinf · Angliya",
+   "label": "3",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "1688-yilgi hokimiyat almashuvidan so‘ng monarx vakolatini cheklagan hujjatni toping."
+     ],
+     [
+      "2",
+      "Mazkur hujjat qabul qilingan yilni aniqlang."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Voqealarni eng avvalgisidan boshlab xronologik tartibda joylashtiring.",
+   "answer": 2,
+   "options": [
+    "6 → 5 → 2 → 1 → 3 → 4",
+    "6 → 5 → 1 → 2 → 4 → 3",
+    "5 → 6 → 1 → 2 → 3 → 4",
+    "5 → 6 → 2 → 1 → 4 → 3"
+   ],
+   "explanation": "732 — Puatye jangida arablar to‘xtatilishi. 962 — Otton I ning imperatorlik tojini olishi. 1054 — Xristian cherkovining bo‘linishi. 1099 — Salibchilarning Quddusni egallashi. 1215 — Buyuk erkinlik xartiyasi. 1265 — Angliyada Simon de Monfor parlament chaqirishi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Voqea"
+    ],
+    "rows": [
+     [
+      "1",
+      "Xristian cherkovining bo‘linishi"
+     ],
+     [
+      "2",
+      "Salibchilarning Quddusni egallashi"
+     ],
+     [
+      "3",
+      "Buyuk erkinlik xartiyasi"
+     ],
+     [
+      "4",
+      "Angliyada Simon de Monfor parlament chaqirishi"
+     ],
+     [
+      "5",
+      "Puatye jangida arablar to‘xtatilishi"
+     ],
+     [
+      "6",
+      "Otton I ning imperatorlik tojini olishi"
+     ]
+    ]
+   },
+   "topic": "O‘rta asrlar · Siyosat",
+   "label": "4",
+   "points": 3.2
+  },
+  {
+   "prompt": "Yig‘imlarni mazmuniga moslang.",
+   "answer": 1,
+   "options": [
+    "1–d · 2–f · 3–b · 4–c",
+    "1–f · 2–d · 3–b · 4–c",
+    "1–f · 2–d · 3–c · 4–b",
+    "1–d · 2–f · 3–c · 4–b"
+   ],
+   "explanation": "Xiroj — Yerdan olinadigan soliq; Jizya — G‘ayrimusulmonlardan olinadigan jon solig‘i; Zakot — Mol-mulkdan shariat asosida ajratiladigan ulush; Ushr — Hosilning o‘ndan biri.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Xiroj",
+      "a) Hukmdor devonidagi kotib"
+     ],
+     [
+      "2. Jizya",
+      "b) Mol-mulkdan shariat asosida ajratiladigan ulush"
+     ],
+     [
+      "3. Zakot",
+      "c) Hosilning o‘ndan biri"
+     ],
+     [
+      "4. Ushr",
+      "d) G‘ayrimusulmonlardan olinadigan jon solig‘i"
+     ],
+     [
+      "",
+      "e) Shahar hunarmandlari uyushmasi"
+     ],
+     [
+      "",
+      "f) Yerdan olinadigan soliq"
+     ]
+    ]
+   },
+   "topic": "7–9-sinf · Soliqlar",
+   "label": "5",
+   "points": 3.2
+  },
+  {
+   "prompt": "Tushuncha va ta’riflarni juftlang.",
+   "answer": 0,
+   "options": [
+    "1–d · 2–a · 3–b · 4–c",
+    "1–d · 2–a · 3–c · 4–b",
+    "1–a · 2–d · 3–c · 4–b",
+    "1–a · 2–d · 3–b · 4–c"
+   ],
+   "explanation": "Kartel — Narx va bozorlarni kelishib olgan mustaqil korxonalar; Sindikat — Savdoni yagona idora orqali yurituvchi birlashma; Trest — Korxonalarning ishlab chiqarish va savdo mustaqilligini yo‘qotishi; Monopoliya — Bozorda yakka hukmronlik.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Kartel",
+      "a) Savdoni yagona idora orqali yurituvchi birlashma"
+     ],
+     [
+      "2. Sindikat",
+      "b) Korxonalarning ishlab chiqarish va savdo mustaqilligini yo‘qotishi"
+     ],
+     [
+      "3. Trest",
+      "c) Bozorda yakka hukmronlik"
+     ],
+     [
+      "4. Monopoliya",
+      "d) Narx va bozorlarni kelishib olgan mustaqil korxonalar"
+     ],
+     [
+      "",
+      "e) Chetdan kelgan tovar uchun boj"
+     ],
+     [
+      "",
+      "f) Pulning qadrsizlanishi"
+     ]
+    ]
+   },
+   "topic": "9–10-sinf · Iqtisod",
+   "label": "6",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Xumortegin · 1218",
+    "Xumortegin · 1219",
+    "Inolchiq · 1219",
+    "Inolchiq · 1218"
+   ],
+   "explanation": "Inolchiq G‘oyirxon nomi bilan ham tanilgan. Temur Malik Xo‘jand mudofaasiga rahbarlik qilgan. Karvon mojarosi qaysi yilda yuz bergan? — 1218.",
+   "type": "choice",
+   "topic": "8-sinf · Mo‘g‘ullar",
+   "label": "7",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Chingizxon istilosi arafasida O‘tror hokimi sifatida karvon mojarosida qatnashgan shaxs kim?"
+     ],
+     [
+      "2",
+      "Karvon mojarosi qaysi yilda yuz bergan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Behbudiy · Istanbul",
+    "Fitrat · Istanbul",
+    "Fitrat · Buxoro",
+    "Behbudiy · Buxoro"
+   ],
+   "explanation": "Fitrat “Munozara”da yangi usul ta’limi haqidagi qarashlarni bayon qilgan. “Munozara” dastlab qaysi shaharda chop etilgan? — Istanbul.",
+   "type": "choice",
+   "topic": "10-sinf · Yosh buxoroliklar",
+   "label": "8",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Ham “Munozara” asari, ham Buxoro islohotchiligi bilan bog‘liq arbobni toping."
+     ],
+     [
+      "2",
+      "“Munozara” dastlab qaysi shaharda chop etilgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 0,
+   "options": [
+    "Tyudorlar · 1485",
+    "Tyudorlar · 1483",
+    "Styuartlar · 1483",
+    "Styuartlar · 1485"
+   ],
+   "explanation": "1485-yilda Bosvortdagi g‘alabadan so‘ng Genrix VII Tyudorlar hukmronligini boshladi. Ikki atirgul urushini yakunlagan jang qaysi yili bo‘lib o‘tgan? — 1485.",
+   "type": "choice",
+   "topic": "8-sinf · Angliya",
+   "label": "9",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Yuz yillik urushdan so‘ng ikki sulola kurashi yakunida qaysi xonadon taxtga chiqdi?"
+     ],
+     [
+      "2",
+      "Ikki atirgul urushini yakunlagan jang qaysi yili bo‘lib o‘tgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 2,
+   "options": [
+    "Haydar · Haydar",
+    "Haydar · Nasrullo",
+    "Shohmurod · Haydar",
+    "Shohmurod · Nasrullo"
+   ],
+   "explanation": "Shohmurodning hukmronligi 1785-yildan boshlangan. Uning laqabi Amiri ma’sum edi. Bu hukmdordan keyin bevosita taxtga kim chiqqan? — Haydar.",
+   "type": "choice",
+   "topic": "9-sinf · Buxoro",
+   "label": "10",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Buxoroda amir unvoni bilan boshqarib, “Amiri ma’sum” nomini olgan shaxsni toping."
+     ],
+     [
+      "2",
+      "Bu hukmdordan keyin bevosita taxtga kim chiqqan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Davlatlar va ko‘rsatilgan davrdagi markazlarni moslang.",
+   "answer": 3,
+   "options": [
+    "1–a · 2–c · 3–f · 4–e",
+    "1–c · 2–a · 3–f · 4–e",
+    "1–c · 2–a · 3–e · 4–f",
+    "1–a · 2–c · 3–e · 4–f"
+   ],
+   "explanation": "Somoniylar, Ismoil Somoniy davri — Buxoro; G‘aznaviylar, Mahmud davri — G‘azna; Temuriylar, Husayn Boyqaro davri — Hirot; Boburiylar, Bobur davri — Agra.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Somoniylar, Ismoil Somoniy davri",
+      "a) Buxoro"
+     ],
+     [
+      "2. G‘aznaviylar, Mahmud davri",
+      "b) Dehli"
+     ],
+     [
+      "3. Temuriylar, Husayn Boyqaro davri",
+      "c) G‘azna"
+     ],
+     [
+      "4. Boburiylar, Bobur davri",
+      "d) Balx"
+     ],
+     [
+      "",
+      "e) Hirot"
+     ],
+     [
+      "",
+      "f) Agra"
+     ]
+    ]
+   },
+   "topic": "6–9-sinf · Poytaxtlar",
+   "label": "11",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 0,
+   "options": [
+    "Farg‘ona · Yettisuv",
+    "Samarqand · Zarafshon",
+    "Farg‘ona · Zarafshon",
+    "Samarqand · Yettisuv"
+   ],
+   "explanation": "Farg‘ona viloyati Qo‘qon xonligi tugatilgach tuzildi. Sirdaryo va Yettisuv 1867-yilgi tarkibga kirgan. 1867-yilda tuzilgan ikki viloyatdan Sirdaryodan boshqa viloyatni belgilang. — Yettisuv.",
+   "type": "choice",
+   "topic": "10-sinf · Mustamlaka boshqaruvi",
+   "label": "12",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Dastlabki Turkiston general-gubernatorligi tarkibiga kirmagan, 1876-yilda tuzilgan viloyatni belgilang."
+     ],
+     [
+      "2",
+      "1867-yilda tuzilgan ikki viloyatdan Sirdaryodan boshqa viloyatni belgilang."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "1991-yil 8-dekabr bitimining aynan dastlabki ishtirokchilarini belgilang.",
+   "answer": 0,
+   "options": [
+    "1, 2, 6",
+    "1, 4, 5",
+    "2, 3, 4",
+    "3, 5, 6"
+   ],
+   "explanation": "Rossiya, Belarus va Ukraina rahbarlari bitimni imzoladi. O‘zbekiston hamda Qozog‘iston 21-dekabrdagi uchrashuvda qatnashdi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Ukraina"
+     ],
+     [
+      "2",
+      "Rossiya"
+     ],
+     [
+      "3",
+      "O‘zbekiston"
+     ],
+     [
+      "4",
+      "Qozog‘iston"
+     ],
+     [
+      "5",
+      "Litva"
+     ],
+     [
+      "6",
+      "Belarus"
+     ]
+    ]
+   },
+   "topic": "11-sinf · MDH",
+   "label": "13",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Oliy Majlisga birinchi saylov · bayroq",
+    "Oliy Majlisga birinchi saylov · gerb",
+    "Umumxalq prezident saylovi · gerb",
+    "Umumxalq prezident saylovi · bayroq"
+   ],
+   "explanation": "1991-yil 29-dekabrda referendum va prezident saylovi o‘tkazildi. Mustaqillik referendumidan avval qaysi ramz tasdiqlangan edi? — bayroq.",
+   "type": "choice",
+   "topic": "11-sinf · Saylovlar",
+   "label": "14",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "O‘zbekiston mustaqilligi bo‘yicha referendum bilan bir kunda yana qaysi voqea bo‘ldi?"
+     ],
+     [
+      "2",
+      "Mustaqillik referendumidan avval qaysi ramz tasdiqlangan edi?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "2004-yilda Yevropa Ittifoqiga ham, NATOga ham kirgan sobiq ittifoq respublikalarini ajrating.",
+   "answer": 3,
+   "options": [
+    "1, 5, 6",
+    "2, 4, 6",
+    "1, 2, 3",
+    "3, 4, 5"
+   ],
+   "explanation": "Boltiqbo‘yi respublikalarining uchalasi ham 2004-yilda ikkala tashkilotga a’zo bo‘ldi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Belarus"
+     ],
+     [
+      "2",
+      "Ukraina"
+     ],
+     [
+      "3",
+      "Litva"
+     ],
+     [
+      "4",
+      "Estoniya"
+     ],
+     [
+      "5",
+      "Latviya"
+     ],
+     [
+      "6",
+      "Moldova"
+     ]
+    ]
+   },
+   "topic": "11-sinf · Yevropa",
+   "label": "15",
+   "points": 2.2
+  },
+  {
+   "prompt": "Voqealarni eng avvalgisidan boshlab xronologik tartibda joylashtiring.",
+   "answer": 0,
+   "options": [
+    "1 → 5 → 2 → 4 → 3 → 6",
+    "1 → 5 → 4 → 2 → 6 → 3",
+    "5 → 1 → 4 → 2 → 3 → 6",
+    "5 → 1 → 2 → 4 → 6 → 3"
+   ],
+   "explanation": "1649 — Karl I qatl etilishi. 1688 — Angliyada Shonli inqilob. 1776 — AQSH mustaqillik deklaratsiyasi. 1789 — Bastiliya olinishi. 1804 — Napoleonning imperator bo‘lishi. 1815 — Vaterloo jangi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Voqea"
+    ],
+    "rows": [
+     [
+      "1",
+      "Karl I qatl etilishi"
+     ],
+     [
+      "2",
+      "AQSH mustaqillik deklaratsiyasi"
+     ],
+     [
+      "3",
+      "Napoleonning imperator bo‘lishi"
+     ],
+     [
+      "4",
+      "Bastiliya olinishi"
+     ],
+     [
+      "5",
+      "Angliyada Shonli inqilob"
+     ],
+     [
+      "6",
+      "Vaterloo jangi"
+     ]
+    ]
+   },
+   "topic": "Yangi davr · Inqilob va islohot",
+   "label": "16",
+   "points": 2.2
+  },
+  {
+   "prompt": "Shimolida Himolay, g‘arbida Arabiston dengizi, sharqida Bengaliya qo‘ltig‘i joylashgan yarimorol davlatiga oid ma’lumotlarni toping.",
+   "answer": 0,
+   "options": [
+    "2, 4, 5",
+    "3, 4, 6",
+    "1, 2, 3",
+    "1, 5, 6"
+   ],
+   "explanation": "Bu Hindiston. Panipat, Plessi va sipohiylar qo‘zg‘oloni uning tarixiga tegishli.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Syogunat tugatildi"
+     ],
+     [
+      "2",
+      "1526-yilda Panipat jangi bo‘ldi"
+     ],
+     [
+      "3",
+      "Tanzimot e’lon qilindi"
+     ],
+     [
+      "4",
+      "1857-yilda sipohiylar qo‘zg‘oloni boshlandi"
+     ],
+     [
+      "5",
+      "1757-yilda Plessi jangi kechdi"
+     ],
+     [
+      "6",
+      "Taypinlar harakati boshlandi"
+     ]
+    ]
+   },
+   "topic": "9-sinf · Tarixiy geografiya",
+   "label": "17",
+   "points": 2.2
+  },
+  {
+   "prompt": "Noto‘g‘ri bog‘langan urush va yakuniy shartnomalarni ajrating.",
+   "answer": 2,
+   "options": [
+    "1, 2, 5",
+    "2, 3, 5",
+    "2, 3, 4",
+    "1, 2, 4"
+   ],
+   "explanation": "Qrim urushi Parij, rus-yapon urushi Portsmut, Birinchi afyun urushi Nankin bilan yakunlandi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Yaponiyaning Xitoy bilan 1894–1895-yilgi urushi — Simonoseki"
+     ],
+     [
+      "2",
+      "Birinchi afyun urushi — Parij"
+     ],
+     [
+      "3",
+      "Qrim urushi — Portsmut"
+     ],
+     [
+      "4",
+      "Rus-yapon urushi — Nankin"
+     ],
+     [
+      "5",
+      "O‘ttiz yillik urush — Vestfaliya"
+     ]
+    ]
+   },
+   "topic": "9–10-sinf · Bitimlar",
+   "label": "18",
+   "points": 3.2
+  },
+  {
+   "prompt": "Bir asr ichida sodir bo‘lgan voqealarni moslang.",
+   "answer": 1,
+   "options": [
+    "1–c · 2–a · 3–b · 4–d",
+    "1–a · 2–c · 3–d · 4–b",
+    "1–c · 2–a · 3–d · 4–b",
+    "1–a · 2–c · 3–b · 4–d"
+   ],
+   "explanation": "Mos asrlar ketma-ket VIII, IX, X va XIII. Qutaybaning Samarqandni egallashi — Franklarning Puatyedagi g‘alabasi; Ismoil Somoniyning Movarounnahrda hokimiyatni egallashi — Verden shartnomasi; Xorazmda Ma’mun I ning ikki qismni birlashtirishi — Otton I ning imperatorlik tojini olishi; Jaloliddinning Parvon g‘alabasi — Konstantinopolning to‘rtinchi salib yurishida olinishi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Qutaybaning Samarqandni egallashi",
+      "a) Franklarning Puatyedagi g‘alabasi"
+     ],
+     [
+      "2. Ismoil Somoniyning Movarounnahrda hokimiyatni egallashi",
+      "b) Konstantinopolning to‘rtinchi salib yurishida olinishi"
+     ],
+     [
+      "3. Xorazmda Ma’mun I ning ikki qismni birlashtirishi",
+      "c) Verden shartnomasi"
+     ],
+     [
+      "4. Jaloliddinning Parvon g‘alabasi",
+      "d) Otton I ning imperatorlik tojini olishi"
+     ]
+    ]
+   },
+   "topic": "O‘zbekiston va jahon · Davrlar",
+   "label": "19",
+   "points": 3.2
+  },
+  {
+   "prompt": "Belgilarni Venn diagrammasiga joylang. I — faqat chap, II — faqat o‘ng, III — ikkalasiga ham xos.",
+   "answer": 2,
+   "options": [
+    "I–1, II–2, III–3, 4",
+    "I–1, II–4, III–2, 3",
+    "I–3, II–2, III–1, 4",
+    "I–3, II–4, III–1, 2"
+   ],
+   "explanation": "AQSHda mustaqillik 1776-yilda e’lon qilindi, Fransiyada 1792-yilda respublika o‘rnatildi. 4-band ikkala tomonga ham tegishli.",
+   "type": "choice",
+   "venn": [
+    "Shimoliy Amerikadagi mustaqillik urushi",
+    "Fransuz inqilobi"
+   ],
+   "table": {
+    "headers": [
+     "№",
+     "Belgi"
+    ],
+    "rows": [
+     [
+      "1",
+      "XVIII asr oxirida respublika tuzumi qaror topdi"
+     ],
+     [
+      "2",
+      "Ta’sis majlisi feodal imtiyozlarni bekor qildi"
+     ],
+     [
+      "3",
+      "Filadelfiyada Mustaqillik deklaratsiyasi qabul qilindi"
+     ],
+     [
+      "4",
+      "Monarxiya hokimiyatiga qarshi kurashni o‘z ichiga olgan"
+     ]
+    ]
+   },
+   "topic": "9-sinf · Inqiloblar",
+   "label": "20",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 0,
+   "options": [
+    "Spitamen · Zarafshon",
+    "Bess · Qashqadaryo",
+    "Bess · Zarafshon",
+    "Spitamen · Qashqadaryo"
+   ],
+   "explanation": "Spitamen Makedoniya qo‘shinlariga qarshi So‘g‘diyona qarshiligini boshqargan. Politimet daryosining hozirgi nomi nima? — Zarafshon.",
+   "type": "choice",
+   "topic": "6-sinf · Aleksandr yurishlari",
+   "label": "21",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Maroqanda atrofidagi qarshilik va Politimet bo‘yidagi jang bilan bog‘liq sarkardani aniqlang."
+     ],
+     [
+      "2",
+      "Politimet daryosining hozirgi nomi nima?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Bevosita Ulug‘bekning Samarqand ilmiy muhitida faoliyat yuritgan olimlarni ajrating.",
+   "answer": 3,
+   "options": [
+    "1, 2, 4",
+    "1, 3, 5",
+    "3, 4, 6",
+    "2, 5, 6"
+   ],
+   "explanation": "Koshiy, Qozizoda va Ali Qushchi XV asr Samarqand astronomiyasi bilan bog‘liq.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Ahmad Farg‘oniy"
+     ],
+     [
+      "2",
+      "G‘iyosiddin Jamshid Koshiy"
+     ],
+     [
+      "3",
+      "Nasiriddin Tusiy"
+     ],
+     [
+      "4",
+      "Abu Rayhon Beruniy"
+     ],
+     [
+      "5",
+      "Ali Qushchi"
+     ],
+     [
+      "6",
+      "Qozizoda Rumiy"
+     ]
+    ]
+   },
+   "topic": "8-sinf · Ilmiy maktab",
+   "label": "22",
+   "points": 2.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Shimoliy urushda Daniya ustidan g‘alaba · 1709",
+    "Shimoliy urushda Shvetsiya ustidan g‘alaba · 1721",
+    "Shimoliy urushda Shvetsiya ustidan g‘alaba · 1709",
+    "Shimoliy urushda Daniya ustidan g‘alaba · 1721"
+   ],
+   "explanation": "1721-yil Nishtadt sulhidan keyin Rossiya imperiya deb e’lon qilindi. Ushbu urushni tugatgan bitim qachon tuzilgan? — 1721.",
+   "type": "choice",
+   "topic": "9-sinf · Rossiya",
+   "label": "23",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Pyotr I ning imperator unvonini olishi qaysi xalqaro muvaffaqiyat bilan bog‘liq?"
+     ],
+     [
+      "2",
+      "Ushbu urushni tugatgan bitim qachon tuzilgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Kufa · 750",
+    "Bag‘dod · 750",
+    "Kufa · 762",
+    "Bag‘dod · 762"
+   ],
+   "explanation": "Mansur 762-yilda Dajla bo‘yida Bag‘dodga asos soldi. Bu markazga qaysi yilda asos solingan? — 762.",
+   "type": "choice",
+   "topic": "7-sinf · Xalifalik",
+   "label": "24",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Abbosiylar Umaviylar o‘rniga kelganidan so‘ng Mansur bunyod ettirgan yangi markazni toping."
+     ],
+     [
+      "2",
+      "Bu markazga qaysi yilda asos solingan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Qo‘qon · III",
+    "Qo‘qon · IV",
+    "Toshkent · III",
+    "Toshkent · IV"
+   ],
+   "explanation": "Turkiston muxtoriyati Qo‘qondagi IV favqulodda qurultoyda e’lon qilingan. Muxtoriyatni e’lon qilgan qurultoy nechanchi o‘lka musulmonlari qurultoyi edi? — IV.",
+   "type": "choice",
+   "topic": "10-sinf · Siyosiy harakatlar",
+   "label": "25",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "1917-yil noyabrida o‘lka musulmonlarining favqulodda qurultoyi muxtoriyat e’lon qilgan shahar qaysi?"
+     ],
+     [
+      "2",
+      "Muxtoriyatni e’lon qilgan qurultoy nechanchi o‘lka musulmonlari qurultoyi edi?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Voqealarni eng avvalgisidan boshlab xronologik tartibda joylashtiring.",
+   "answer": 3,
+   "options": [
+    "3 → 2 → 4 → 1 → 5 → 6",
+    "2 → 3 → 4 → 1 → 6 → 5",
+    "3 → 2 → 1 → 4 → 6 → 5",
+    "2 → 3 → 1 → 4 → 5 → 6"
+   ],
+   "explanation": "1945 — BMT tashkil topishi. 1949 — NATO tuzilishi. 1955 — Varshava shartnomasi imzolanishi. 1961 — Berlin devori qurilishi. 1962 — Karib inqirozi. 1989 — Berlin devorining ochilishi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Voqea"
+    ],
+    "rows": [
+     [
+      "1",
+      "Varshava shartnomasi imzolanishi"
+     ],
+     [
+      "2",
+      "BMT tashkil topishi"
+     ],
+     [
+      "3",
+      "NATO tuzilishi"
+     ],
+     [
+      "4",
+      "Berlin devori qurilishi"
+     ],
+     [
+      "5",
+      "Karib inqirozi"
+     ],
+     [
+      "6",
+      "Berlin devorining ochilishi"
+     ]
+    ]
+   },
+   "topic": "XX asr · Jahon siyosati",
+   "label": "26",
+   "points": 2.2
+  },
+  {
+   "prompt": "Siyosatni tegishli rahbar bilan moslang.",
+   "answer": 2,
+   "options": [
+    "1–c · 2–f · 3–a · 4–d",
+    "1–c · 2–f · 3–d · 4–a",
+    "1–f · 2–c · 3–a · 4–d",
+    "1–f · 2–c · 3–d · 4–a"
+   ],
+   "explanation": "Yangi kurs — Franklin Ruzvelt; Yangi iqtisodiy siyosatga o‘tish — Vladimir Lenin; Qayta qurish — Mixail Gorbachyov; Britaniyada keng davlat korxonalarini xususiylashtirish, 1980-yillar — Margaret Tetcher.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Yangi kurs",
+      "a) Mixail Gorbachyov"
+     ],
+     [
+      "2. Yangi iqtisodiy siyosatga o‘tish",
+      "b) Uinston Cherchill"
+     ],
+     [
+      "3. Qayta qurish",
+      "c) Vladimir Lenin"
+     ],
+     [
+      "4. Britaniyada keng davlat korxonalarini xususiylashtirish, 1980-yillar",
+      "d) Margaret Tetcher"
+     ],
+     [
+      "",
+      "e) Garri Trumen"
+     ],
+     [
+      "",
+      "f) Franklin Ruzvelt"
+     ]
+    ]
+   },
+   "topic": "10–11-sinf · Islohotlar",
+   "label": "27",
+   "points": 2.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 0,
+   "options": [
+    "Kastiliya qiroli Genrix III · 1404",
+    "Fransiya qiroli Karl VI · 1404",
+    "Fransiya qiroli Karl VI · 1403",
+    "Kastiliya qiroli Genrix III · 1403"
+   ],
+   "explanation": "Klavixo Kastiliya elchisi bo‘lib, 1404-yilda Samarqandga kelgan. Elchi Samarqandga yetib kelgan yilni ko‘rsating. — 1404.",
+   "type": "choice",
+   "topic": "8-sinf · Diplomatiya",
+   "label": "28",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Klavixo Samarqandga qaysi hukmdor topshirig‘i bilan yuborilgan?"
+     ],
+     [
+      "2",
+      "Elchi Samarqandga yetib kelgan yilni ko‘rsating."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 2,
+   "options": [
+    "Qutadg‘u bilig · fors",
+    "Devonu lug‘otit turk · fors",
+    "Devonu lug‘otit turk · arab",
+    "Qutadg‘u bilig · arab"
+   ],
+   "explanation": "Mahmud Koshg‘ariy til materiallarini geografik va etnografik ma’lumotlar bilan boyitgan. Asar qaysi tilda izohlangan lug‘at sifatida tuzilgan? — arab.",
+   "type": "choice",
+   "topic": "7-sinf · Manbashunoslik",
+   "label": "29",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "XI asr turkiy lahjalari, maqollari va dunyo xaritasi birga uchraydigan manbani toping."
+     ],
+     [
+      "2",
+      "Asar qaysi tilda izohlangan lug‘at sifatida tuzilgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Asarni muallifiga bog‘lang.",
+   "answer": 3,
+   "options": [
+    "1–f · 2–c · 3–a · 4–e",
+    "1–f · 2–c · 3–e · 4–a",
+    "1–c · 2–f · 3–a · 4–e",
+    "1–c · 2–f · 3–e · 4–a"
+   ],
+   "explanation": "Boburnoma — Zahiriddin Muhammad Bobur; Muhokamat ul-lug‘atayn — Alisher Navoiy; Turkiy guliston yoxud axloq — Abdulla Avloniy; O‘tkan kunlar — Abdulla Qodiriy.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Boburnoma",
+      "a) Abdulla Qodiriy"
+     ],
+     [
+      "2. Muhokamat ul-lug‘atayn",
+      "b) Cho‘lpon"
+     ],
+     [
+      "3. Turkiy guliston yoxud axloq",
+      "c) Zahiriddin Muhammad Bobur"
+     ],
+     [
+      "4. O‘tkan kunlar",
+      "d) Behbudiy"
+     ],
+     [
+      "",
+      "e) Abdulla Avloniy"
+     ],
+     [
+      "",
+      "f) Alisher Navoiy"
+     ]
+    ]
+   },
+   "topic": "8–10-sinf · Adabiyot",
+   "label": "30",
+   "points": 2.2
+  },
+  {
+   "prompt": "Mutafakkir va asarlarni moslang.",
+   "answer": 1,
+   "options": [
+    "1–c · 2–e · 3–b · 4–d",
+    "1–e · 2–c · 3–b · 4–d",
+    "1–e · 2–c · 3–d · 4–b",
+    "1–c · 2–e · 3–d · 4–b"
+   ],
+   "explanation": "Monteske — Qonunlar ruhi; Russo — Ijtimoiy shartnoma; Adam Smit — Xalqlar boyligi; Daniel Defo — Robinzon Kruzo.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Monteske",
+      "a) Gulliverning sayohatlari"
+     ],
+     [
+      "2. Russo",
+      "b) Xalqlar boyligi"
+     ],
+     [
+      "3. Adam Smit",
+      "c) Ijtimoiy shartnoma"
+     ],
+     [
+      "4. Daniel Defo",
+      "d) Robinzon Kruzo"
+     ],
+     [
+      "",
+      "e) Qonunlar ruhi"
+     ],
+     [
+      "",
+      "f) Utopiya"
+     ]
+    ]
+   },
+   "topic": "9-sinf · Ma’rifat",
+   "label": "31",
+   "points": 2.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Bosvort jangi · 51 yil",
+    "Anqara jangi · 51 yil",
+    "Bosvort jangi · 49 yil",
+    "Anqara jangi · 49 yil"
+   ],
+   "explanation": "1337–1453-yillar oralig‘iga 1402-yildagi Anqara jangi kiradi. Yuz yillik urush yakunlangan yil bilan Amir Temur Boyazidni yenggan yil orasidagi farq qancha? — 51 yil.",
+   "type": "choice",
+   "topic": "8-sinf · Davrlashtirish",
+   "label": "32",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Qaysi hodisa Yuz yillik urush davom etayotgan davrga to‘g‘ri keladi?"
+     ],
+     [
+      "2",
+      "Yuz yillik urush yakunlangan yil bilan Amir Temur Boyazidni yenggan yil orasidagi farq qancha?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Zirabuloq jangidan so‘ng imzolangan sulh yilini belgilang.",
+   "explanation": "Samarqand bosib olingan 1868-yilda sulh tuzildi.",
+   "topic": "9–10-sinf · Markaziy Osiyo",
+   "context": "33–35. Har bir savol uchun umumiy A–F variantlaridan mosini tanlang.",
+   "options": [
+    "1881-yil",
+    "1876-yil",
+    "1867-yil",
+    "1868-yil",
+    "1865-yil",
+    "1873-yil"
+   ],
+   "answer": 3,
+   "label": "33",
+   "type": "matching",
+   "points": 2.2
+  },
+  {
+   "prompt": "Muhammad Rahimxon II Kaufman bilan Amudaryo bo‘yicha bitim imzolagan yilni belgilang.",
+   "explanation": "Xiva xoni 1873-yilda bitimni imzoladi.",
+   "topic": "9–10-sinf · Markaziy Osiyo",
+   "context": "33–35. Har bir savol uchun umumiy A–F variantlaridan mosini tanlang.",
+   "options": [
+    "1881-yil",
+    "1876-yil",
+    "1867-yil",
+    "1868-yil",
+    "1865-yil",
+    "1873-yil"
+   ],
+   "answer": 5,
+   "label": "34",
+   "type": "matching",
+   "points": 2.2
+  },
+  {
+   "prompt": "Farg‘ona viloyati bevosita general-gubernatorlik tarkibiga kirgan yilni toping.",
+   "explanation": "1876-yilda Farg‘ona viloyati tuzildi.",
+   "topic": "9–10-sinf · Markaziy Osiyo",
+   "context": "33–35. Har bir savol uchun umumiy A–F variantlaridan mosini tanlang.",
+   "options": [
+    "1881-yil",
+    "1876-yil",
+    "1867-yil",
+    "1868-yil",
+    "1865-yil",
+    "1873-yil"
+   ],
+   "answer": 1,
+   "label": "35",
+   "type": "matching",
+   "points": 2.2
+  },
+  {
+   "topic": "6-sinf · Kushonlar",
+   "context": "Xolchayon, Zartepa va Ayritom yodgorliklarini bitta siyosiy tarix doirasida tahlil qiling.",
+   "prompt": "Ular tegishli bo‘lgan, yuechji mulklaridan yuksalgan saltanatni yozing.",
+   "answer": "Kushon",
+   "aliases": [
+    "Kushonlar",
+    "Kushon podsholigi",
+    "Kushon davlati"
+   ],
+   "type": "open",
+   "explanation": "Kanishka hukmronligi davrida Kushonlar Rim va Xitoy bilan ham savdo qilgan.",
+   "label": "36a",
+   "points": 1.1
+  },
+  {
+   "topic": "6-sinf · Kushonlar",
+   "context": "Xolchayon, Zartepa va Ayritom yodgorliklarini bitta siyosiy tarix doirasida tahlil qiling.",
+   "prompt": "Poytaxti Purushapura bo‘lgan, to‘rtinchi buddaviylar kengashiga homiylik qilgan hukmdorni yozing.",
+   "answer": "Kanishka",
+   "aliases": [
+    "Kanishka I"
+   ],
+   "type": "open",
+   "explanation": "Kanishka hukmronligi davrida Kushonlar Rim va Xitoy bilan ham savdo qilgan.",
+   "label": "36b",
+   "points": 1.1
+  },
+  {
+   "topic": "7-sinf · Xorazm",
+   "context": "Xorazmda Ma’muniylar saroyida shakllangan ilmiy muhitni eslang.",
+   "prompt": "Katdan keyingi poytaxt va ilmiy markaz qaysi shahar bo‘lgan?",
+   "answer": "Gurganj",
+   "aliases": [
+    "Ko‘hna Urganch",
+    "Urganch"
+   ],
+   "type": "open",
+   "explanation": "Gurganjdagi olimlarning bir qismi Mahmud istilosidan so‘ng G‘aznaga olib ketildi.",
+   "label": "37a",
+   "points": 1.5
+  },
+  {
+   "topic": "7-sinf · Xorazm",
+   "context": "Xorazmda Ma’muniylar saroyida shakllangan ilmiy muhitni eslang.",
+   "prompt": "Ma’mun ibn Ma’mun o‘limidan so‘ng Beruniyni o‘z saroyiga olib ketgan hukmdor kim?",
+   "answer": "Mahmud G‘aznaviy",
+   "aliases": [
+    "Sulton Mahmud G‘aznaviy",
+    "Mahmud G‘aznaviy sulton"
+   ],
+   "type": "open",
+   "explanation": "Gurganjdagi olimlarning bir qismi Mahmud istilosidan so‘ng G‘aznaga olib ketildi.",
+   "label": "37b",
+   "points": 1.7
+  },
+  {
+   "topic": "8-sinf · Fransiya",
+   "context": "Yuz yillik urushning so‘nggi bosqichida Fransiya taxti uchun kurash kuchaydi.",
+   "prompt": "Karl VII ning Reymsda toj kiyishiga yo‘l ochgan harakatning mashhur yetakchisi kim?",
+   "answer": "Janna d’Ark",
+   "aliases": [
+    "Janna Dark",
+    "Janna d Ark"
+   ],
+   "type": "open",
+   "explanation": "Orlean ozod etilishi Janna d’Ark faoliyati bilan bog‘liq.",
+   "label": "38a",
+   "points": 1.5
+  },
+  {
+   "topic": "8-sinf · Fransiya",
+   "context": "Yuz yillik urushning so‘nggi bosqichida Fransiya taxti uchun kurash kuchaydi.",
+   "prompt": "Uning laqabiga kirgan, Luara bo‘yida qamaldan chiqarilgan shahar nomini yozing.",
+   "answer": "Orlean",
+   "aliases": [
+    "Orleán"
+   ],
+   "type": "open",
+   "explanation": "Orlean ozod etilishi Janna d’Ark faoliyati bilan bog‘liq.",
+   "label": "38b",
+   "points": 1.7
+  },
+  {
+   "topic": "9-sinf · Fransiya",
+   "context": "Napoleonning Elbadan qaytishi bilan boshlangan davrni eslang.",
+   "prompt": "Vellington va Blyuxer qo‘shinlari Napoleonni yenggan jang qanday nomlanadi?",
+   "answer": "Vaterloo",
+   "aliases": [
+    "Vaterlo",
+    "Vaterloo jangi"
+   ],
+   "type": "open",
+   "explanation": "1815-yil Vaterloodan so‘ng Napoleon Muqaddas Yelena oroliga jo‘natildi.",
+   "label": "39a",
+   "points": 1.5
+  },
+  {
+   "topic": "9-sinf · Fransiya",
+   "context": "Napoleonning Elbadan qaytishi bilan boshlangan davrni eslang.",
+   "prompt": "Ikkinchi bor taxtdan voz kechgach, u qaysi Atlantika oroliga yuborildi?",
+   "answer": "Muqaddas Yelena",
+   "aliases": [
+    "Avliyo Yelena",
+    "Muqaddas Yelena oroli",
+    "Muqaddas Elena"
+   ],
+   "type": "open",
+   "explanation": "1815-yil Vaterloodan so‘ng Napoleon Muqaddas Yelena oroliga jo‘natildi.",
+   "label": "39b",
+   "points": 1.7
+  },
+  {
+   "topic": "9-sinf · Buxoro",
+   "context": "Buxoroda Pirmuhammadxon II va Boqi Muhammad o‘rtasidagi kurash hukmron uy almashuvi bilan tugadi.",
+   "prompt": "Yakunlangan sulola hukmronligini nomlang.",
+   "answer": "Shayboniylar",
+   "aliases": [
+    "Shayboniy"
+   ],
+   "type": "open",
+   "explanation": "Shayboniylardan so‘ng Joniylar nomi bilan ham ma’lum Ashtarxoniylar hukmronlik qildi.",
+   "label": "40a",
+   "points": 1.1
+  },
+  {
+   "topic": "9-sinf · Buxoro",
+   "context": "Buxoroda Pirmuhammadxon II va Boqi Muhammad o‘rtasidagi kurash hukmron uy almashuvi bilan tugadi.",
+   "prompt": "Astraxan bilan bog‘liq yangi sulolani yozing.",
+   "answer": "Ashtarxoniylar",
+   "aliases": [
+    "Joniylar"
+   ],
+   "type": "open",
+   "explanation": "Shayboniylardan so‘ng Joniylar nomi bilan ham ma’lum Ashtarxoniylar hukmronlik qildi.",
+   "label": "40b",
+   "points": 1.1
+  },
+  {
+   "topic": "10-sinf · Milliy harakat",
+   "context": "“Milliy laylatulqadrimiz” iborasi Turkistondagi muayyan siyosiy voqeaga berilgan bahodir.",
+   "prompt": "Ushbu bahoni bildirgan, “Munozara” asarini yozgan jadidni aniqlang.",
+   "answer": "Fitrat",
+   "aliases": [
+    "Abdurauf Fitrat"
+   ],
+   "type": "open",
+   "explanation": "Fitrat 1917-yil noyabr voqeasini shunday ifodalagan. Turkiston muxtoriyati 1918-yil fevralda tugatildi.",
+   "label": "41a",
+   "points": 1.1
+  },
+  {
+   "topic": "10-sinf · Milliy harakat",
+   "context": "“Milliy laylatulqadrimiz” iborasi Turkistondagi muayyan siyosiy voqeaga berilgan bahodir.",
+   "prompt": "U olqishlagan muxtoriyatning kuch bilan tugatilish yilini yozing.",
+   "answer": "1918",
+   "aliases": [],
+   "type": "open",
+   "explanation": "Fitrat 1917-yil noyabr voqeasini shunday ifodalagan. Turkiston muxtoriyati 1918-yil fevralda tugatildi.",
+   "label": "41b",
+   "points": 1.1
+  },
+  {
+   "topic": "9-sinf · Italiya",
+   "context": "Italiya birlashuvi yakunida ikki urush bergan imkoniyatdan foydalandi.",
+   "prompt": "Avstriya va Prussiya urushi natijasida qo‘shilgan hududning markazi qaysi shahar edi?",
+   "answer": "Venetsiya",
+   "aliases": [
+    "Venesiya"
+   ],
+   "type": "open",
+   "explanation": "Venetsiya 1866-yilda, Rim 1870-yilda qo‘shildi.",
+   "label": "42a",
+   "points": 1.1
+  },
+  {
+   "topic": "9-sinf · Italiya",
+   "context": "Italiya birlashuvi yakunida ikki urush bergan imkoniyatdan foydalandi.",
+   "prompt": "Fransuz garnizoni chiqib ketganidan so‘ng egallangan shaharni yozing.",
+   "answer": "Rim",
+   "aliases": [],
+   "type": "open",
+   "explanation": "Venetsiya 1866-yilda, Rim 1870-yilda qo‘shildi.",
+   "label": "42b",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Xalqaro aloqalar",
+   "context": "O‘zbekistonning BMTdagi ilk diplomatik qadamlarini eslang.",
+   "prompt": "Davlat gerbi haqidagi qonun qabul qilinishidan to‘rt oy avval O‘zbekiston BMTga qaysi oyda kirgan?",
+   "answer": "mart",
+   "aliases": [
+    "3",
+    "03",
+    "2-mart",
+    "1992-yil 2-mart"
+   ],
+   "type": "open",
+   "explanation": "2-mart 1992-yil a’zolik sanasi, 1993-yilda 48-sessiyada nutq so‘zlangan.",
+   "label": "43a",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Xalqaro aloqalar",
+   "context": "O‘zbekistonning BMTdagi ilk diplomatik qadamlarini eslang.",
+   "prompt": "O‘zbekiston birinchi prezidentining BMT Bosh Assambleyasidagi ilk nutqi nechanchi sessiyada bo‘lgan?",
+   "answer": "48",
+   "aliases": [
+    "48-sessiya",
+    "48-sessiyasida",
+    "48-sessiya",
+    "48-chi",
+    "XLVIII"
+   ],
+   "type": "open",
+   "explanation": "2-mart 1992-yil a’zolik sanasi, 1993-yilda 48-sessiyada nutq so‘zlangan.",
+   "label": "43b",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Rossiya",
+   "context": "SSSR parchalanishi va Rossiyadagi konstitutsiyaviy inqiroz oralig‘iga e’tibor bering.",
+   "prompt": "Belovej bitimida Rossiya tomonidan qatnashgan birinchi prezident familiyasini yozing.",
+   "answer": "Yelsin",
+   "aliases": [
+    "Boris Yelsin",
+    "Eltsin",
+    "Yeltsin"
+   ],
+   "type": "open",
+   "explanation": "Boris Yelsin prezidentligi davrida 1993-yilgi Konstitutsiya qabul qilingan.",
+   "label": "44a",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Rossiya",
+   "context": "SSSR parchalanishi va Rossiyadagi konstitutsiyaviy inqiroz oralig‘iga e’tibor bering.",
+   "prompt": "Parlament bilan oktabr mojarosidan so‘ng yangi Konstitutsiya qabul qilingan yilni yozing.",
+   "answer": "1993",
+   "aliases": [],
+   "type": "open",
+   "explanation": "Boris Yelsin prezidentligi davrida 1993-yilgi Konstitutsiya qabul qilingan.",
+   "label": "44b",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Davlat ramzlari",
+   "context": "Konstitutsiya qabul qilinganidan ikki kun o‘tib qonun bilan tasdiqlangan ramzni eslang.",
+   "prompt": "Uning adabiy matni muallifi kim?",
+   "answer": "Abdulla Oripov",
+   "aliases": [
+    "Oripov"
+   ],
+   "type": "open",
+   "explanation": "10-dekabrda tasdiqlangan madhiyaning she’ri Oripovga, musiqasi Burhonovga tegishli.",
+   "label": "45a",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Davlat ramzlari",
+   "context": "Konstitutsiya qabul qilinganidan ikki kun o‘tib qonun bilan tasdiqlangan ramzni eslang.",
+   "prompt": "Shu ramzning musiqasini yaratgan bastakor kim?",
+   "answer": "Mutal Burhonov",
+   "aliases": [
+    "Mutal Burxonov",
+    "Burhonov"
+   ],
+   "type": "open",
+   "explanation": "10-dekabrda tasdiqlangan madhiyaning she’ri Oripovga, musiqasi Burhonovga tegishli.",
+   "label": "45b",
+   "points": 1.1
+  }
+ ],
+ [
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Dajla va Frot oralig‘i · Uruk",
+    "Xuanxe va Yanszi oralig‘i · Ur",
+    "Xuanxe va Yanszi oralig‘i · Uruk",
+    "Dajla va Frot oralig‘i · Ur"
+   ],
+   "explanation": "Shumer shaharlari Mesopotamiyada paydo bo‘lgan. Ularda yozuv uchun loy taxtachalardan foydalanilgan. Janubiy Mesopotamiyadagi Ur-Nammu qurdirgan mashhur zikkurat qaysi shaharda joylashgan? — Ur.",
+   "type": "choice",
+   "topic": "6-sinf · Qadimgi Sharq",
+   "label": "1",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Mixxat yozuvli loy taxtacha va zikkurat qoldig‘i birgalikda topilgan manzil qaysi hududga ko‘proq xos?"
+     ],
+     [
+      "2",
+      "Janubiy Mesopotamiyadagi Ur-Nammu qurdirgan mashhur zikkurat qaysi shaharda joylashgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Ichki bojlarni mahalliy feodallar ixtiyoriga berish · Filipp IV",
+    "Ichki bojlar va yo‘l to‘lovlarini qisqartirish · Filipp IV",
+    "Ichki bojlar va yo‘l to‘lovlarini qisqartirish · Filipp II",
+    "Ichki bojlarni mahalliy feodallar ixtiyoriga berish · Filipp II"
+   ],
+   "explanation": "Yagona hokimiyat savdo yo‘lidagi mahalliy to‘siqlarni kamaytirishi mumkin edi. Fransiyada 1302-yilda tabaqa vakillarini kim chaqirgan? — Filipp IV.",
+   "type": "choice",
+   "topic": "8-sinf · Yevropa",
+   "label": "2",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Markazlashuvdan manfaatdor shaharlar qirolni qo‘llashining eng bevosita iqtisodiy sababini belgilang."
+     ],
+     [
+      "2",
+      "Fransiyada 1302-yilda tabaqa vakillarini kim chaqirgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Kadivar · chokar",
+    "Kadivar · sarhang",
+    "Kashovarz · sarhang",
+    "Kashovarz · chokar"
+   ],
+   "explanation": "Kashovarz jamoa tarkibidagi erkin ziroatchi edi. Chokar qurolli qo‘riqchi bo‘lib xizmat qilgan.",
+   "type": "choice",
+   "topic": "7-sinf · Turon",
+   "label": "3",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Suv va yerga umumiy egalik qilgan erkin ziroatchini qaram ziroatchidan ajrating."
+     ],
+     [
+      "2",
+      "Dastlabki o‘rta asrlarda dehqonning qurolli qo‘riqchisi qanday atalgan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "XIII asr voqealarini eng avvalgisidan boshlab tartiblang.",
+   "answer": 0,
+   "options": [
+    "4 → 6 → 1 → 3 → 2 → 5",
+    "6 → 4 → 3 → 1 → 2 → 5",
+    "6 → 4 → 1 → 3 → 5 → 2",
+    "4 → 6 → 3 → 1 → 5 → 2"
+   ],
+   "explanation": "1206 — Temuchinning Chingizxon deb e’lon qilinishi. 1218 — O‘tror karvoni mojarosi. 1220 — Mo‘g‘ullar Buxoroni egallashi. 1221 — Parvon jangi. 1227 — Chingizxon vafoti. 1258 — Hulokuning Bag‘dodni egallashi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Voqea"
+    ],
+    "rows": [
+     [
+      "1",
+      "Mo‘g‘ullar Buxoroni egallashi"
+     ],
+     [
+      "2",
+      "Chingizxon vafoti"
+     ],
+     [
+      "3",
+      "Parvon jangi"
+     ],
+     [
+      "4",
+      "Temuchinning Chingizxon deb e’lon qilinishi"
+     ],
+     [
+      "5",
+      "Hulokuning Bag‘dodni egallashi"
+     ],
+     [
+      "6",
+      "O‘tror karvoni mojarosi"
+     ]
+    ]
+   },
+   "topic": "Jahon va O‘zbekiston · Bosqinlar",
+   "label": "4",
+   "points": 3.2
+  },
+  {
+   "prompt": "Lavozimlarni tarixiy vazifasi bilan bog‘lang.",
+   "answer": 2,
+   "options": [
+    "1–f · 2–b · 3–e · 4–a",
+    "1–b · 2–f · 3–e · 4–a",
+    "1–f · 2–b · 3–a · 4–e",
+    "1–b · 2–f · 3–a · 4–e"
+   ],
+   "explanation": "Satrap — Ahamoniylar viloyati boshlig‘i; Xalq tribuni — Rim plebeylari manfaatini himoya qiluvchi vakil; Shayxulislom — Yuqori diniy mansabdor; Muhtasib — Bozorda tartib va o‘lchovlarni tekshiruvchi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Satrap",
+      "a) Yuqori diniy mansabdor"
+     ],
+     [
+      "2. Xalq tribuni",
+      "b) Rim plebeylari manfaatini himoya qiluvchi vakil"
+     ],
+     [
+      "3. Shayxulislom",
+      "c) Qo‘lyozmani ko‘chiruvchi"
+     ],
+     [
+      "4. Muhtasib",
+      "d) Karvon yo‘lboshchisi"
+     ],
+     [
+      "",
+      "e) Bozorda tartib va o‘lchovlarni tekshiruvchi"
+     ],
+     [
+      "",
+      "f) Ahamoniylar viloyati boshlig‘i"
+     ]
+    ]
+   },
+   "topic": "6–8-sinf · Davlat idoralari",
+   "label": "5",
+   "points": 3.2
+  },
+  {
+   "prompt": "Tushunchalarni mazmuniga ko‘ra farqlang.",
+   "answer": 3,
+   "options": [
+    "1–a · 2–e · 3–c · 4–d",
+    "1–a · 2–e · 3–d · 4–c",
+    "1–e · 2–a · 3–d · 4–c",
+    "1–e · 2–a · 3–c · 4–d"
+   ],
+   "explanation": "Anneksiya — Hududni zo‘rlik bilan qo‘shib olish; Kontributsiya — Mag‘lub davlatdan g‘olib undiradigan to‘lov; Ultimatum — Belgilangan muddatda bajarilishi shart bo‘lgan qat’iy talab; Blokada — Tashqi aloqalarni to‘sib yakkalash.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Anneksiya",
+      "a) Mag‘lub davlatdan g‘olib undiradigan to‘lov"
+     ],
+     [
+      "2. Kontributsiya",
+      "b) Xalqaro nizoda vositachilik"
+     ],
+     [
+      "3. Ultimatum",
+      "c) Belgilangan muddatda bajarilishi shart bo‘lgan qat’iy talab"
+     ],
+     [
+      "4. Blokada",
+      "d) Tashqi aloqalarni to‘sib yakkalash"
+     ],
+     [
+      "",
+      "e) Hududni zo‘rlik bilan qo‘shib olish"
+     ],
+     [
+      "",
+      "f) Ikki tomonning teng huquqli savdo bitimi"
+     ]
+    ]
+   },
+   "topic": "9–10-sinf · Tashqi siyosat",
+   "label": "6",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 0,
+   "options": [
+    "Muhammad Xorazmiy · Ma’mun",
+    "Ahmad Farg‘oniy · Mansur",
+    "Ahmad Farg‘oniy · Ma’mun",
+    "Muhammad Xorazmiy · Mansur"
+   ],
+   "explanation": "Xorazmiyning al-jabr va hisobga doir asarlari matematika taraqqiyotiga xizmat qildi. “Bayt ul-hikma” ilmiy faoliyati bilan mashhur bo‘lgan xalifani aniqlang. — Ma’mun.",
+   "type": "choice",
+   "topic": "7-sinf · Islom madaniyati",
+   "label": "7",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Bag‘doddagi “Bayt ul-hikma”da ishlagan hamda hind hisobi va algebra bo‘yicha asarlar yaratgan allomani toping."
+     ],
+     [
+      "2",
+      "“Bayt ul-hikma” ilmiy faoliyati bilan mashhur bo‘lgan xalifani aniqlang."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Muhammad Alixon · 1810",
+    "Muhammad Alixon · 1822",
+    "Olimxon · 1822",
+    "Olimxon · 1810"
+   ],
+   "explanation": "Amiriy — Umarxon. Uning o‘rniga 1822-yilda o‘g‘li Muhammad Alixon taxtga chiqdi. Birinchi bandda tilga olingan shoir hukmdorning davri qaysi yili yakunlangan? — 1822.",
+   "type": "choice",
+   "topic": "9-sinf · Qo‘qon",
+   "label": "8",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Bir hukmdor adabiy davraga homiylik qilib, “Amiriy” taxallusi bilan she’r yozgan. Uning vorisi kim?"
+     ],
+     [
+      "2",
+      "Birinchi bandda tilga olingan shoir hukmdorning davri qaysi yili yakunlangan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Sun Yatsen · Min",
+    "Sun Yatsen · Sin (Qing)",
+    "Chan Kayshi · Sin (Qing)",
+    "Chan Kayshi · Min"
+   ],
+   "explanation": "Sinxay inqilobidan so‘ng 1912-yilda Sun Yatsen muvaqqat prezident bo‘lgan. Respublika e’lon qilinishidan oldingi hukmron sulola qaysi? — Sin (Qing).",
+   "type": "choice",
+   "topic": "10-sinf · Xitoy",
+   "label": "9",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "1911-yilgi inqilobdan keyin respublikaning muvaqqat prezidenti bo‘lib, so‘ng vakolatini Yuan Shikayga topshirgan arbob kim?"
+     ],
+     [
+      "2",
+      "Respublika e’lon qilinishidan oldingi hukmron sulola qaysi?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 0,
+   "options": [
+    "O‘zbekiston · 2002",
+    "Tojikiston · 2002",
+    "Tojikiston · 2001",
+    "O‘zbekiston · 2001"
+   ],
+   "explanation": "O‘zbekistonning qo‘shilishi bilan olti davlat 2001-yilda ShHTni tuzdi. Yangi tashkilotning Xartiyasi qaysi yili qabul qilingan? — 2002.",
+   "type": "choice",
+   "topic": "11-sinf · Markaziy Osiyo",
+   "label": "10",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "“Shanxay beshligi”ning dastlabki tarkibida bo‘lmay, 2001-yilda yangi tashkilotning ta’sischisi bo‘lgan davlatni toping."
+     ],
+     [
+      "2",
+      "Yangi tashkilotning Xartiyasi qaysi yili qabul qilingan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Shaharlarni ular joylashgan daryo bilan moslang.",
+   "answer": 0,
+   "options": [
+    "1–d · 2–c · 3–a · 4–f",
+    "1–c · 2–d · 3–f · 4–a",
+    "1–c · 2–d · 3–a · 4–f",
+    "1–d · 2–c · 3–f · 4–a"
+   ],
+   "explanation": "Rim — Tibr; Parij — Sena; London — Temza; Bag‘dod — Dajla.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Rim",
+      "a) Temza"
+     ],
+     [
+      "2. Parij",
+      "b) Frot"
+     ],
+     [
+      "3. London",
+      "c) Sena"
+     ],
+     [
+      "4. Bag‘dod",
+      "d) Tibr"
+     ],
+     [
+      "",
+      "e) Reyn"
+     ],
+     [
+      "",
+      "f) Dajla"
+     ]
+    ]
+   },
+   "topic": "6–9-sinf · Daryo va shaharlar",
+   "label": "11",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Ulug‘bekning Mo‘g‘uliston qarshi g‘alabali yurishi · 3 yil",
+    "Ulug‘bekning Mo‘g‘uliston qarshi g‘alabali yurishi · 2 yil",
+    "Abdullatifning Ulug‘bekka qarshi hal qiluvchi g‘alabasi · 3 yil",
+    "Abdullatifning Ulug‘bekka qarshi hal qiluvchi g‘alabasi · 2 yil"
+   ],
+   "explanation": "Shohrux 1447-yilda vafot etgan. Ulug‘bek va Abdullatif to‘qnashuvi 1449-yilda yakunlandi. Shohrux vafoti bilan Ulug‘bek vafoti orasidagi yil farqini aniqlang. — 2 yil.",
+   "type": "choice",
+   "topic": "8-sinf · Temuriylar",
+   "label": "12",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Quyidagi voqealardan qaysi biri Shohrux hayotligi davrida yuz bermagan?"
+     ],
+     [
+      "2",
+      "Shohrux vafoti bilan Ulug‘bek vafoti orasidagi yil farqini aniqlang."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Akbar davriga tegishli islohot va siyosatni belgilang.",
+   "answer": 2,
+   "options": [
+    "1, 2, 5",
+    "2, 4, 6",
+    "1, 3, 6",
+    "3, 4, 5"
+   ],
+   "explanation": "Akbar mahalliy zodagonlarni hokimiyatga jalb etib, diniy bag‘rikenglikni kuchaytirdi. Avrangzeb jizyani qayta tikladi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Jizyani bekor qilish"
+     ],
+     [
+      "2",
+      "Panipatning birinchi jangida Ibrohim Lo‘diyni yengish"
+     ],
+     [
+      "3",
+      "Rajputlarni davlat xizmatiga jalb etish"
+     ],
+     [
+      "4",
+      "Jizyani qayta tiklash"
+     ],
+     [
+      "5",
+      "Tojmahalni qurdirish"
+     ],
+     [
+      "6",
+      "Diniy bag‘rikenglik siyosati"
+     ]
+    ]
+   },
+   "topic": "9-sinf · Boburiylar",
+   "label": "13",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Davlat gerbi haqidagi qonun · 10-dekabr",
+    "Davlat madhiyasi haqidagi qonun · 10-dekabr",
+    "Davlat madhiyasi haqidagi qonun · 11-dekabr",
+    "Davlat gerbi haqidagi qonun · 11-dekabr"
+   ],
+   "explanation": "1992-yil 8-dekabrda Konstitutsiya, 10-dekabrda madhiya to‘g‘risidagi qonun qabul qilindi. Mazkur qonun qabul qilingan sanani aniqlang. — 10-dekabr.",
+   "type": "choice",
+   "topic": "11-sinf · O‘zbekiston",
+   "label": "14",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Konstitutsiya tasdiqlangach, oradan ikki kun o‘tib qaysi hujjat qabul qilingan?"
+     ],
+     [
+      "2",
+      "Mazkur qonun qabul qilingan sanani aniqlang."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "1993-yilda bo‘lgan voqealarni belgilang.",
+   "answer": 1,
+   "options": [
+    "3, 4, 5",
+    "1, 3, 6",
+    "1, 2, 5",
+    "2, 4, 6"
+   ],
+   "explanation": "1993-yilda O‘zbekiston UNESCOga a’zo bo‘ldi, BMT vakolatxonasi Toshkentda ish boshladi va Maastrixt shartnomasi kuchga kirdi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "O‘zbekiston UNESCOga kirdi"
+     ],
+     [
+      "2",
+      "ShHT Xartiyasi qabul qilindi"
+     ],
+     [
+      "3",
+      "Toshkentda BMT vakolatxonasi ish boshladi"
+     ],
+     [
+      "4",
+      "Germaniya birlashdi"
+     ],
+     [
+      "5",
+      "O‘zbekiston BMTga kirdi"
+     ],
+     [
+      "6",
+      "Maastrixt shartnomasi kuchga kirdi"
+     ]
+    ]
+   },
+   "topic": "11-sinf · Xalqaro munosabatlar",
+   "label": "15",
+   "points": 2.2
+  },
+  {
+   "prompt": "Voqealarni eng avvalgisidan boshlab xronologik tartibda joylashtiring.",
+   "answer": 2,
+   "options": [
+    "2 → 5 → 3 → 4 → 1 → 6",
+    "2 → 5 → 4 → 3 → 6 → 1",
+    "5 → 2 → 3 → 4 → 6 → 1",
+    "5 → 2 → 4 → 3 → 1 → 6"
+   ],
+   "explanation": "1402 — Anqara jangi. 1405 — Amir Temur vafoti. 1453 — Yuz yillik urush tugashi. 1492 — Granadaning qulashi. 1510 — Marv yaqinida Shayboniyxon halok bo‘lishi. 1526 — Panipatning birinchi jangi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Voqea"
+    ],
+    "rows": [
+     [
+      "1",
+      "Panipatning birinchi jangi"
+     ],
+     [
+      "2",
+      "Amir Temur vafoti"
+     ],
+     [
+      "3",
+      "Yuz yillik urush tugashi"
+     ],
+     [
+      "4",
+      "Granadaning qulashi"
+     ],
+     [
+      "5",
+      "Anqara jangi"
+     ],
+     [
+      "6",
+      "Marv yaqinida Shayboniyxon halok bo‘lishi"
+     ]
+    ]
+   },
+   "topic": "Markaziy Osiyo va jahon · XV–XVI asrlar",
+   "label": "16",
+   "points": 2.2
+  },
+  {
+   "prompt": "O‘rta dengizga chiqadigan, shimolida Alp tog‘lari, g‘arbida Fransiya, sharqiy sohilida Adriatika dengizi joylashgan davlatni toping. Unga oid qatorlarni belgilang.",
+   "answer": 1,
+   "options": [
+    "3, 5, 6",
+    "2, 3, 4",
+    "1, 2, 5",
+    "1, 4, 6"
+   ],
+   "explanation": "Bu Italiya. U 1882-yilgi ittifoq qatnashchisi, Adua jangida mag‘lub bo‘lgan va 1922-yilda fashistlar hokimiyatga kelgan davlatdir.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Bismark uning kansleri bo‘ldi"
+     ],
+     [
+      "2",
+      "Uchlar ittifoqi ta’sischisi bo‘ldi"
+     ],
+     [
+      "3",
+      "Rimga yurish natijasida hukumat almashdi"
+     ],
+     [
+      "4",
+      "Aduada mag‘lub bo‘ldi"
+     ],
+     [
+      "5",
+      "1910-yilda Koreyani anneksiya qildi"
+     ],
+     [
+      "6",
+      "1870-yilda Uchinchi respublika tuzildi"
+     ]
+    ]
+   },
+   "topic": "10-sinf · Tarixiy geografiya",
+   "label": "17",
+   "points": 2.2
+  },
+  {
+   "prompt": "Voqea va natija orasidagi bog‘lanish xato berilgan juftliklarni toping.",
+   "answer": 0,
+   "options": [
+    "1, 3, 6",
+    "2, 5, 6",
+    "3, 4, 5",
+    "1, 2, 4"
+   ],
+   "explanation": "Anqara jangi Konstantinopolning olinishini kechiktirdi. 1917-yil fevralida monarxiya tugadi. Nankin shartnomasi Xitoy portlarini ochishga majbur qildi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Anqara jangi — Konstantinopol darhol olindi"
+     ],
+     [
+      "2",
+      "Xiva yurishi — Gandimiyon shartnomasi tuzildi"
+     ],
+     [
+      "3",
+      "Nankin shartnomasi — Xitoy portlari xorijliklarga yopildi"
+     ],
+     [
+      "4",
+      "Bastiliya olinishi — inqilob Fransiya bo‘ylab yoyildi"
+     ],
+     [
+      "5",
+      "Ikkinchi jahon urushi yakuni — Germaniya okkupatsiya zonalariga ajratildi"
+     ],
+     [
+      "6",
+      "Rossiyadagi Fevral inqilobi — bolsheviklar yakka hokimiyatga keldi"
+     ]
+    ]
+   },
+   "topic": "O‘zbekiston va jahon · Sabablar",
+   "label": "18",
+   "points": 3.2
+  },
+  {
+   "prompt": "Aynan bir yilda yuz bergan voqealarni juftlang.",
+   "answer": 2,
+   "options": [
+    "1–c · 2–a · 3–b · 4–d",
+    "1–c · 2–a · 3–d · 4–b",
+    "1–a · 2–c · 3–b · 4–d",
+    "1–a · 2–c · 3–d · 4–b"
+   ],
+   "explanation": "Mos yillar ketma-ket 1867, 1917, 1991 va 1992. Turkiston general-gubernatorligi tashkil etildi — AQSH Alyaskani Rossiyadan sotib oldi; Turkiston muxtoriyati e’lon qilindi — AQSH Birinchi jahon urushiga kirdi; O‘zbekiston davlat mustaqilligi e’lon qilindi — SSSR rasman tugadi; O‘zbekiston Konstitutsiyasi qabul qilindi — Maastrixt shartnomasi imzolandi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Turkiston general-gubernatorligi tashkil etildi",
+      "a) AQSH Alyaskani Rossiyadan sotib oldi"
+     ],
+     [
+      "2. Turkiston muxtoriyati e’lon qilindi",
+      "b) SSSR rasman tugadi"
+     ],
+     [
+      "3. O‘zbekiston davlat mustaqilligi e’lon qilindi",
+      "c) AQSH Birinchi jahon urushiga kirdi"
+     ],
+     [
+      "4. O‘zbekiston Konstitutsiyasi qabul qilindi",
+      "d) Maastrixt shartnomasi imzolandi"
+     ]
+    ]
+   },
+   "topic": "O‘zbekiston va jahon · Sinxron tarix",
+   "label": "19",
+   "points": 3.2
+  },
+  {
+   "prompt": "Belgilarni Venn diagrammasiga joylang. I — faqat chap, II — faqat o‘ng, III — ikkalasiga ham xos.",
+   "answer": 2,
+   "options": [
+    "I–3, II–2, III–1, 4",
+    "I–1, II–4, III–2, 3",
+    "I–1, II–2, III–3, 4",
+    "I–3, II–4, III–1, 2"
+   ],
+   "explanation": "AQSH birinchi urushga 1917-yilda, ikkinchisiga 1941-yilda kirdi. 4-band ikkala tomonga ham tegishli.",
+   "type": "choice",
+   "venn": [
+    "Birinchi jahon urushi",
+    "Ikkinchi jahon urushi"
+   ],
+   "table": {
+    "headers": [
+     "№",
+     "Belgi"
+    ],
+    "rows": [
+     [
+      "1",
+      "Sarayevo voqeasi bevosita bahona bo‘ldi"
+     ],
+     [
+      "2",
+      "Germaniya Polshaga bostirib kirishi bilan boshlandi"
+     ],
+     [
+      "3",
+      "AQSH urush boshlangan yildan keyin jangga qo‘shildi"
+     ],
+     [
+      "4",
+      "Germaniya mag‘lubiyati bilan tugagan"
+     ]
+    ]
+   },
+   "topic": "10-sinf · Urushlar",
+   "label": "20",
+   "points": 3.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Zotli tuyalar uchun ehtiyoj · Ershi",
+    "Zotli otlarga talab · Bityan",
+    "Zotli tuyalar uchun ehtiyoj · Bityan",
+    "Zotli otlarga talab · Ershi"
+   ],
+   "explanation": "Davan otlari Xitoyda “samoviy otlar” sifatida qadrlangan. Davan poytaxtini toping. — Ershi.",
+   "type": "choice",
+   "topic": "6-sinf · Davan",
+   "label": "21",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Xitoy yilnomalarida Farg‘ona vodiysiga qiziqishning harbiy ahamiyatga ega bo‘lgan sababini toping."
+     ],
+     [
+      "2",
+      "Davan poytaxtini toping."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Faqat to‘rtinchi salib yurishiga xos belgilarni aniqlang.",
+   "answer": 0,
+   "options": [
+    "2, 3, 5",
+    "1, 3, 4",
+    "1, 5, 6",
+    "2, 4, 6"
+   ],
+   "explanation": "1202–1204-yilgi yurishda Venetsiya manfaatlari va Vizantiya taxti atrofidagi kurash muhim rol o‘ynadi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Ma’lumot"
+    ],
+    "rows": [
+     [
+      "1",
+      "Quddus qirolligining ilk bor tashkil topishi"
+     ],
+     [
+      "2",
+      "Konstantinopolning salibchilar tomonidan olinishi"
+     ],
+     [
+      "3",
+      "Lotin imperiyasining tashkil etilishi"
+     ],
+     [
+      "4",
+      "Urban II ning Klermondagi dastlabki da’vati"
+     ],
+     [
+      "5",
+      "Venetsiya bilan tashish xarajati yuzasidan tanglik"
+     ],
+     [
+      "6",
+      "Richard va Salohiddin sulhi"
+     ]
+    ]
+   },
+   "topic": "7-sinf · Salib yurishlari",
+   "label": "22",
+   "points": 2.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 2,
+   "options": [
+    "Qullarni ozod qilish to‘g‘risidagi dastlabki proklamatsiya · Avraam Linkoln",
+    "Gomstedlar to‘g‘risidagi qonun · Endryu Jonson",
+    "Gomstedlar to‘g‘risidagi qonun · Avraam Linkoln",
+    "Qullarni ozod qilish to‘g‘risidagi dastlabki proklamatsiya · Endryu Jonson"
+   ],
+   "explanation": "Gomsted qonuni g‘arbdagi yer maydonlariga joylashish va egalik qilish shartlarini belgiladi. Fuqarolar urushi davrida ushbu hujjatni imzolagan prezidentni toping. — Avraam Linkoln.",
+   "type": "choice",
+   "topic": "9-sinf · AQSH",
+   "label": "23",
+   "points": 2.2,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "1862-yilda qabul qilingan qaysi hujjat G‘arbdagi yerlarni o‘zlashtirishga bevosita xizmat qildi?"
+     ],
+     [
+      "2",
+      "Fuqarolar urushi davrida ushbu hujjatni imzolagan prezidentni toping."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Mas’udbek · Tarmashirin",
+    "Kebekxon · Kebekxon",
+    "Kebekxon · Tarmashirin",
+    "Mas’udbek · Kebekxon"
+   ],
+   "explanation": "Mas’udbekning pul islohoti XIII asrga, Kebekxon islohotlari XIV asrga mansub. XIV asrda Chig‘atoy ulusidagi yangi pul islohoti qaysi xon nomi bilan bog‘liq? — Kebekxon.",
+   "type": "choice",
+   "topic": "8-sinf · Chig‘atoy ulusi",
+   "label": "24",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "XIII asrda Movarounnahrda muomalasi bir xil kumush tangalar zarb qilinishiga kimning islohoti xizmat qildi?"
+     ],
+     [
+      "2",
+      "XIV asrda Chig‘atoy ulusidagi yangi pul islohoti qaysi xon nomi bilan bog‘liq?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "25-iyundagi mardikorlik farmoni · 19–45 yosh",
+    "25-iyundagi mardikorlik farmoni · 19–43 yosh",
+    "Harbiy xizmatga chaqirish tartibining joriy etilishi · 19–45 yosh",
+    "Harbiy xizmatga chaqirish tartibining joriy etilishi · 19–43 yosh"
+   ],
+   "explanation": "Uzoq muddatli iqtisodiy bosim sharoitida 25-iyun farmoni ommaviy chiqishlarga turtki bo‘ldi. Rossiya imperiyasi o‘lkadan safarbar qilmoqchi bo‘lgan kishilar yoshini toping. — 19–43 yosh.",
+   "type": "choice",
+   "topic": "10-sinf · O‘zbekiston",
+   "label": "25",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "1916-yilgi noroziliklarning bevosita sababini urush davridagi umumiy iqtisodiy omillardan ajrating."
+     ],
+     [
+      "2",
+      "Rossiya imperiyasi o‘lkadan safarbar qilmoqchi bo‘lgan kishilar yoshini toping."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Voqealarni eng avvalgisidan boshlab xronologik tartibda joylashtiring.",
+   "answer": 3,
+   "options": [
+    "3 → 4 → 1 → 6 → 2 → 5",
+    "3 → 4 → 6 → 1 → 5 → 2",
+    "4 → 3 → 6 → 1 → 2 → 5",
+    "4 → 3 → 1 → 6 → 5 → 2"
+   ],
+   "explanation": "1905 — Portsmut tinchlik shartnomasi. 1911 — Sinxay inqilobi boshlanishi. 1923 — Turkiya respublikasi e’lon qilinishi. 1947 — Hindiston va Pokiston mustaqillikka erishishi. 1949 — Xitoy Xalq Respublikasi tuzilishi. 1950 — Koreya urushi boshlanishi.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "№",
+     "Voqea"
+    ],
+    "rows": [
+     [
+      "1",
+      "Turkiya respublikasi e’lon qilinishi"
+     ],
+     [
+      "2",
+      "Koreya urushi boshlanishi"
+     ],
+     [
+      "3",
+      "Sinxay inqilobi boshlanishi"
+     ],
+     [
+      "4",
+      "Portsmut tinchlik shartnomasi"
+     ],
+     [
+      "5",
+      "Xitoy Xalq Respublikasi tuzilishi"
+     ],
+     [
+      "6",
+      "Hindiston va Pokiston mustaqillikka erishishi"
+     ]
+    ]
+   },
+   "topic": "XX asr · Osiyo",
+   "label": "26",
+   "points": 2.2
+  },
+  {
+   "prompt": "Arbobni faoliyatiga moslang.",
+   "answer": 2,
+   "options": [
+    "1–a · 2–f · 3–b · 4–e",
+    "1–a · 2–f · 3–e · 4–b",
+    "1–f · 2–a · 3–b · 4–e",
+    "1–f · 2–a · 3–e · 4–b"
+   ],
+   "explanation": "Mustafo Kamol — Turkiya Respublikasining birinchi prezidenti; Javoharlal Neru — Mustaqil Hindistonning ilk bosh vaziri; Nelson Mandela — JARda 1994-yilgi saylovdan so‘ng prezident; Den Syaopin — Xitoyda islohot va ochiqlik siyosati.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Mustafo Kamol",
+      "a) Mustaqil Hindistonning ilk bosh vaziri"
+     ],
+     [
+      "2. Javoharlal Neru",
+      "b) JARda 1994-yilgi saylovdan so‘ng prezident"
+     ],
+     [
+      "3. Nelson Mandela",
+      "c) Germaniya birlashuvi davridagi GFR kansleri"
+     ],
+     [
+      "4. Den Syaopin",
+      "d) Pokiston asoschisi"
+     ],
+     [
+      "",
+      "e) Xitoyda islohot va ochiqlik siyosati"
+     ],
+     [
+      "",
+      "f) Turkiya Respublikasining birinchi prezidenti"
+     ]
+    ]
+   },
+   "topic": "10–11-sinf · Siyosiy rahbarlar",
+   "label": "27",
+   "points": 2.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 2,
+   "options": [
+    "Amiriy · Munis",
+    "Feruz · Munis",
+    "Feruz · Ogahiy",
+    "Amiriy · Ogahiy"
+   ],
+   "explanation": "Feruz Xiva xoni, Amiriy esa Qo‘qon xoni Umarxon taxallusidir. Uning saroyida tarixnavislik va tarjima bilan shug‘ullangan, Munisning ishini davom ettirgan adib kim? — Ogahiy.",
+   "type": "choice",
+   "topic": "9-sinf · Xiva",
+   "label": "28",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Muhammad Rahimxon II ning adabiy taxallusini ko‘rsating."
+     ],
+     [
+      "2",
+      "Uning saroyida tarixnavislik va tarjima bilan shug‘ullangan, Munisning ishini davom ettirgan adib kim?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 1,
+   "options": [
+    "Shihobiddin Muhammad an-Nasaviy · 1220",
+    "Shihobiddin Muhammad an-Nasaviy · 1221",
+    "Alouddin Juvayniy · 1221",
+    "Alouddin Juvayniy · 1220"
+   ],
+   "explanation": "An-Nasaviy sultonning xizmatida bo‘lgan va uning hayotini tasvirlagan. Sultonning Sind bo‘yidagi jangi qaysi yili yuz bergan? — 1221.",
+   "type": "choice",
+   "topic": "8-sinf · Manbalar",
+   "label": "29",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Jaloliddin Manguberdi kotibi bo‘lgan, uning hayoti haqida maxsus asar yozgan muallif kim?"
+     ],
+     [
+      "2",
+      "Sultonning Sind bo‘yidagi jangi qaysi yili yuz bergan?"
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Asarlarni muallifiga moslang.",
+   "answer": 0,
+   "options": [
+    "1–d · 2–f · 3–e · 4–a",
+    "1–f · 2–d · 3–e · 4–a",
+    "1–d · 2–f · 3–a · 4–e",
+    "1–f · 2–d · 3–a · 4–e"
+   ],
+   "explanation": "Tib qonunlari — Ibn Sino; Hindiston — Beruniy; Ziji jadidi Ko‘ragoniy — Mirzo Ulug‘bek; Shajarayi tarokima — Abulg‘oziy.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Tib qonunlari",
+      "a) Abulg‘oziy"
+     ],
+     [
+      "2. Hindiston",
+      "b) Zamaxshariy"
+     ],
+     [
+      "3. Ziji jadidi Ko‘ragoniy",
+      "c) Ahmad Yassaviy"
+     ],
+     [
+      "4. Shajarayi tarokima",
+      "d) Ibn Sino"
+     ],
+     [
+      "",
+      "e) Mirzo Ulug‘bek"
+     ],
+     [
+      "",
+      "f) Beruniy"
+     ]
+    ]
+   },
+   "topic": "7–9-sinf · Ilm va adabiyot",
+   "label": "30",
+   "points": 2.2
+  },
+  {
+   "prompt": "Sayohatchi va tarixiy yo‘nalishni moslang.",
+   "answer": 0,
+   "options": [
+    "1–d · 2–f · 3–b · 4–a",
+    "1–d · 2–f · 3–a · 4–b",
+    "1–f · 2–d · 3–a · 4–b",
+    "1–f · 2–d · 3–b · 4–a"
+   ],
+   "explanation": "Marko Polo — Xubilay hukmronligi davridagi Xitoy; Klavixo — Temur saroyidagi Kastiliya elchiligi; Bartolomeu Diash — Afrikaning janubiy chekkasiga 1488-yilgi safar; Magellan — Dunyoni aylangan birinchi ekspeditsiyani boshlab berish.",
+   "type": "choice",
+   "table": {
+    "headers": [
+     "Birinchi guruh",
+     "Ikkinchi guruh"
+    ],
+    "rows": [
+     [
+      "1. Marko Polo",
+      "a) Dunyoni aylangan birinchi ekspeditsiyani boshlab berish"
+     ],
+     [
+      "2. Klavixo",
+      "b) Afrikaning janubiy chekkasiga 1488-yilgi safar"
+     ],
+     [
+      "3. Bartolomeu Diash",
+      "c) 1498-yil Kalikutga yetish"
+     ],
+     [
+      "4. Magellan",
+      "d) Xubilay hukmronligi davridagi Xitoy"
+     ],
+     [
+      "",
+      "e) 1492-yil Karib dengizi orollariga yetish"
+     ],
+     [
+      "",
+      "f) Temur saroyidagi Kastiliya elchiligi"
+     ]
+    ]
+   },
+   "topic": "8–9-sinf · Sayohatlar",
+   "label": "31",
+   "points": 2.2
+  },
+  {
+   "prompt": "Ikki savolning ham javobini tartib bilan ko‘rsatgan qatorni aniqlang.",
+   "answer": 3,
+   "options": [
+    "Berlin devorining ochilishi va Germaniyaning birlashishi · 9-noyabr 1990",
+    "Hindiston mustaqilligi va Koreya urushining boshlanishi · 9-noyabr 1990",
+    "Hindiston mustaqilligi va Koreya urushining boshlanishi · 3-oktabr 1990",
+    "Berlin devorining ochilishi va Germaniyaning birlashishi · 3-oktabr 1990"
+   ],
+   "explanation": "Berlin devori 1989-yil noyabrda ochilgan va Germaniya 1990-yil oktabrda birlashgan. Oraliq bir yildan kam. Germaniya birlashgan kunni aniqlang. — 3-oktabr 1990.",
+   "type": "choice",
+   "topic": "10–11-sinf · Davrlashtirish",
+   "label": "32",
+   "points": 1.3,
+   "table": {
+    "headers": [
+     "№",
+     "Topshiriq"
+    ],
+    "rows": [
+     [
+      "1",
+      "Qaysi ikki voqea orasidagi vaqt eng qisqa?"
+     ],
+     [
+      "2",
+      "Germaniya birlashgan kunni aniqlang."
+     ]
+    ]
+   }
+  },
+  {
+   "prompt": "Kastiliya elchisi Rui Gonsales 1404-yilda hukmdor qabulida bo‘lgan shaharni aniqlang.",
+   "explanation": "Temur saltanati markazi Samarqand edi.",
+   "topic": "7–9-sinf · Shaharlardagi voqealar",
+   "context": "33–35. Har bir savol uchun umumiy A–F variantlaridan mosini tanlang.",
+   "options": [
+    "Xiva",
+    "Qo‘qon",
+    "Buxoro",
+    "Toshkent",
+    "Samarqand",
+    "Hirot"
+   ],
+   "answer": 4,
+   "label": "33",
+   "type": "matching",
+   "points": 2.2
+  },
+  {
+   "prompt": "Ismoil Somoniy davrida butun davlat markaziga aylangan shaharni toping.",
+   "explanation": "Somoniylar maqbarasi Buxoroda joylashgan.",
+   "topic": "7–9-sinf · Shaharlardagi voqealar",
+   "context": "33–35. Har bir savol uchun umumiy A–F variantlaridan mosini tanlang.",
+   "options": [
+    "Xiva",
+    "Qo‘qon",
+    "Buxoro",
+    "Toshkent",
+    "Samarqand",
+    "Hirot"
+   ],
+   "answer": 2,
+   "label": "34",
+   "type": "matching",
+   "points": 2.2
+  },
+  {
+   "prompt": "Behzod miniatyura maktabi va Navoiy homiyligi birlashgan XV asr madaniyat markazini belgilang.",
+   "explanation": "Husayn Boyqaroning markazi Hirot bo‘lgan.",
+   "topic": "7–9-sinf · Shaharlardagi voqealar",
+   "context": "33–35. Har bir savol uchun umumiy A–F variantlaridan mosini tanlang.",
+   "options": [
+    "Xiva",
+    "Qo‘qon",
+    "Buxoro",
+    "Toshkent",
+    "Samarqand",
+    "Hirot"
+   ],
+   "answer": 5,
+   "label": "35",
+   "type": "matching",
+   "points": 2.2
+  },
+  {
+   "topic": "6-sinf · Makedoniya",
+   "context": "Makedoniyalik Aleksandrning Sharq yurishlari davomida Issdan keyin yana bir hal qiluvchi to‘qnashuv yuz berdi.",
+   "prompt": "Miloddan avvalgi 331-yilgi ushbu jangning nomini yozing.",
+   "answer": "Gavgamela",
+   "aliases": [
+    "Gavgemala",
+    "Gavgamela jangi",
+    "Gaugamela"
+   ],
+   "type": "open",
+   "explanation": "Gavgamelada Aleksandr Doro III qo‘shinini yengdi.",
+   "label": "36a",
+   "points": 1.1
+  },
+  {
+   "topic": "6-sinf · Makedoniya",
+   "context": "Makedoniyalik Aleksandrning Sharq yurishlari davomida Issdan keyin yana bir hal qiluvchi to‘qnashuv yuz berdi.",
+   "prompt": "Jangdan so‘ng sharqqa chekingan va keyinchalik Bess tomonidan o‘ldirilgan podshoni yozing.",
+   "answer": "Doro III",
+   "aliases": [
+    "Doro 3",
+    "Dariy III"
+   ],
+   "type": "open",
+   "explanation": "Gavgamelada Aleksandr Doro III qo‘shinini yengdi.",
+   "label": "36b",
+   "points": 1.1
+  },
+  {
+   "topic": "7-sinf · Franklar",
+   "context": "Karolinglar tarixida ikki avlod vakilining mavqeyini farqlang.",
+   "prompt": "Benefitsiy islohotini o‘tkazgan va Puatyeda g‘alaba qozongan mayordom kim?",
+   "answer": "Karl Martell",
+   "aliases": [
+    "Karl Martel"
+   ],
+   "type": "open",
+   "explanation": "Karl Martell Puatyeda g‘olib chiqdi. Uning nabirasi Buyuk Karl imperator bo‘ldi.",
+   "label": "37a",
+   "points": 1.5
+  },
+  {
+   "topic": "7-sinf · Franklar",
+   "context": "Karolinglar tarixida ikki avlod vakilining mavqeyini farqlang.",
+   "prompt": "Uning nevarasi, Rimda papa Lev III dan toj olgan hukmdor kim?",
+   "answer": "Buyuk Karl",
+   "aliases": [
+    "Karl Buyuk",
+    "Karl I",
+    "Karl Velikiy"
+   ],
+   "type": "open",
+   "explanation": "Karl Martell Puatyeda g‘olib chiqdi. Uning nabirasi Buyuk Karl imperator bo‘ldi.",
+   "label": "37b",
+   "points": 1.7
+  },
+  {
+   "topic": "8-sinf · Mo‘g‘ul istilosi",
+   "context": "Mo‘g‘ullar istilosi arafasi va bosqin davridagi ikki qarshilik markazini aniqlang.",
+   "prompt": "G‘oyirxon boshqargan, karvon mojarosi sodir bo‘lgan shaharni yozing.",
+   "answer": "O‘tror",
+   "aliases": [
+    "Utror"
+   ],
+   "type": "open",
+   "explanation": "O‘tror hokimi Inolchiq, Xo‘jand mudofaasi rahbari Temur Malik edi.",
+   "label": "38a",
+   "points": 1.5
+  },
+  {
+   "topic": "8-sinf · Mo‘g‘ul istilosi",
+   "context": "Mo‘g‘ullar istilosi arafasi va bosqin davridagi ikki qarshilik markazini aniqlang.",
+   "prompt": "Daryodagi orolga chekinib qarshilikni davom ettirgan Temur Malik qaysi shaharni himoya qilgan?",
+   "answer": "Xo‘jand",
+   "aliases": [
+    "Xujand"
+   ],
+   "type": "open",
+   "explanation": "O‘tror hokimi Inolchiq, Xo‘jand mudofaasi rahbari Temur Malik edi.",
+   "label": "38b",
+   "points": 1.7
+  },
+  {
+   "topic": "9-sinf · Reformatsiya",
+   "context": "Reformatsiyaning ikki markazi haqida savollar.",
+   "prompt": "Indulgensiya savdosiga qarshi Vittenbergda tezislar bilan chiqqan ilohiyotchi kim?",
+   "answer": "Martin Lyuter",
+   "aliases": [
+    "Lyuter"
+   ],
+   "type": "open",
+   "explanation": "Lyuterning chiqishi Germaniyada, Kalvinning asosiy faoliyati Jenevada kechdi.",
+   "label": "39a",
+   "points": 1.5
+  },
+  {
+   "topic": "9-sinf · Reformatsiya",
+   "context": "Reformatsiyaning ikki markazi haqida savollar.",
+   "prompt": "Kalvin faoliyati tufayli protestantlik markazlaridan biriga aylangan Shveysariya shahri qaysi?",
+   "answer": "Jeneva",
+   "aliases": [
+    "Geneva"
+   ],
+   "type": "open",
+   "explanation": "Lyuterning chiqishi Germaniyada, Kalvinning asosiy faoliyati Jenevada kechdi.",
+   "label": "39b",
+   "points": 1.7
+  },
+  {
+   "topic": "9-sinf · Tarixnavislik",
+   "context": "Xiva tarixnavisligida ikki qarindosh bir asar ustida ketma-ket ishlagan.",
+   "prompt": "Eltuzarxon topshirig‘i bilan xonlik tarixini yozishni boshlagan adib taxallusini yozing.",
+   "answer": "Munis",
+   "aliases": [
+    "Shermuhammad Munis",
+    "Munis Xorazmiy"
+   ],
+   "type": "open",
+   "explanation": "Munis vafotidan so‘ng Ogahiy asarni davom ettirdi.",
+   "label": "40a",
+   "points": 1.1
+  },
+  {
+   "topic": "9-sinf · Tarixnavislik",
+   "context": "Xiva tarixnavisligida ikki qarindosh bir asar ustida ketma-ket ishlagan.",
+   "prompt": "Asarni yakunlagan, “Riyoz ud-davla”ni ham yaratgan muarrix taxallusini yozing.",
+   "answer": "Ogahiy",
+   "aliases": [
+    "Muhammad Rizo Ogahiy"
+   ],
+   "type": "open",
+   "explanation": "Munis vafotidan so‘ng Ogahiy asarni davom ettirdi.",
+   "label": "40b",
+   "points": 1.1
+  },
+  {
+   "topic": "10-sinf · Turkiston",
+   "context": "Mardikorlikka safarbarlik haqidagi farmondan keyin Jizzaxda ommaviy qarshilik boshlandi.",
+   "prompt": "Farmonni chiqargan imperatorning ismi va tartib raqamini yozing.",
+   "answer": "Nikolay II",
+   "aliases": [
+    "Nikolay 2",
+    "Nikolay ikkinchi"
+   ],
+   "type": "open",
+   "explanation": "Nikolay II farmoniga qarshi Jizzaxdagi norozilik Samarqand viloyatida yuz berdi.",
+   "label": "41a",
+   "points": 1.1
+  },
+  {
+   "topic": "10-sinf · Turkiston",
+   "context": "Mardikorlikka safarbarlik haqidagi farmondan keyin Jizzaxda ommaviy qarshilik boshlandi.",
+   "prompt": "O‘sha paytda Jizzax uyezdi qaysi viloyat tarkibida edi?",
+   "answer": "Samarqand",
+   "aliases": [
+    "Samarqand viloyati"
+   ],
+   "type": "open",
+   "explanation": "Nikolay II farmoniga qarshi Jizzaxdagi norozilik Samarqand viloyatida yuz berdi.",
+   "label": "41b",
+   "points": 1.1
+  },
+  {
+   "topic": "10-sinf · Xalqaro tashkilotlar",
+   "context": "Urushdan so‘ng tuzilgan ikki xalqaro tuzilmani qarorgohlari orqali ajrating.",
+   "prompt": "Versal tizimi doirasida tuzilgan, qarorgohi Jenevada bo‘lgan tashkilotni yozing.",
+   "answer": "Millatlar Ligasi",
+   "aliases": [
+    "Millatlar ittifoqi"
+   ],
+   "type": "open",
+   "explanation": "Millatlar Ligasi markazi Jeneva, BMT bosh qarorgohi Nyu-Yorkdir.",
+   "label": "42a",
+   "points": 1.1
+  },
+  {
+   "topic": "10-sinf · Xalqaro tashkilotlar",
+   "context": "Urushdan so‘ng tuzilgan ikki xalqaro tuzilmani qarorgohlari orqali ajrating.",
+   "prompt": "San-Fransiskoda Nizomi imzolangan tashkilotning bosh qarorgohi qaysi shaharda?",
+   "answer": "Nyu-York",
+   "aliases": [
+    "Nyu York",
+    "New York"
+   ],
+   "type": "open",
+   "explanation": "Millatlar Ligasi markazi Jeneva, BMT bosh qarorgohi Nyu-Yorkdir.",
+   "label": "42b",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · ShHT",
+   "context": "Shanxay beshligidan olti a’zoli tashkilotga o‘tish davrini eslang.",
+   "prompt": "Ta’sis deklaratsiyasi qabul qilinganidan bir yil keyin Xartiya qaysi shaharda imzolangan?",
+   "answer": "Sankt-Peterburg",
+   "aliases": [
+    "Sankt Peterburg"
+   ],
+   "type": "open",
+   "explanation": "Xartiya Sankt-Peterburgda qabul qilindi. Kotibiyat Pekinda joylashgan.",
+   "label": "43a",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · ShHT",
+   "context": "Shanxay beshligidan olti a’zoli tashkilotga o‘tish davrini eslang.",
+   "prompt": "Tashkilot kotibiyati joylashgan shaharni yozing.",
+   "answer": "Pekin",
+   "aliases": [
+    "Beijing"
+   ],
+   "type": "open",
+   "explanation": "Xartiya Sankt-Peterburgda qabul qilindi. Kotibiyat Pekinda joylashgan.",
+   "label": "43b",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Kavkaz",
+   "context": "Janubiy Kavkazda Eduard Shevardnadzening iste’fosiga olib kelgan siyosiy jarayonni eslang.",
+   "prompt": "Ushbu hodisa qaysi davlatda sodir bo‘lgan?",
+   "answer": "Gruziya",
+   "aliases": [
+    "Gurjiston"
+   ],
+   "type": "open",
+   "explanation": "2003-yilgi noroziliklar Gruziya poytaxti Tbilisida avj oldi.",
+   "label": "44a",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · Kavkaz",
+   "context": "Janubiy Kavkazda Eduard Shevardnadzening iste’fosiga olib kelgan siyosiy jarayonni eslang.",
+   "prompt": "Noroziliklar markazi bo‘lgan mamlakat poytaxtini yozing.",
+   "answer": "Tbilisi",
+   "aliases": [],
+   "type": "open",
+   "explanation": "2003-yilgi noroziliklar Gruziya poytaxti Tbilisida avj oldi.",
+   "label": "44b",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · O‘zbekiston va UNESCO",
+   "context": "UNESCO bilan hamkorlikda Parijda ikki tarixiy arbobga bag‘ishlangan xalqaro tadbir o‘tkazildi.",
+   "prompt": "1994-yilda 600 yilligi munosabati bilan haftalik o‘tkazilgan olim kim?",
+   "answer": "Mirzo Ulug‘bek",
+   "aliases": [
+    "Ulug‘bek"
+   ],
+   "type": "open",
+   "explanation": "1994-yilda Ulug‘bek haftaligi, 1996-yilda Amir Temurga bag‘ishlangan anjuman bo‘lgan.",
+   "label": "45a",
+   "points": 1.1
+  },
+  {
+   "topic": "11-sinf · O‘zbekiston va UNESCO",
+   "context": "UNESCO bilan hamkorlikda Parijda ikki tarixiy arbobga bag‘ishlangan xalqaro tadbir o‘tkazildi.",
+   "prompt": "Ushbu haftalikdan ikki yil o‘tib tavalludining 660 yilligi nishonlangan davlat arbobi kim?",
+   "answer": "Amir Temur",
+   "aliases": [
+    "Temur",
+    "Sohibqiron Amir Temur"
+   ],
+   "type": "open",
+   "explanation": "1994-yilda Ulug‘bek haftaligi, 1996-yilda Amir Temurga bag‘ishlangan anjuman bo‘lgan.",
+   "label": "45b",
+   "points": 1.1
+  }
+ ]
+]
