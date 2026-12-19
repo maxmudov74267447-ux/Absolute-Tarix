@@ -1,8 +1,9 @@
 'use client';
-import {useEffect} from 'react';
+import {useEffect,useRef} from 'react';
 
 // The visitor may read a long lesson or work on a test without any other requests.
-export function usePresence(signedIn:boolean){
+export function usePresence(signedIn:boolean,onRole:(admin:boolean)=>void){
+ const role=useRef(onRole);role.current=onRole;
  useEffect(()=>{
   if(!signedIn)return;
   let entering=true,stopped=false,request:AbortController|undefined;
@@ -16,7 +17,7 @@ export function usePresence(signedIn:boolean){
      method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},
      body:JSON.stringify({action:'presence',entering}),signal:controller.signal
     });
-    if(response.ok)entering=false;
+    if(response.ok){entering=false;const result=await response.json();if(!stopped&&typeof result.admin==="boolean")role.current(result.admin)}
     if(response.status===401)stopped=true;
    }catch{
     // Retry on the next interval or whenever connectivity returns.

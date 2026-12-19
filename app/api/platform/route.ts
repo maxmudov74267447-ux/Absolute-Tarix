@@ -33,7 +33,7 @@ async function lesson(id:string,attempt="0"):Promise<Lesson|null>{
  const row=await bindings().DB.prepare("SELECT id,book,chapter,title,content,questions,kind FROM lessons WHERE id=?").bind(id).first<any>();return row?{...row,questions:JSON.parse(row.questions)}:null}
 function owner(email:string){return !!bindings().ADMIN_EMAIL&&email===bindings().ADMIN_EMAIL!.toLowerCase()}
 async function admin(id:string){const row=await bindings().DB.prepare("SELECT value FROM settings WHERE key='admin_user'").first<{value:string}>();const granted=bindings().DB.prepare("SELECT 1 FROM settings WHERE key=?").bind("role:admin:"+id).first();
- return {initialized:!!row,allowed:row?.value===id||!!granted};}
+ return {isOwner:row?.value===id,initialized:!!row,allowed:row?.value===id||!!granted};}
 async function profile(u:{id:string,name:string}){await bindings().DB.prepare("INSERT OR IGNORE INTO profiles (id,name) VALUES (?,?)").bind(u.id,u.name).run();return bindings().DB.prepare("SELECT name,grade,goal,upper(substr(id,-8)) AS code FROM profiles WHERE id=?").bind(u.id).first()}
 function overview(l:Lesson){
  if(l.demo||!l.builtIn)return sanitize(l);
@@ -57,7 +57,7 @@ async function recordPresence(db:D1Database,u:{id:string,name:string},entering:b
   last_visit_at=CASE WHEN ?=1 OR last_visit_at IS NULL OR last_seen_at IS NULL OR last_seen_at < ${cutoff}
     THEN CURRENT_TIMESTAMP ELSE last_visit_at END,
   last_seen_at=CURRENT_TIMESTAMP`).bind(u.id,u.name,entering?1:0).run();
- return json({ok:true});
+ return json({ok:true,admin:(await admin(u.id)).allowed});
 }
 async function activity(req:Request,adminId:string){
  if(!(await admin(adminId)).allowed)return fail("Administrator ruxsati kerak.",403);
@@ -83,6 +83,8 @@ async function activity(req:Request,adminId:string){
   status==="offline"?` AND (last_seen_at IS NULL OR last_seen_at < ${cutoff})`:"");
  const count=await db.prepare("SELECT COUNT(*) n FROM profiles"+filter).bind(search).first<{n:number}>();
  const query=db.prepare(`SELECT p.id,p.name,p.grade,p.goal,p.created_at,${statusColumns},
+  EXISTS(SELECT 1 FROM settings WHERE key='admin_user' AND value=p.id) AS isOwner,
+  p.id=? AS isSelf,
   EXISTS(SELECT 1 FROM settings WHERE (key='admin_user' AND value=p.id) OR key='role:admin:'||p.id) AS isAdmin,
   EXISTS(SELECT 1 FROM accounts WHERE id=p.id) AS registered,
   (SELECT COUNT(*) FROM progress WHERE user_id=p.id AND ${realProgress}) AS completed,
@@ -90,7 +92,7 @@ async function activity(req:Request,adminId:string){
   (SELECT COUNT(*) FROM attempts WHERE user_id=p.id) AS tries,
   (SELECT ROUND(AVG(100.0*score/NULLIF(total,0))) FROM attempts WHERE user_id=p.id) AS average
   FROM (SELECT * FROM profiles ${filter} ORDER BY created_at DESC,id LIMIT ? OFFSET ?) p ORDER BY p.created_at DESC,p.id`);
- return json({rows:(await query.bind(curriculum,search,limit,offset).all()).results,total:count?.n??0,more:(count?.n??0)>offset+limit});
+ return json({rows:(await query.bind(adminId,curriculum,search,limit,offset).all()).results,total:count?.n??0,more:(count?.n??0)>offset+limit});
 }
 
 async function read(req:Request){try{
@@ -128,13 +130,20 @@ async function write(req:Request){try{
   if(b?.action!=="submit"||![...authorLessons,...variantLessons].some(l=>l.id===b.id))return fail("Avval tizimga kiring.",401);
   return submitTest(b,null,db);
  }
- if(b.action==="grant-admin"){
+ if(b.action==="grant-admin"||b.action==="revoke-admin"){
   if(origin!==new URL(req.url).origin||!(await admin(u.id)).allowed)return fail("Administrator ruxsati kerak.",403);
   if(typeof b.id!=="string"||!b.id||b.id===u.id)return fail("Boshqa foydalanuvchini tanlang.");
   const target=db.prepare("SELECT p.name FROM profiles p JOIN accounts a ON a.id=p.id WHERE p.id=?").bind(b.id).first();
   if(!target)return fail("Bu profil hali yangi saytga bog‘lanmagan.",404);
   if(target.name!==b.name)return fail("Profil o‘zgardi. Ro‘yxatni yangilang.",409);
-  if(!(await admin(b.id)).allowed)db.prepare("INSERT OR IGNORE INTO settings(key,value) VALUES (?,?)").bind("role:admin:"+b.id,JSON.stringify({by:u.id,at:new Date().toISOString()})).run();
+  const role=await admin(b.id);
+  if(b.action==="revoke-admin"){
+   if(role.isOwner)return fail("Asosiy administrator huquqini bekor qilib bo‘lmaydi.",403);
+   if(!role.allowed)return fail("Bu foydalanuvchi admin emas.",409);
+   db.prepare("DELETE FROM settings WHERE key=?").bind("role:admin:"+b.id).run();
+   return json({ok:true});
+  }
+  if(!role.allowed)db.prepare("INSERT OR IGNORE INTO settings(key,value) VALUES (?,?)").bind("role:admin:"+b.id,JSON.stringify({by:u.id,at:new Date().toISOString()})).run();
   return json({ok:true});
  }
  if(b.action==="presence")return await recordPresence(db,u,b.entering===true);

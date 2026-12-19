@@ -29,7 +29,11 @@ function Empty({icon:Icon=BookOpen,title,desc,children}:{icon?:any;title:string;
 function Section({title,subtitle,action}:{title:string;subtitle?:string;action?:React.ReactNode}){return <div className="sectionhead"><div><h2>{title}</h2>{subtitle&&<p>{subtitle}</p>}</div>{action}</div>}
 export default function Home(){
  const [data,setData]=useState<Platform>(initial),[view,setView]=useState("home"),[theme,setTheme]=useState("light"),[menu,setMenu]=useState(false),[loading,setLoading]=useState(true),[notice,setNotice]=useState(""),[search,setSearch]=useState(""),[grade,setGrade]=useState("all"),[book,setBook]=useState(""),[active,setActive]=useState<Lesson|null>(null),[answers,setAnswers]=useState<(number|string|null)[]>([]),[qi,setQi]=useState(0),[result,setResult]=useState<Result|null>(null),[busy,setBusy]=useState(false),[profile,setProfile]=useState({name:"",grade:"11",goal:"A+"}),[editor,setEditor]=useState(blank),[editOpen,setEditOpen]=useState(false);
- usePresence(data.signedIn);
+ usePresence(data.signedIn,admin=>{
+  if(data.admin===admin)return;
+  setData(prev=>({...prev,admin}));
+  if(!admin&&view==="admin"){setView("home");setEditOpen(false);setEditor(blank);setNotice("Admin huquqingiz bekor qilindi.")}
+ });
  const [unread,setUnread]=useState(false),[bulletin,setBulletin]=useState(announcement);
  useEffect(()=>{
   let alive=true;

@@ -4,7 +4,7 @@ import {ChevronLeft,ChevronRight,RefreshCw,Search,ArrowLeft} from 'lucide-react'
 import {books,type Lesson} from './data';
 
 type Presence={online:0|1,last_visit_at:string|null,last_seen_at:string|null,last_study_at:string|null};
-type Person=Presence & {isAdmin:number,registered:number,id:string,name:string,grade:string,goal:string,created_at:string,completed:number,tests:number,tries:number,average:number|null};
+type Person=Presence & {isOwner:number,isSelf:number,isAdmin:number,registered:number,id:string,name:string,grade:string,goal:string,created_at:string,completed:number,tests:number,tries:number,average:number|null};
 type StudyEvent={lesson_id:string,id?:string,created_at:string,title?:string,score:number,total:number,points?:number|null};
 type Slice={rows:(Person|StudyEvent)[],total?:number,more:boolean,presence?:Presence|null};
 const clock=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tashkent',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
@@ -26,14 +26,14 @@ function Status({value,detail=false}:{value:Presence,detail?:boolean}){
 export function Activity({lessons}:{lessons:Lesson[]}){
  const [person,setPerson]=useState<Person|null>(null),[search,setSearch]=useState(''),[tab,setTab]=useState('tests');
  const [granting,setGranting]=useState(false),[feedback,setFeedback]=useState("");
- async function grant(p:Person){
-  if(granting||!confirm(p.name+" ("+p.id.slice(-8).toUpperCase()+") ga admin huquqini berasizmi? Bu foydalanuvchi barcha o‘quvchilar natijalarini ko‘ra oladi, darslarni boshqaradi va boshqalarga admin huquqini bera oladi."))return;
+ async function grant(p:Person,revoke=false){
+  if(granting||!confirm(revoke?p.name+" ("+p.id.slice(-8).toUpperCase()+") ning admin huquqini bekor qilasizmi? Profil va natijalar saqlanadi.":p.name+" ("+p.id.slice(-8).toUpperCase()+") ga admin huquqini berasizmi? Bu foydalanuvchi barcha o‘quvchilar natijalarini ko‘ra oladi, darslarni boshqaradi va boshqalarga admin huquqini bera oladi."))return;
   setGranting(true);setFeedback("");
   try{
-   const r=await fetch("/api/platform",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"grant-admin",id:p.id,name:p.name})});
+   const r=await fetch("/api/platform",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:revoke?"revoke-admin":"grant-admin",id:p.id,name:p.name})});
    if(!r.ok)throw Error((await r.json()).error||"Huquq berilmadi.");
-   setPerson(current=>current?.id===p.id?{...current,isAdmin:1}:current);
-   setFeedback(p.name+" ga admin huquqi berildi.");setRevision(v=>v+1)
+   setPerson(current=>current?.id===p.id?{...current,isAdmin:revoke?0:1}:current);
+   setFeedback(p.name+(revoke?" — admin huquqi bekor qilindi.":" — admin huquqi berildi."));setRevision(v=>v+1)
   }catch(e){setFeedback(e instanceof Error?e.message:"Qayta urinib ko‘ring.")}
   finally{setGranting(false)}
  }
@@ -80,7 +80,10 @@ export function Activity({lessons}:{lessons:Lesson[]}){
   {person?<><button className="textbtn" onClick={()=>setPerson(null)}><ArrowLeft size={16}/> Ro‘yxatga qaytish</button>
    <h3>{person.name}</h3>
    <p>Profil kodi · <strong>{person.id.slice(-8).toUpperCase()}</strong></p>
-   {person.isAdmin?<span className="tag">Admin</span>:person.registered?<div>
+   {person.isOwner?<span className="tag">Asosiy admin · himoyalangan</span>:person.isAdmin?<div>
+    <span className="tag">Admin</span>
+    {!person.isSelf&&<button type="button" className="secondary" disabled={granting} onClick={()=>grant(person,true)}>{granting?"Saqlanmoqda…":"Admin huquqini bekor qilish"}</button>}
+   </div>:person.registered?<div>
     <p>Avval profil kodini foydalanuvchining kabinetidagi kod bilan solishtiring.</p>
     <button type="button" className="primary" disabled={granting} onClick={()=>grant(person)}>{granting?"Saqlanmoqda…":"Admin huquqini berish"}</button>
    </div>:<p>Foydalanuvchi avval profilini yangi saytga bog‘lashi kerak.</p>}
@@ -99,7 +102,7 @@ export function Activity({lessons}:{lessons:Lesson[]}){
   {error?<p role="alert">Ma’lumotni olib bo‘lmadi. Yangilash tugmasini bosing.</p>:!data?<p role="status">Yuklanmoqda…</p>:!data.rows.length?<p>{!person?'Bu sahifada o‘quvchi topilmadi.':tab==='tests'?'Hali test topshirmagan.':'Hali darsni tugatmagan.'}</p>:!person?
   <div className="tablewrap"><table><thead><tr><th>Ism va sinf</th><th>Holat</th><th>Darslar</th><th>Testlar</th><th>Urinishlar</th><th>O‘rtacha</th><th>Qo‘shilgan</th></tr></thead><tbody>
    {(data.rows as Person[]).map(p=><tr key={p.id}>
-    <td><button className="textbtn" onClick={()=>show(p,"tests")}>{p.name} {p.isAdmin===1&&<span className="tag">Admin</span>} <ChevronRight size={14}/></button><small>{p.grade}{p.grade!=="Bitiruvchi"&&"-sinf"} · {p.goal}</small></td>
+    <td><button className="textbtn" onClick={()=>show(p,"tests")}>{p.name} {p.isAdmin===1&&<span className="tag">{p.isOwner?"Asosiy admin":"Admin"}</span>} <ChevronRight size={14}/></button><small>{p.grade}{p.grade!=="Bitiruvchi"&&"-sinf"} · {p.goal}</small></td>
     <td><Status value={p}/></td>
     <td><button className="activitycount" onClick={()=>show(p,"lessons")}>{p.completed}</button></td>
     <td><button className="activitycount" onClick={()=>show(p,"tests")}>{p.tests}</button></td>
