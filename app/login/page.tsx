@@ -1,6 +1,7 @@
 'use client';
 import {useState,useEffect} from 'react';
 import {Landmark} from 'lucide-react';
+import GoogleSignIn from '../GoogleSignIn';
 export default function Login(){
  const [proof,setProof]=useState(''),[error,setError]=useState(''),[busy,setBusy]=useState(false);
  useEffect(()=>{if(location.hash){setProof(decodeURIComponent(location.hash.slice(1)));history.replaceState(null,'','/login')}},[]);
@@ -8,6 +9,7 @@ export default function Login(){
  <section className="panel formpanel"><a href="/" style={{display:'flex',alignItems:'center',gap:10,color:'var(--green)'}}><Landmark/>Absolute Tarix</a>
  <h1>{proof?'Profilni bog‘lash':'Kirish'}</h1>
  <p>{proof?'Saqlangan natijalaringizni shu qurilmada oching.':'Yangi profil shu qurilmada saqlanadi. Eski profilingiz uchun shaxsiy havolangizdan foydalaning.'}</p>
+ {!proof&&<GoogleSignIn mode="login"/>}
  <form onSubmit={async e=>{
  e.preventDefault();setBusy(true);setError('');
  try{const data=Object.fromEntries(new FormData(e.currentTarget));const r=await fetch('/api/session',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...data,proof})});

@@ -1,4 +1,5 @@
 'use client';
+import GoogleSignIn from './GoogleSignIn';
 import {Variants} from "./Variants";
 import {GuideShelf, GuideBody} from "./StudyGuide";
 import {announcement, authorsAnnouncement, previousAnnouncement} from "./news";
@@ -168,6 +169,7 @@ function AccountTools(){
   }catch{setMsg("Qayta urinib ko‘ring.")}
  }
  return <div style={{marginTop:20}}>
+ <GoogleSignIn mode="link"/>
  <p>Qayta kirish uchun shaxsiy havolangizni saqlang. Uni hech kimga bermang. Yangi havola eskisini bekor qiladi.</p>
  <button className="secondary" type="button" onClick={()=>action('link')}>Shaxsiy havola olish</button>
  {url&&<input readOnly aria-label="Shaxsiy havola" value={url} onFocus={e=>e.target.select()}/>}
